@@ -34,12 +34,12 @@ employment_records:
   classification: ''
   assignment: ''
 certification_records:
-- status_date: 3/1/2022
+- status_date: 11/29/2026
   certificate: Police Officer
   level: Basic
-  status: Lapsed
+  status: Expired
   certificate_date: 9/27/2019
-  expiration_date: 11/29/2026
+  expiration_date: ''
   probation_date: ''
 training_records:
 - date: 5/12/2025

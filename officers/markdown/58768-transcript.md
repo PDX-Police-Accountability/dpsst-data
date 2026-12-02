@@ -19,7 +19,7 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
-| 3/1/2022 | Police Officer | Basic | Lapsed | 9/27/2019 | 11/29/2026 |  |
+| 11/29/2026 | Police Officer | Basic | Expired | 9/27/2019 |  |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |

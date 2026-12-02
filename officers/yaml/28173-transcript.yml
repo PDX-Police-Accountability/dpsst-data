@@ -34,19 +34,19 @@ employment_records:
   classification: ''
   assignment: ''
 certification_records:
+- status_date: 11/28/2026
+  certificate: Regulatory Specialist
+  level: Basic
+  status: Lapsed
+  certificate_date: 10/31/2019
+  expiration_date: 8/28/2031
+  probation_date: ''
 - status_date: 6/12/2023
   certificate: Police Officer
   level: Basic
   status: Expired
   certificate_date: 2/2/1994
   expiration_date: ''
-  probation_date: ''
-- status_date: 10/31/2019
-  certificate: Regulatory Specialist
-  level: Basic
-  status: Granted
-  certificate_date: 10/31/2019
-  expiration_date: 11/28/2026
   probation_date: ''
 training_records:
 - date: 7/14/2026

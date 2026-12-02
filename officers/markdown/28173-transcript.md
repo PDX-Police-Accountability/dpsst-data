@@ -19,8 +19,8 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
+| 11/28/2026 | Regulatory Specialist | Basic | Lapsed | 10/31/2019 | 8/28/2031 |  |
 | 6/12/2023 | Police Officer | Basic | Expired | 2/2/1994 |  |  |
-| 10/31/2019 | Regulatory Specialist | Basic | Granted | 10/31/2019 | 11/28/2026 |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
