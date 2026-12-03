@@ -139,12 +139,6 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
-- date: 7/14/2026
-  course: XDELETE1
-  title: Pending for Deletion Due to Duplicate or Other Rea
-  status: Passed
-  score: '0.0'
-  hours: '0.50'
 - date: 7/8/2026
   course: HBS3813D
   title: Joint Team Scenario Training

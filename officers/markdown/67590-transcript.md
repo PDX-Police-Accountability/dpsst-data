@@ -25,6 +25,8 @@
 ## Education
 | date | degree | school | major | hours |
 | ---- | ------ | ------ | ----- | ----- |
+| 4/6/2023 | Masters Arts | Warner Pacific College |  | 37.0 |
+| 5/5/2022 | Bachelor Science | Warner Pacific College |  | 130.1 |
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |

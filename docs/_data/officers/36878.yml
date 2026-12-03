@@ -124,12 +124,6 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
-- date: 6/8/2026
-  course: XDELETE1
-  title: Pending for Deletion Due to Duplicate or Other Rea
-  status: Passed
-  score: '0.0'
-  hours: '0.50'
 - date: 5/6/2026
   course: BVP2031C
   title: May 2026 Pistol Range IST 050626AM

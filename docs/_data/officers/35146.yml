@@ -82,12 +82,6 @@ training_records:
   score: '0.0'
   hours: '0.00'
 - date: 11/9/2026
-  course: XDELETE
-  title: Pending for Deletion Due to Duplicate or Other Rea
-  status: Passed
-  score: '0.0'
-  hours: '3.00'
-- date: 11/9/2026
   course: GPN2790E
   title: LSCMI Refresher
   status: Passed
