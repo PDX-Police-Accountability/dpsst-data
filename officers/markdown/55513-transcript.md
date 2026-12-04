@@ -40,6 +40,11 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/26/2026 | BVP4285E | Child Abuse | Passed | 0.0 | 0.50 |
+| 11/26/2026 | BVP3651E | Mental Health Ernie  Joe - Crisis Cops | Passed | 0.0 | 3.00 |
+| 11/26/2026 | BVP2790E | Missing Persons | Passed | 0.0 | 0.50 |
+| 11/26/2026 | BVP4598E | Implicit Bias in Policing | Passed | 0.0 | 1.00 |
+| 11/24/2026 | BVP0968E | Hazardous Materials | Passed | 0.0 | 0.50 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/23/2026 | BVP3972E | EVOC IST October 2026 102326 | Passed | 0.0 | 3.00 |
 | 10/6/2026 | BVP0130E | Evacuation / Fire Extinguisher | Passed | 0.0 | 0.50 |
@@ -49,6 +54,7 @@
 | 9/30/2026 | HBS2719E | TNT Entry Training/Shield Firearms | Passed | 0.0 | 4.25 |
 | 9/25/2026 | BVP2692D | September 2026 CT IST 092526 AM | Passed | 0.0 | 3.00 |
 | 9/11/2026 | BVP0907D | September 2026 Range 091126 PM | Passed | 0.0 | 3.00 |
+| 9/9/2026 | HBS1832E | TNT Cautious Clears | Passed | 0.0 | 7.50 |
 | 8/26/2026 | HBS3516D | TNT Range Day | Passed | 0.0 | 7.00 |
 | 7/29/2026 | HBS0926D | TNT-Cautious Clears/Explosive Breaching | Passed | 0.0 | 6.00 |
 | 7/22/2026 | HBS0670D | TNT Range Day | Passed | 0.0 | 6.00 |

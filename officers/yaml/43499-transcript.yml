@@ -56,6 +56,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/29/2026
+  course: OSH1540E
+  title: OSP Ethics 2026
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 9/20/2026
   course: PDP3117D
   title: '2026 Disability Series: Brain Injury'

@@ -49,6 +49,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/17/2026
+  course: PDP4621E
+  title: Cellebrite C2C Live User Forum
+  status: Passed
+  score: '0.0'
+  hours: '6.00'
 - date: 10/30/2026
   course: VND1736E
   title: Forensic Experiential Trauma Interview
@@ -2540,10 +2546,6 @@ attribute_records:
   value: First Aid and CPR
   effective_date: 5/17/2025
   expiration_date: 5/17/2027
-- topic: Maintenance Requirements
-  value: LE Basic 3 Year
-  effective_date: 1/1/2024
-  expiration_date: 1/1/1950
 - topic: Code of Ethics
   value: Law Enforcement Signed
   effective_date: 1/17/2021

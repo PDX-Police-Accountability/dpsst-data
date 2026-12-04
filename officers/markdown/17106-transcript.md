@@ -46,6 +46,7 @@
 | 11/16/2026 | PDA3901E | Airways Training | Passed | 0.0 | 2.00 |
 | 11/16/2026 | PDA4498E | Creating Safe Scenes | Passed | 0.0 | 1.50 |
 | 11/16/2026 | PDA0241E | Intro to PS De-Escalation Tactics for Vets | Passed | 0.0 | 2.00 |
+| 11/16/2026 | PDA2107E | Contemporary DEI: General Diveristy | Passed | 0.0 | 3.00 |
 | 11/13/2026 | PDA2127E | Handgun Firearms | Passed | 0.0 | 4.50 |
 | 10/28/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 9/30/2026 | PDA3288E | Implicit Bias Training for Law Enforcement | Passed | 0.0 | 1.50 |

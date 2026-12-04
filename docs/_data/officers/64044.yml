@@ -55,6 +55,18 @@ training_records:
   status: Registered
   score: '0.0'
   hours: '0.00'
+- date: 11/19/2026
+  course: PDP1469E
+  title: First Aid CPR Certification
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
+- date: 11/18/2026
+  course: PDP0851E
+  title: LEDS Certification
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 11/17/2026
   course: PDP4184E
   title: Intro to Police Vehicle Operations
@@ -734,6 +746,14 @@ training_records:
   score: '0.0'
   hours: '2.00'
 attribute_records:
+- topic: Code of Ethics
+  value: Law Enforcement Signed
+  effective_date: 11/30/2026
+  expiration_date: ''
+- topic: Certification Cards
+  value: First Aid and CPR
+  effective_date: 11/19/2026
+  expiration_date: 11/19/2028
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 10/4/2025

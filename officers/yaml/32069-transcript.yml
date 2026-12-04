@@ -69,6 +69,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/18/2026
+  course: SDP0052E
+  title: Ethics and Ethical use of AI in law enforcement
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/18/2026
+  course: SDP2458E
+  title: Adult and Pediatric First Aid/CPR/AED
+  status: Passed
+  score: '0.0'
+  hours: '6.00'
 - date: 11/4/2026
   course: SDP0581E
   title: Handgun Range Day
@@ -5320,6 +5332,10 @@ training_records:
   score: '0.0'
   hours: '4.00'
 attribute_records:
+- topic: Certification Cards
+  value: First Aid and CPR
+  effective_date: 11/18/2026
+  expiration_date: 11/18/2028
 - topic: Maintenance Requirements
   value: LE Annual
   effective_date: 1/1/2026

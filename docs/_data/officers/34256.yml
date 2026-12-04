@@ -101,6 +101,30 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/24/2026
+  course: BVP4285E
+  title: Child Abuse
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/24/2026
+  course: BVP0102E
+  title: Evacuation / Fire Extinguisher
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/24/2026
+  course: BVP0968E
+  title: Hazardous Materials
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/24/2026
+  course: BVP0053E
+  title: PREA
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance

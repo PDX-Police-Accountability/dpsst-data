@@ -75,6 +75,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/25/2026
+  course: PDA1602E
+  title: CARE - Comm. Defined Disorder
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
+- date: 11/24/2026
+  course: PDA0354E
+  title: Comm Policing-Improve Efficacy and Build Trust
+  status: Passed
+  score: '0.0'
+  hours: '6.00'
 - date: 11/18/2026
   course: PDA2372E
   title: Defensive Tactics  Use of OC Spray refresher
@@ -105,6 +117,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.50'
+- date: 11/10/2026
+  course: PDA2107E
+  title: 'Contemporary DEI: General Diveristy'
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 10/28/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met

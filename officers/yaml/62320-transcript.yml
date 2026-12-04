@@ -2060,10 +2060,6 @@ attribute_records:
   value: First Aid and CPR
   effective_date: 3/18/2025
   expiration_date: 3/18/2027
-- topic: Maintenance Requirements
-  value: LE Basic 3 Year
-  effective_date: 1/1/2024
-  expiration_date: 1/1/1950
 - topic: Code of Ethics
   value: Law Enforcement Signed
   effective_date: 4/13/2023

@@ -20,6 +20,7 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
+| 12/2/2026 | Parole  Probation Officer | Intermediate | App Recd |  |  |  |
 | 10/3/2023 | Parole  Probation Officer | Basic | Granted | 10/3/2023 |  |  |
 | 2/15/2020 | Police Officer | Advanced | Expired | 3/12/2004 |  |  |
 | 2/15/2020 | Police Officer | Basic | Expired | 3/18/1999 |  |  |
@@ -30,7 +31,6 @@
 | Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2027 | 12/31/2029 |
 | Certification Cards | First Aid and CPR | 12/18/2024 | 12/18/2026 |
-| Maintenance Requirements | LE Basic 3 Year | 1/1/2024 | 1/1/1950 |
 | Code of Ethics | Law Enforcement Signed | 2/6/2023 |  |
 | Code of Ethics | Signed | 3/12/2004 |  |
 ## Education

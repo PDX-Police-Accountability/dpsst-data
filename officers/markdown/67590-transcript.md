@@ -31,6 +31,9 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/18/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 11/30/2026 | PDP3971E | FTEP Post DPSST Control Tactics | Passed | 0.0 | 4.00 |
+| 11/24/2026 | PDP0275E | FTEP Geography | Passed | 0.0 | 3.00 |
+| 11/24/2026 | PDP1479E | FTEP Hazmat/WMD Gas Mask | Passed | 0.0 | 4.00 |
 | 10/8/2026 | REG0355D | INTOX 8000 (Hours included in Basic) | Passed | 0.0 | 0.00 |
 | 8/3/2026 | M10-23A | DPSST Basic Police Course | Registered | 0.0 | 0.00 |
 | 7/30/2026 | PDP3873D | FTEP New Hire Firearms | Passed | 0.0 | 25.00 |

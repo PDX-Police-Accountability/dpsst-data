@@ -103,6 +103,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 10/14/2026
+  course: BNP0861E
+  title: Manual Breaching Refresher
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 9/30/2026
   course: BNP2109D
   title: ALPR / Senate Bill 1516 Training

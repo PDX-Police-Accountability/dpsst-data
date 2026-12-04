@@ -122,6 +122,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 3/26/2026
+  course: PPP4138E
+  title: Annual Taser Training
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 3/10/2026
   course: LOP1909C
   title: EVOC

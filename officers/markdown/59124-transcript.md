@@ -34,6 +34,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/1/2026 | BVP2790E | Missing Persons | Passed | 0.0 | 0.50 |
+| 11/20/2026 | BVP4285E | Child Abuse | Passed | 0.0 | 0.50 |
+| 11/20/2026 | BVP0968E | Hazardous Materials | Passed | 0.0 | 0.50 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/9/2026 | BVP0512E | Motivational Ethics | Passed | 0.0 | 1.75 |
 | 11/8/2026 | BVP0130E | Evacuation / Fire Extinguisher | Passed | 0.0 | 0.50 |

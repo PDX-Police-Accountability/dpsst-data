@@ -48,6 +48,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/19/2026
+  course: OCP0211E
+  title: Firearms/Use of Force
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
@@ -1303,10 +1309,6 @@ attribute_records:
   value: First Aid and CPR
   effective_date: 1/15/2025
   expiration_date: 1/15/2027
-- topic: Maintenance Requirements
-  value: LE Basic 3 Year
-  effective_date: 1/1/2024
-  expiration_date: 1/1/1950
 - topic: Code of Ethics
   value: Law Enforcement Signed
   effective_date: 10/10/2022

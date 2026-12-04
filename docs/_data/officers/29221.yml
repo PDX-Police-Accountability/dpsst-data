@@ -119,6 +119,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/23/2026
+  course: BNP3608E
+  title: CPR/First Aid/AED
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 11/20/2026
+  course: BNP1295E
+  title: Bend PD Ethics
+  status: Instructed
+  score: '0.0'
+  hours: '1.00'
 - date: 10/22/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met
@@ -5038,6 +5050,10 @@ attribute_records:
   value: LE Annual
   effective_date: 1/1/2027
   expiration_date: 12/31/2027
+- topic: Certification Cards
+  value: First Aid and CPR
+  effective_date: 11/23/2026
+  expiration_date: 11/23/2028
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 1/29/2025

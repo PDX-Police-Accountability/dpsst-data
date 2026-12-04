@@ -36,6 +36,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/29/2026 | OSH1540E | OSP Ethics 2026 | Passed | 0.0 | 1.00 |
 | 9/20/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 8/21/2026 | PDP2586D | 2026 IAI Educational Conference | Passed | 0.0 | 40.00 |
 | 8/3/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |

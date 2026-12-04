@@ -74,6 +74,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 10/2/2026
+  course: PPP3673E
+  title: Rifle Training
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 9/16/2026
   course: PPP0689D
   title: AB4

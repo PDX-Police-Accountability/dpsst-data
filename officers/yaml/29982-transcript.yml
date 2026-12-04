@@ -102,12 +102,24 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/18/2026
+  course: SVP2231E
+  title: Search  Seizure SCOTUS Update
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 10/30/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 10/28/2026
+  course: SVP3561E
+  title: Oregon Government Ethics Law
+  status: Passed
+  score: '0.0'
+  hours: '2.50'
 - date: 10/21/2026
   course: SVP4411E
   title: Defensive Tactics Refresher

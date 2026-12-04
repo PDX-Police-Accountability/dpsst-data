@@ -35,8 +35,6 @@
 | Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
 | Maintenance Requirements | LE Leadership 3 Year | 1/1/2027 | 12/31/2029 |
 | Certification Cards | First Aid and CPR | 1/29/2026 | 1/29/2028 |
-| Maintenance Requirements | LE Annual | 1/1/2026 | 1/1/1950 |
-| Maintenance Requirements | LE Leadership 3 Year | 1/1/2024 | 1/1/1950 |
 | Code of Ethics | Signed | 8/15/2006 |  |
 ## Education
 | date | degree | school | major | hours |
@@ -48,6 +46,7 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/25/2026 | MISCMAIN | 2026 LE Leadership 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Leadership 3 Year Maintenance | Completed | 0.0 | 0.00 |
+| 11/18/2026 | HBP2049E | 2026 Fundamentals of Threat Assessment  Mngmnt | Passed | 0.0 | 8.00 |
 | 11/2/2026 | MISCMAIN | 2026 LE Basic 3 Year Leadership Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/7/2026 | HBP1650E | In-Service 2026-4, ERIM Refresher | Passed | 0.0 | 0.75 |
 | 10/7/2026 | HBP1484E | In-Service 2026-4, FPC and SAFE Familiarization | Passed | 0.0 | 0.50 |

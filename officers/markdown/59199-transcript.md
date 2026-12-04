@@ -31,7 +31,6 @@
 | Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
 | Certification Cards | CPR | 1/15/2026 | 1/15/2028 |
 | Certification Cards | First Aid and CPR | 1/15/2026 | 1/15/2028 |
-| Maintenance Requirements | LE Annual | 1/1/2026 | 1/1/1950 |
 | Certification Cards | First Aid and CPR | 1/9/2025 | 1/9/2027 |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2025 | 12/31/2027 |
 | Code of Ethics | Law Enforcement Signed | 7/6/2023 |  |

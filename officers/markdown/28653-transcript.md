@@ -40,6 +40,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/25/2026 | PDA2515E | Getting Force Investigations Right | Passed | 0.0 | 2.00 |
 | 11/18/2026 | PDA2372E | Defensive Tactics  Use of OC Spray refresher | Passed | 0.0 | 2.00 |
 | 10/28/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/9/2026 | PDA0241E | Intro to PS De-Escalation Tactics for Vets | Passed | 0.0 | 2.00 |

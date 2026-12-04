@@ -48,6 +48,7 @@
 | 11/2/2026 | BNP0940E | Use of Force Scenarios | Passed | 0.0 | 0.75 |
 | 10/22/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/14/2026 | BNP2043D | Skidcar | Passed | 0.0 | 1.00 |
+| 10/14/2026 | BNP0861E | Manual Breaching Refresher | Passed | 0.0 | 1.00 |
 | 9/30/2026 | BNP2109D | ALPR / Senate Bill 1516 Training | Passed | 0.0 | 1.00 |
 | 9/28/2026 | BNP0866D | ALPR Updates | Passed | 0.0 | 0.75 |
 | 9/28/2026 | BNP3315D | Aquatic Death Investigations  Child Abuse | Passed | 0.0 | 0.50 |

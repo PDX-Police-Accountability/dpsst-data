@@ -21,6 +21,7 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
+| 12/2/2026 | Police Officer | Supervisory | App Recd |  |  |  |
 | 12/11/2020 | Police Officer | Advanced | Granted | 12/11/2020 |  |  |
 | 4/15/2013 | Police Officer | Intermediate | Granted | 4/15/2013 |  |  |
 | 7/22/2010 | Police Officer | Basic | Granted | 7/22/2010 |  |  |
@@ -39,6 +40,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/1/2026 | 26-0030 | DPSST Supervision F21 Equivalency | Completed | 0.0 | 0.00 |
 | 10/20/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/15/2026 | PDP0352D | 2026 SERT Training - SCENARIO | Passed | 0.0 | 9.00 |
 | 9/25/2026 | PDP2799E | Bridging the Experience Gap:Prep Next Gen | Passed | 0.0 | 2.00 |

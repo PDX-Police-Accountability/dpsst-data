@@ -23,6 +23,8 @@
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
+| Code of Ethics | Law Enforcement Signed | 11/30/2026 |  |
+| Certification Cards | First Aid and CPR | 11/19/2026 | 11/19/2028 |
 | Certification Cards | First Aid and CPR | 10/4/2025 | 8/13/2027 |
 | Code of Ethics | Law Enforcement Signed | 9/25/2023 |  |
 ## Education
@@ -37,6 +39,8 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 4/8/2028 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
 | 11/30/2026 | M10-23A | DPSST Basic Police Course | Registered | 0.0 | 0.00 |
+| 11/19/2026 | PDP1469E | First Aid CPR Certification | Passed | 0.0 | 4.00 |
+| 11/18/2026 | PDP0851E | LEDS Certification | Passed | 0.0 | 4.00 |
 | 11/17/2026 | PDP4184E | Intro to Police Vehicle Operations | Passed | 0.0 | 1.00 |
 | 10/27/2026 | PDP1740E | FTEP Policy and Procedures | Passed | 0.0 | 6.00 |
 | 10/19/2026 | PDP1640E | 2026 Axon Taser 7 Operator Certification Course | Passed | 0.0 | 1.00 |

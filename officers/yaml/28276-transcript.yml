@@ -147,6 +147,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 10/28/2026
+  course: SVP3561E
+  title: Oregon Government Ethics Law
+  status: Passed
+  score: '0.0'
+  hours: '2.50'
 - date: 10/21/2026
   course: SVP1045E
   title: 40mm Training/qualification

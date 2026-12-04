@@ -44,6 +44,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/17/2026
+  course: PDP4621E
+  title: Cellebrite C2C Live User Forum
+  status: Passed
+  score: '0.0'
+  hours: '6.00'
 - date: 10/28/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025

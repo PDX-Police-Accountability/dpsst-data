@@ -51,6 +51,7 @@
 | 10/8/2026 | PDA4498E | Creating Safe Scenes | Passed | 0.0 | 1.50 |
 | 10/8/2026 | PDA0241E | Intro to PS De-Escalation Tactics for Vets | Passed | 0.0 | 2.00 |
 | 9/30/2026 | PDA4498E | Creating Safe Scenes | Passed | 0.0 | 1.50 |
+| 9/30/2026 | PDA2107E | Contemporary DEI: General Diveristy | Passed | 0.0 | 3.00 |
 | 9/11/2026 | PDA2004E | Reporting  Responding to Sexual Misconduct | Passed | 0.0 | 0.75 |
 | 9/4/2026 | PDA0206E | Use of Force - Legal and e-Recording of Interviews | Passed | 0.0 | 1.00 |
 | 9/3/2026 | PDA2134E | Task Force Officer (TFO) Basic: Fundamentals | Passed | 0.0 | 3.00 |

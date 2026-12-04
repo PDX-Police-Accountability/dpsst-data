@@ -62,6 +62,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/30/2026
+  course: OCP4412E
+  title: ORS 475.898 Briefing Training
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/23/2026
   course: OCP4119E
   title: Defensive Tactics

@@ -83,6 +83,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/25/2026
+  course: PDA2515E
+  title: Getting Force Investigations Right
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 11/18/2026
   course: PDA2372E
   title: Defensive Tactics  Use of OC Spray refresher

@@ -53,6 +53,7 @@
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/10/2026 | AVP1692E | Monthly Leadership Meeting |  | 0.0 | 0.00 |
 | 10/30/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
+| 10/28/2026 | SVP3561E | Oregon Government Ethics Law | Passed | 0.0 | 2.50 |
 | 10/21/2026 | SVP1045E | 40mm Training/qualification | Passed | 0.0 | 2.00 |
 | 9/30/2026 | SVP2802D | Service  Sacrifice Police Documentry | Passed | 0.0 | 0.50 |
 | 9/30/2026 | SVP4431E | Service  Sacrifice Police Documentry | Passed | 0.0 | 0.50 |

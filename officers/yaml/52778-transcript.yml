@@ -44,6 +44,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/17/2026
+  course: PDP0120E
+  title: Cellebrite C2C Live User Forum
+  status: Passed
+  score: '0.0'
+  hours: '6.00'
 - date: 10/5/2026
   course: PDP0355E
   title: '2026 Disability Series: Brain Injury'

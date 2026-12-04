@@ -37,6 +37,12 @@ certification_records:
   expiration_date: 5/30/2029
   probation_date: ''
 training_records:
+- date: 11/3/2026
+  course: VND1476E
+  title: A Collaborative Approach to Child Abuse
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 5/8/2024
   course: PDP1138A
   title: 2024-1 All Sworn In-Service Firearms

@@ -68,12 +68,36 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 10/28/2026
+  course: PPP2108E
+  title: Police K9 Training
+  status: Passed
+  score: '0.0'
+  hours: '40.00'
+- date: 10/28/2026
+  course: PPP2766E
+  title: Police K9 Training
+  status: Passed
+  score: '0.0'
+  hours: '40.00'
 - date: 9/16/2026
   course: PPP0689D
   title: AB4
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 7/29/2026
+  course: PPP3043E
+  title: Police K9 Traning
+  status: Passed
+  score: '0.0'
+  hours: '37.00'
+- date: 7/29/2026
+  course: PPP3667E
+  title: Police K9 Traning
+  status: Passed
+  score: '0.0'
+  hours: '40.00'
 - date: 5/1/2026
   course: PPP2739E
   title: Taser 7 Use of Force Scenarios
@@ -107,6 +131,12 @@ training_records:
 - date: 3/23/2026
   course: PPP1263E
   title: Taser Training
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 3/23/2026
+  course: PPP4138E
+  title: Annual Taser Training
   status: Passed
   score: '0.0'
   hours: '1.00'

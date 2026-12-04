@@ -75,6 +75,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/19/2026
+  course: OCP0211E
+  title: Firearms/Use of Force
+  status: Instructed
+  score: '0.0'
+  hours: '4.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance

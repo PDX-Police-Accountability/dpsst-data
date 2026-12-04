@@ -68,6 +68,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/18/2026
+  course: SDP0052E
+  title: Ethics and Ethical use of AI in law enforcement
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 9/23/2026
   course: SDP1092D
   title: HB2513 - ACAP Training Video

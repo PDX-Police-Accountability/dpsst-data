@@ -34,6 +34,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/17/2026 | PDP4621E | Cellebrite C2C Live User Forum | Passed | 0.0 | 6.00 |
 | 9/28/2026 | PDP1389D | 2025 Disability Series: I/DD | Passed | 0.0 | 0.50 |
 | 9/28/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 8/27/2026 | PDP0825D | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |

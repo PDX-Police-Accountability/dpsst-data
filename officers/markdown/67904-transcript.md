@@ -20,6 +20,8 @@
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
+| Code of Ethics | Law Enforcement Signed | 11/30/2026 |  |
+| Certification Cards | First Aid and CPR | 11/19/2026 | 11/19/2028 |
 ## Education
 | date | degree | school | major | hours |
 | ---- | ------ | ------ | ----- | ----- |
@@ -28,6 +30,8 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 4/8/2028 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
 | 11/30/2026 | M10-23A | DPSST Basic Police Course | Registered | 0.0 | 0.00 |
+| 11/19/2026 | PDP1469E | First Aid CPR Certification | Passed | 0.0 | 4.00 |
+| 11/18/2026 | PDP0851E | LEDS Certification | Passed | 0.0 | 4.00 |
 | 11/17/2026 | PDP4184E | Intro to Police Vehicle Operations | Passed | 0.0 | 1.00 |
 | 10/28/2026 | PDP3974E | 2025 CAO Summaries of New Police Legislation | Passed | 0.0 | 0.25 |
 | 10/28/2026 | PDP2156E | Amended DOJ Settlement Agreement (04/2022) | Passed | 0.0 | 1.00 |

@@ -38,6 +38,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/27/2026 | BVP4285E | Child Abuse | Passed | 0.0 | 0.50 |
+| 11/27/2026 | BVP0968E | Hazardous Materials | Passed | 0.0 | 0.50 |
+| 11/27/2026 | BVP2790E | Missing Persons | Passed | 0.0 | 0.50 |
 | 11/5/2026 | BVP0130E | Evacuation / Fire Extinguisher | Passed | 0.0 | 0.50 |
 | 11/5/2026 | BVP2436E | Ernie and Joe: Crisis Cops | Passed | 0.0 | 3.00 |
 | 11/5/2026 | BVP0512E | Motivational Ethics | Passed | 0.0 | 1.75 |
