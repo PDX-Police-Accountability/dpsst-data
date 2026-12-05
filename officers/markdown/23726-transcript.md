@@ -4,7 +4,7 @@
 | name | Dale, Brian J. |
 | dpsst_identifier | 23726 |
 | agency | Portland Police Bureau |
-| employment_status | Active |
+| employment_status | Inactive |
 | rank | Detective |
 | level |  |
 | classification |  |
@@ -13,6 +13,7 @@
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
 | 12/1/2026 | Port of Portland Police Department | Hired | Police Off |  |  |
+| 11/30/2026 | Portland Police Bureau | Retired | Detective |  |  |
 | 2/4/2021 | Portland Police Bureau | Promotion | Detective |  |  |
 | 1/4/2001 | Portland Police Bureau | Hired | Police Off |  |  |
 | 1/2/2001 | Gladstone Police Department | Resigned | Police Off |  |  |

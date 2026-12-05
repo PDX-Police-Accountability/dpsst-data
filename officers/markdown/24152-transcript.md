@@ -12,6 +12,7 @@
 ## Employment
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
+| 11/24/2026 | DPSST Use Only | Resigned |  |  | AcadTrng |
 | 3/13/2019 | Portland Police Bureau | Retired | Police Off |  |  |
 | 1/1/2014 | DPSST Use Only | InstrApp |  |  | AcadTrng |
 | 10/7/1993 | Portland Police Bureau | Hired | Police Off |  |  |
@@ -22,10 +23,10 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
+| 11/24/2026 | Instructor |  | Expired | 1/1/2014 |  |  |
 | 3/13/2024 | Police Officer | Advanced | Expired | 2/16/2000 |  |  |
 | 3/13/2024 | Police Officer | Basic | Expired | 8/29/1994 |  |  |
 | 3/13/2024 | Police Officer | Intermediate | Expired | 8/29/1994 |  |  |
-| 1/1/2014 | Instructor |  | Granted | 1/1/2014 |  |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |

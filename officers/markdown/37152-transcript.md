@@ -4,7 +4,7 @@
 | name | Clifton, Brad E. |
 | dpsst_identifier | 37152 |
 | agency | Portland Police Bureau |
-| employment_status | Active |
+| employment_status | Inactive |
 | rank | Detective |
 | level |  |
 | classification |  |
@@ -12,14 +12,15 @@
 ## Employment
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
+| 11/27/2026 | Portland Police Bureau | Retired | Detective |  |  |
 | 8/9/2007 | Portland Police Bureau | Promotion | Detective |  |  |
 | 2/15/1999 | Portland Police Bureau | Hired | Police Off |  |  |
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
-| 11/22/2010 | Police Officer | Advanced | Granted | 11/22/2010 |  |  |
-| 11/22/2010 | Police Officer | Intermediate | Granted | 11/22/2010 |  |  |
-| 3/14/2000 | Police Officer | Basic | Granted | 3/14/2000 |  |  |
+| 11/22/2010 | Police Officer | Advanced | Granted | 11/22/2010 | 2/27/2027 |  |
+| 11/22/2010 | Police Officer | Intermediate | Granted | 11/22/2010 | 2/27/2027 |  |
+| 3/14/2000 | Police Officer | Basic | Granted | 3/14/2000 | 2/27/2027 |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |

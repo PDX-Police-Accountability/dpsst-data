@@ -9,6 +9,12 @@ header_record:
   classification: ''
   assignment: ''
 employment_records:
+- date: 11/24/2026
+  agency: DPSST Use Only
+  action: Resigned
+  rank: ''
+  classification: ''
+  assignment: AcadTrng
 - date: 3/13/2019
   agency: Portland Police Bureau
   action: Retired
@@ -52,6 +58,13 @@ employment_records:
   classification: ''
   assignment: ''
 certification_records:
+- status_date: 11/24/2026
+  certificate: Instructor
+  level: ''
+  status: Expired
+  certificate_date: 1/1/2014
+  expiration_date: ''
+  probation_date: ''
 - status_date: 3/13/2024
   certificate: Police Officer
   level: Advanced
@@ -71,13 +84,6 @@ certification_records:
   level: Intermediate
   status: Expired
   certificate_date: 8/29/1994
-  expiration_date: ''
-  probation_date: ''
-- status_date: 1/1/2014
-  certificate: Instructor
-  level: ''
-  status: Granted
-  certificate_date: 1/1/2014
   expiration_date: ''
   probation_date: ''
 training_records:

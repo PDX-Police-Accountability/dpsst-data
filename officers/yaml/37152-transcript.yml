@@ -3,12 +3,18 @@ header_record:
   name: Clifton, Brad E.
   dpsst_identifier: '37152'
   agency: Portland Police Bureau
-  employment_status: Active
+  employment_status: Inactive
   rank: Detective
   level: ''
   classification: ''
   assignment: ''
 employment_records:
+- date: 11/27/2026
+  agency: Portland Police Bureau
+  action: Retired
+  rank: Detective
+  classification: ''
+  assignment: ''
 - date: 8/9/2007
   agency: Portland Police Bureau
   action: Promotion
@@ -27,21 +33,21 @@ certification_records:
   level: Advanced
   status: Granted
   certificate_date: 11/22/2010
-  expiration_date: ''
+  expiration_date: 2/27/2027
   probation_date: ''
 - status_date: 11/22/2010
   certificate: Police Officer
   level: Intermediate
   status: Granted
   certificate_date: 11/22/2010
-  expiration_date: ''
+  expiration_date: 2/27/2027
   probation_date: ''
 - status_date: 3/14/2000
   certificate: Police Officer
   level: Basic
   status: Granted
   certificate_date: 3/14/2000
-  expiration_date: ''
+  expiration_date: 2/27/2027
   probation_date: ''
 training_records:
 - date: 9/15/2026

@@ -4,7 +4,7 @@
 | name | Friedman, Mark D. |
 | dpsst_identifier | 36237 |
 | agency | Portland Police Bureau |
-| employment_status | Active |
+| employment_status | Inactive |
 | rank | Sergeant |
 | level |  |
 | classification |  |
@@ -12,15 +12,16 @@
 ## Employment
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
+| 11/23/2026 | Portland Police Bureau | Retired | Sergeant |  |  |
 | 12/9/2010 | Portland Police Bureau | Promotion | Sergeant |  |  |
 | 9/10/1998 | Portland Police Bureau | Hired | Police Off |  |  |
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
-| 2/13/2012 | Police Officer | Supervisory | Granted | 2/13/2012 |  |  |
-| 4/12/2007 | Police Officer | Advanced | Granted | 4/12/2007 |  |  |
-| 4/12/2007 | Police Officer | Intermediate | Granted | 4/12/2007 |  |  |
-| 6/25/1999 | Police Officer | Basic | Granted | 6/25/1999 |  |  |
+| 2/13/2012 | Police Officer | Supervisory | Granted | 2/13/2012 | 2/23/2027 |  |
+| 4/12/2007 | Police Officer | Advanced | Granted | 4/12/2007 | 2/23/2027 |  |
+| 4/12/2007 | Police Officer | Intermediate | Granted | 4/12/2007 | 2/23/2027 |  |
+| 6/25/1999 | Police Officer | Basic | Granted | 6/25/1999 | 2/23/2027 |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
