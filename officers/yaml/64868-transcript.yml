@@ -15,14 +15,7 @@ employment_records:
   rank: Police Off
   classification: ''
   assignment: ''
-certification_records:
-- status_date: 3/11/2025
-  certificate: Police Officer
-  level: Basic
-  status: App Recd
-  certificate_date: ''
-  expiration_date: ''
-  probation_date: 8/15/2025
+certification_records: []
 training_records:
 - date: 10/2/2026
   course: PDP0066E

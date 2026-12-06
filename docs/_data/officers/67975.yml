@@ -30,7 +30,7 @@ training_records:
   status: Required
   score: '0.0'
   hours: '50.00'
-- date: 2/8/2027
+- date: 3/8/2027
   course: M10-23A
   title: DPSST Basic Police Course
   status: Registered
