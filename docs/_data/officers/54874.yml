@@ -41,18 +41,18 @@ certification_records:
   certificate_date: 11/8/2023
   expiration_date: ''
   probation_date: ''
+- status_date: 7/18/2022
+  certificate: Corrections Officer
+  level: Basic
+  status: Expired
+  certificate_date: 2/12/2016
+  expiration_date: ''
+  probation_date: ''
 - status_date: 8/29/2018
   certificate: Police Officer
   level: Basic
   status: Granted
   certificate_date: 8/29/2018
-  expiration_date: ''
-  probation_date: ''
-- status_date: 10/18/2017
-  certificate: Corrections Officer
-  level: Basic
-  status: Lapsed
-  certificate_date: 2/12/2016
   expiration_date: ''
   probation_date: ''
 training_records:
