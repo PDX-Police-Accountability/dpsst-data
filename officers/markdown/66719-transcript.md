@@ -4,7 +4,7 @@
 | name | Chang, Tiffany V. |
 | dpsst_identifier | 66719 |
 | agency | Portland Police Bureau |
-| employment_status | Inactive |
+| employment_status | Active |
 | rank | Police Officer |
 | level |  |
 | classification |  |
@@ -12,11 +12,13 @@
 ## Employment
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
+| 12/17/2026 | Portland Police Bureau | Hired | Police Off |  |  |
 | 12/4/2025 | Portland Police Bureau | Resigned | Police Off |  |  |
 | 9/25/2025 | Portland Police Bureau | Hired | Police Off |  |  |
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
+| 12/17/2026 | Police Officer | Basic | Required |  |  | 6/17/2028 |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
@@ -28,6 +30,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 7/6/2028 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 2/8/2027 | M10-23A | DPSST Basic Police Course | Registered | 0.0 | 0.00 |
 | 3/6/2026 | M10-23A | DPSST Basic Police Course | Incomplete | 0.0 | 0.00 |
 | 1/22/2026 | REG2570C | INTOX 8000 (Hours included in Basic) | Passed | 0.0 | 0.00 |
 | 10/23/2025 | PDP1892B | 2025 FTEP New Hire Firearms | Passed | 0.0 | 25.00 |

@@ -21,6 +21,7 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
+| 12/8/2026 | Police Officer | Supervisory | App Recd |  |  |  |
 | 6/10/2008 | Police Officer | Advanced | Granted | 6/10/2008 |  |  |
 | 4/27/2004 | Police Officer | Intermediate | Granted | 4/27/2004 |  |  |
 | 1/17/2003 | Police Officer | Basic | Granted | 1/17/2003 |  |  |

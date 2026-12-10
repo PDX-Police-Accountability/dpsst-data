@@ -64,6 +64,13 @@ employment_records:
   classification: ''
   assignment: ''
 certification_records:
+- status_date: 12/8/2026
+  certificate: Police Officer
+  level: Basic
+  status: App Recd
+  certificate_date: ''
+  expiration_date: 10/7/2029
+  probation_date: ''
 - status_date: 8/12/2026
   certificate: Police Officer
   level: Supervisory
@@ -3439,5 +3446,9 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
-attribute_records: []
+attribute_records:
+- topic: Code of Ethics
+  value: Law Enforcement Signed
+  effective_date: 12/8/2026
+  expiration_date: ''
 education_records: []
