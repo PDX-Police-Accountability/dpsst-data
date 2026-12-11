@@ -40,6 +40,8 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/5/2027 | REQMGMT | REQUIRED TRAINING:  Management | Required | 0.0 | 0.00 |
+| 12/2/2026 | PDP1109E | 2026 Command Leadership Workshop | Passed | 0.0 | 4.00 |
+| 12/1/2026 | PDP2419E | 2026 Sergeants Leadership Workshop | Passed | 0.0 | 8.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Leadership 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/2/2026 | MISCMAIN | 2026 LE Basic 3 Year Leadership Maintenance Met | Completed | 0.0 | 0.00 |
 | 9/18/2026 | PDP1910D | 2025 Supervisor In-Service Leadership in Action | Passed | 0.0 | 1.00 |
@@ -50,6 +52,16 @@
 | 8/8/2026 | PDP2542D | 2026 Oregon State Lead Quick Facts | Passed | 0.0 | 0.25 |
 | 8/8/2026 | PDP0853D | 2026 OSHA Lead Exposure Quick Card | Passed | 0.0 | 0.25 |
 | 8/8/2026 | PDP0193D | 2026 PPB Lead Exposures Information | Passed | 0.0 | 0.25 |
+| 7/16/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
+| 7/16/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
+| 7/16/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
+| 7/16/2026 | PDP3289E | 2026-1 IS Patrol Vehicle Operations | Passed | 0.0 | 2.25 |
+| 7/15/2026 | PDP2009E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
+| 7/15/2026 | PDP1671E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
+| 7/15/2026 | PDP4400E | 2026-1 IS PT: Intent, Means,  Opportunity | Passed | 0.0 | 1.50 |
+| 7/15/2026 | PDP3046E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
+| 7/15/2026 | PDP2510E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
+| 7/15/2026 | PDP1917E | 2026-1 Taser Update | Passed | 0.0 | 2.25 |
 | 7/14/2026 | PDP1351D | Annual OSHA Heat Illness Prevention (CityLearner) | Passed | 0.0 | 0.50 |
 | 7/9/2026 | PDP1781D | 2026-2 Range Qualification Primary Firearm | Passed | 0.0 | 1.00 |
 | 7/6/2026 | PDP1781D | 2026-2 Range Qualification Primary Firearm | Passed | 0.0 | 1.00 |
@@ -63,6 +75,7 @@
 | 2/24/2026 | PDP3203C | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.50 |
 | 2/23/2026 | PDP0758C | 2026-1 IS PT: Intent, Means  Opportunity | Passed | 0.0 | 2.00 |
 | 2/23/2026 | PDP0054C | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.50 |
+| 2/23/2026 | PDP3307E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.50 |
 | 2/16/2026 | PDP3014C | 2026 DIR 0630.05 Vehicle Interventions  Pursuits | Passed | 0.0 | 0.25 |
 | 2/16/2026 | PDP4153C | 2026-2 CAO Analysis of PPB Related Laws, 2025 Leg | Passed | 0.0 | 0.25 |
 | 2/16/2026 | PDP3624C | DIR 0630.05 Vehicle Interventions  Pursuits | Passed | 0.0 | 0.25 |

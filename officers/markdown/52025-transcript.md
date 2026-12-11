@@ -38,6 +38,16 @@
 | 9/30/2026 | PDP3078D | 2026 Explosive Disposal Unit (MEDU) Weekly Trng | Passed | 0.0 | 9.00 |
 | 9/30/2026 | PDP3078D | 2026 Explosive Disposal Unit (MEDU) Weekly Trng | Instructed | 0.0 | 9.00 |
 | 9/24/2026 | PDP4169D | 2026 Axon Taser 7 Operator Certification Course | Passed | 0.0 | 1.00 |
+| 9/24/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
+| 9/24/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
+| 9/24/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
+| 9/24/2026 | PDP3289E | 2026-1 IS Patrol Vehicle Operations | Passed | 0.0 | 2.25 |
+| 9/23/2026 | PDP2009E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
+| 9/23/2026 | PDP1671E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
+| 9/23/2026 | PDP4400E | 2026-1 IS PT: Intent, Means,  Opportunity | Passed | 0.0 | 1.50 |
+| 9/23/2026 | PDP3046E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
+| 9/23/2026 | PDP2510E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
+| 9/23/2026 | PDP1917E | 2026-1 Taser Update | Passed | 0.0 | 2.25 |
 | 9/16/2026 | PDP2623D | 2026 Explosive Disposal Unit (MEDU) Weekly Trng | Passed | 0.0 | 9.00 |
 | 9/16/2026 | PDP2623D | 2026 Explosive Disposal Unit (MEDU) Weekly Trng | Instructed | 0.0 | 9.00 |
 | 9/14/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |

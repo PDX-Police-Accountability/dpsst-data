@@ -37,6 +37,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/1/2026
+  course: PDP2419E
+  title: 2026 Sergeants Leadership Workshop
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/21/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met
@@ -175,6 +181,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 3/25/2026
+  course: PDP3307E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 3/5/2026
   course: PDP4523C
   title: Annual CIU NTR Alarm Response Training - Reed

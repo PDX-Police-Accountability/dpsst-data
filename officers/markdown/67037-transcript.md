@@ -139,9 +139,9 @@
 | 5/25/2026 | PDP0002D | 2025 IS - PVO Stop Stick Hyperlink (External Trng) | Passed | 0.0 | 0.75 |
 | 5/25/2026 | PDP4153D | 2025 PVO-101/Stop Stick Training | Passed | 0.0 | 1.25 |
 | 5/25/2026 | PDP3646D | Patrol Vehicle Operations Policy [PVO101] | Passed | 0.0 | 0.50 |
+| 5/22/2026 | M10-23A | DPSST Basic Police Course | Passed | 0.0 | 640.00 |
 | 4/29/2026 | REG1885C | SFST-DID (Hours inlcuded in Basic) | Passed | 0.0 | 0.00 |
 | 4/9/2026 | REG4463C | INTOX 8000 (Hours included in Basic) | Passed | 0.0 | 0.00 |
-| 2/2/2026 | M10-23A | DPSST Basic Police Course | Registered | 0.0 | 0.00 |
 | 1/30/2026 | PDP3144C | ICS-200 Basic Inc Command System for Init Resp | Passed | 0.0 | 4.00 |
 | 1/30/2026 | PDP2803C | IS-700 National Inc Manag Systems | Passed | 0.0 | 4.00 |
 | 1/29/2026 | PDP1185C | ICS-100 Intro to Incident Command Syst | Passed | 0.0 | 2.00 |

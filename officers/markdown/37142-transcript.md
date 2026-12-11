@@ -52,6 +52,8 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/3/2026 | SPP0674E | Firarms Tactics | Passed | 0.0 | 1.00 |
 | 11/3/2026 | SPP2824E | Use of Force:Policy or Tactics | Passed | 0.0 | 1.50 |
+| 10/31/2026 | SPP0943E | October Legal Update | Passed | 0.0 | 1.00 |
+| 10/29/2026 | SPP3105E | Bloodborn Pathogens for First Responders | Passed | 0.0 | 1.00 |
 | 10/28/2026 | SPP0543E | October Legal Updates Use of Force | Passed | 0.0 | 1.00 |
 | 10/7/2026 | SPP3536D | Active Bystandership for Law Enforcement Ethics | Passed | 0.0 | 1.00 |
 | 10/7/2026 | SPP0029D | Active Bystandership for Law Enforcement | Passed | 0.0 | 3.00 |

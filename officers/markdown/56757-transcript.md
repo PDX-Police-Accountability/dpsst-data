@@ -41,6 +41,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/3/2026 | PPP4497E | MILO | Passed | 0.0 | 5.00 |
 | 9/16/2026 | PPP0689D | AB4 | Passed | 0.0 | 1.00 |
 | 5/21/2026 | VND4322C | 28 CFR 23 | Passed | 0.0 | 2.00 |
 | 5/21/2026 | PPP3215C | 28 CFR 23 | Passed | 0.0 | 2.00 |

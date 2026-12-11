@@ -38,8 +38,10 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 1/4/2027 | 27-0029 | DPSST Supervision | Registered | 0.0 | 0.00 |
+| 12/2/2026 | SAG2539E | Preventing Targeted Violence | Passed | 0.0 | 2.50 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/20/2026 | SAG2819E | Firearms - Night Range | Passed | 0.0 | 4.00 |
+| 9/17/2026 | SAG3316E | OHIA 2026 Major Crimes Conference | Passed | 0.0 | 20.00 |
 | 8/12/2026 | SAG2609D | Firearms | Passed | 0.0 | 2.00 |
 | 7/16/2026 | SAG1874D | Firearms | Passed | 0.0 | 1.00 |
 | 7/15/2026 | SAG2806D | Oregon Assest Forfeiture | Passed | 0.0 | 1.00 |

@@ -36,8 +36,29 @@
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/12/2026 | NGP0113E | Shaping an Ethical Workplace Culture | Passed | 0.0 | 1.00 |
 | 9/25/2026 | OSH4259D | SFST Refresher Course | Passed | 0.0 | 8.00 |
+| 9/7/2026 | NGP1527E | HazMat First Responder Awareness Level 1 | Passed | 0.0 | 1.50 |
 | 9/3/2026 | NGP2495D | Pistol, Rifle, 40mm training drills | Passed | 0.0 | 16.00 |
+| 9/2/2026 | NGP3384E | De-escalation Strategies and Techniques | Passed | 0.0 | 2.00 |
+| 9/2/2026 | NGP3156E | Defensive Tactics | Passed | 0.0 | 3.00 |
+| 9/2/2026 | NGP2599E | Interacting with the Mentally Ill | Passed | 0.0 | 1.00 |
+| 9/2/2026 | NGP2623E | Off-Duty, Safe, and Ready | Passed | 0.0 | 1.00 |
+| 9/2/2026 | NGP0743E | Use of Force | Passed | 0.0 | 2.00 |
+| 9/1/2026 | NGP0162E | Foundations of Ethics for Law Enforcement | Passed | 0.0 | 1.00 |
+| 9/1/2026 | NGP0991E | Force Response Decision Making  Report Writing | Passed | 0.0 | 3.00 |
+| 8/31/2026 | NGP1170E | Anti-Bias Training for Law Enforcement | Passed | 0.0 | 2.00 |
+| 8/31/2026 | NGP3018E | Bloodbourne Pathogens for First Responders | Passed | 0.0 | 1.00 |
+| 8/31/2026 | NGP3021E | Duty to Intercede | Passed | 0.0 | 1.00 |
 | 8/28/2026 | NGP3272D | Taser 10 CEW User Certification | Passed | 0.0 | 8.00 |
+| 7/16/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
+| 7/16/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
+| 7/16/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
+| 7/16/2026 | PDP3289E | 2026-1 IS Patrol Vehicle Operations | Passed | 0.0 | 2.25 |
+| 7/15/2026 | PDP2009E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
+| 7/15/2026 | PDP1671E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
+| 7/15/2026 | PDP4400E | 2026-1 IS PT: Intent, Means,  Opportunity | Passed | 0.0 | 1.50 |
+| 7/15/2026 | PDP3046E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
+| 7/15/2026 | PDP2510E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
+| 7/15/2026 | PDP1917E | 2026-1 Taser Update | Passed | 0.0 | 2.25 |
 | 6/26/2026 | PDP0976D | Annual OSHA Heat Illness Prevention (CityLearner) | Passed | 0.0 | 0.50 |
 | 6/10/2026 | PDP3134D | 2025-2026 Police Interceptor Utility Summary | Passed | 0.0 | 0.25 |
 | 6/10/2026 | PDP1781D | 2026-2 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |

@@ -40,6 +40,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/3/2026 | OCP3643E | Pursuit De-Brief and Policy Review | Passed | 0.0 | 0.25 |
+| 12/3/2026 | OCP4021E | Daily Training Bulletins | Passed | 0.0 | 7.15 |
 | 11/19/2026 | OCP0211E | Firearms/Use of Force | Instructed | 0.0 | 4.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/28/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |

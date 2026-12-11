@@ -100,6 +100,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/2/2026
+  course: PDP1109E
+  title: 2026 Command Leadership Workshop
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 10/26/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
@@ -268,6 +274,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 2/23/2026
+  course: PDP3307E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.50'
 - date: 2/9/2026
   course: PDP3014C
   title: 2026 DIR 0630.05 Vehicle Interventions  Pursuits

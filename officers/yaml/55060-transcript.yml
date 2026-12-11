@@ -296,6 +296,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 4/15/2026
+  course: PDP3307E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 4/1/2026
   course: PDP1418C
   title: 2026 Explosive Disposal Unit (MEDU) Weekly Trng

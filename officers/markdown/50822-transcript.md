@@ -35,6 +35,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/1/2026 | PDP2419E | 2026 Sergeants Leadership Workshop | Passed | 0.0 | 8.00 |
 | 10/29/2026 | PDP3997E | 2023 Video Evid Basics for the Police UoF Invest | Passed | 0.0 | 1.50 |
 | 10/29/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/5/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
@@ -45,6 +46,16 @@
 | 8/20/2026 | PDP0193D | 2026 PPB Lead Exposures Information | Passed | 0.0 | 0.25 |
 | 8/20/2026 | PDP1351D | Annual OSHA Heat Illness Prevention (CityLearner) | Passed | 0.0 | 0.50 |
 | 8/20/2026 | PDP0825D | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
+| 8/6/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
+| 8/6/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
+| 8/6/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
+| 8/6/2026 | PDP3289E | 2026-1 IS Patrol Vehicle Operations | Passed | 0.0 | 2.25 |
+| 8/5/2026 | PDP2009E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
+| 8/5/2026 | PDP1671E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
+| 8/5/2026 | PDP4400E | 2026-1 IS PT: Intent, Means,  Opportunity | Passed | 0.0 | 1.50 |
+| 8/5/2026 | PDP3046E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
+| 8/5/2026 | PDP2510E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
+| 8/5/2026 | PDP1917E | 2026-1 Taser Update | Passed | 0.0 | 2.25 |
 | 7/21/2026 | PDP1781D | 2026-2 Range Qualification Primary Firearm | Passed | 0.0 | 1.00 |
 | 6/8/2026 | PDP1622D | 2025 CAO Summaries of New Police Legislation | Passed | 0.0 | 0.25 |
 | 6/8/2026 | PDP3134D | 2025-2026 Police Interceptor Utility Summary | Passed | 0.0 | 0.25 |

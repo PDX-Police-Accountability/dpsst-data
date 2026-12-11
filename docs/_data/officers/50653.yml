@@ -57,6 +57,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/2/2026
+  course: PDP1109E
+  title: 2026 Command Leadership Workshop
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
@@ -111,6 +117,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 8/6/2026
+  course: PDP3289E
+  title: 2026-1 IS Patrol Vehicle Operations
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
+- date: 8/5/2026
+  course: PDP1671E
+  title: 2026-1 IS Firearms Range
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
 - date: 7/23/2026
   course: PDP0969D
   title: 2026 DIR 0630.05 Vehicle Interventions  Pursuits
@@ -239,6 +257,12 @@ training_records:
   hours: '2.00'
 - date: 2/23/2026
   course: PDP0054C
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.50'
+- date: 2/23/2026
+  course: PDP3307E
   title: '2026-1 IS Public Order: Crowd Theory'
   status: Passed
   score: '0.0'

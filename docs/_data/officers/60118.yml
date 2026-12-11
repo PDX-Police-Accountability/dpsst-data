@@ -61,6 +61,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/6/2026
+  course: PDS4201E
+  title: Traffic Incident Management Training
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance

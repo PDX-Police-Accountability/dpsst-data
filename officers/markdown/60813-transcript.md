@@ -35,6 +35,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/6/2026 | OSH1902E | OSP - Use of Force Decision Making and Tactics | Passed | 0.0 | 3.00 |
 | 11/25/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/22/2026 | OSH4270E | OSP Ethics 2026 | Passed | 0.0 | 1.00 |
 | 10/27/2026 | OSH3611E | OSP 3rd Trimester Firearms | Passed | 0.0 | 3.00 |

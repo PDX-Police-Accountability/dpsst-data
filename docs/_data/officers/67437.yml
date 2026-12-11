@@ -414,6 +414,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
+- date: 9/25/2026
+  course: M10-23A
+  title: DPSST Basic Police Course
+  status: Passed
+  score: '0.0'
+  hours: '640.00'
 - date: 9/2/2026
   course: REG3783D
   title: SFST-DID (Hours included in Basic)
@@ -456,12 +462,6 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
-- date: 5/25/2026
-  course: M10-23A
-  title: DPSST Basic Police Course
-  status: Registered
-  score: '0.0'
-  hours: '0.00'
 - date: 5/21/2026
   course: PDP3398C
   title: TEEX WMD/Terrorism Awareness for Emer Resp

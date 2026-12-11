@@ -199,6 +199,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
+- date: 4/15/2026
+  course: PDP3307E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 4/3/2026
   course: OSH3543C
   title: 2026 OREGON DUII TASK FORCE TRAINING CONF. (DAY 2)

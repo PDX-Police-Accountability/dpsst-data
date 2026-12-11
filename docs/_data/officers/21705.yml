@@ -92,6 +92,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/17/2026
+  course: PDP3548E
+  title: 2026 Moral Injury-Recognizing It
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 11/6/2025
   course: PDP3797C
   title: 2025 EAP Annual Member Training

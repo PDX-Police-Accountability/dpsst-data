@@ -47,6 +47,7 @@
 | 11/24/2026 | BVP0968E | Hazardous Materials | Passed | 0.0 | 0.50 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/23/2026 | BVP3972E | EVOC IST October 2026 102326 | Passed | 0.0 | 3.00 |
+| 10/14/2026 | HBS1474E | TNT-Ballistic Breaching  Hostage Rescue | Passed | 0.0 | 9.00 |
 | 10/6/2026 | BVP0130E | Evacuation / Fire Extinguisher | Passed | 0.0 | 0.50 |
 | 10/6/2026 | BVP0512E | Motivational Ethics | Passed | 0.0 | 1.75 |
 | 10/6/2026 | BVP4402E | Collection and Preservation of Evidence | Passed | 0.0 | 0.25 |

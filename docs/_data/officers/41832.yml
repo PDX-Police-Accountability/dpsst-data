@@ -82,6 +82,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/2/2026
+  course: PDP1109E
+  title: 2026 Command Leadership Workshop
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 10/19/2026
   course: PDP3233D
   title: 2026 Command In-Service
@@ -208,6 +214,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 3/13/2026
+  course: PDP2348E
+  title: L0950 All-Hazards Spec Incident Commander
+  status: Passed
+  score: '0.0'
+  hours: '40.00'
 - date: 3/5/2026
   course: PDP2116C
   title: OR Exec Development Institute Annual Session

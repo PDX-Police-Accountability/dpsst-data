@@ -63,12 +63,30 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/7/2026
+  course: OCP3980E
+  title: SFST Refresher
+  status: Instructed
+  score: '0.0'
+  hours: '4.00'
+- date: 12/3/2026
+  course: OCP4021E
+  title: Daily Training Bulletins
+  status: Passed
+  score: '0.0'
+  hours: '7.15'
 - date: 11/30/2026
   course: OCP4412E
   title: ORS 475.898 Briefing Training
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 11/19/2026
+  course: OCP4207E
+  title: Firearms/Use of Force
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
@@ -87,6 +105,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '3.50'
+- date: 10/6/2026
+  course: REG3899E
+  title: RADAR-LIDAR Agency Practical
+  status: Instructed
+  score: '0.0'
+  hours: '16.00'
+- date: 9/27/2026
+  course: REG3899E
+  title: RADAR-LIDAR Agency Practical
+  status: Instructed
+  score: '0.0'
+  hours: '16.00'
 - date: 9/9/2026
   course: OCP4112D
   title: Effects of Sleep and Mental Health

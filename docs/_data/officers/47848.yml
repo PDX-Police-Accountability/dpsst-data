@@ -253,6 +253,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.50'
+- date: 2/23/2026
+  course: PDP3307E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.50'
 - date: 2/17/2026
   course: PDP3709C
   title: 2025-10 CAO Updates Disorderly Conduct  ORS

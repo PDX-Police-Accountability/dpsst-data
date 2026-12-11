@@ -62,6 +62,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/3/2026
+  course: OCP4021E
+  title: Daily Training Bulletins
+  status: Passed
+  score: '0.0'
+  hours: '7.15'
 - date: 11/30/2026
   course: OCP4412E
   title: ORS 475.898 Briefing Training

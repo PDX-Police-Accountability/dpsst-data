@@ -52,6 +52,7 @@
 | 8/6/2026 | PDP0193D | 2026 PPB Lead Exposures Information | Passed | 0.0 | 0.25 |
 | 8/6/2026 | PDP3530D | Safe Training Procedures Video | Passed | 0.0 | 0.25 |
 | 8/3/2026 | PDP0852D | 2026 Patrol Rifle Operator Summer In-Service | Passed | 0.0 | 10.00 |
+| 7/23/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
 | 6/15/2026 | PDP1622D | 2025 CAO Summaries of New Police Legislation | Passed | 0.0 | 0.25 |
 | 6/15/2026 | PDP3134D | 2025-2026 Police Interceptor Utility Summary | Passed | 0.0 | 0.25 |
 | 5/25/2026 | PDP0775D | 2026-2 Range Qualification 40mm Less Lethal | Passed | 0.0 | 0.50 |

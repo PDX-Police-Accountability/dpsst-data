@@ -93,6 +93,7 @@
 | 9/30/2026 | PDP2871D | Emergency Operations Plan (EOP) | Passed | 0.0 | 0.25 |
 | 9/30/2026 | PDP3672D | School Emergency Actions | Passed | 0.0 | 0.25 |
 | 9/28/2026 | PDP4076D | [PVO-101] Patrol Vehicle Operations Policy v2 | Passed | 0.0 | 0.50 |
+| 9/25/2026 | M10-23A | DPSST Basic Police Course | Passed | 0.0 | 640.00 |
 | 9/2/2026 | REG3783D | SFST-DID (Hours included in Basic) | Passed | 0.0 | 0.00 |
 | 8/13/2026 | REG3111D | INTOX 8000 (Hours included in Basic) | Passed | 0.0 | 0.00 |
 | 7/2/2026 | PDP1901D | New Radar Lidar Operator Course | Passed | 0.0 | 12.00 |
@@ -100,7 +101,6 @@
 | 6/29/2026 | PDP0976D | Annual OSHA Heat Illness Prevention (CityLearner) | Passed | 0.0 | 0.50 |
 | 6/29/2026 | PDP2984D | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
 | 6/2/2026 | PDP1622D | 2025 CAO Summaries of New Police Legislation | Passed | 0.0 | 0.25 |
-| 5/25/2026 | M10-23A | DPSST Basic Police Course | Registered | 0.0 | 0.00 |
 | 5/21/2026 | PDP3398C | TEEX WMD/Terrorism Awareness for Emer Resp | Passed | 0.0 | 8.00 |
 | 5/20/2026 | PDP3714C | FTEP New Hire Firearms | Passed | 0.0 | 25.00 |
 | 5/20/2026 | PDP1525C | LEDS Certification | Passed | 0.0 | 3.00 |

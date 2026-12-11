@@ -38,10 +38,15 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/7/2026 | OCP3980E | SFST Refresher | Instructed | 0.0 | 4.00 |
+| 12/3/2026 | OCP4021E | Daily Training Bulletins | Passed | 0.0 | 7.15 |
 | 11/30/2026 | OCP4412E | ORS 475.898 Briefing Training | Passed | 0.0 | 0.25 |
+| 11/19/2026 | OCP4207E | Firearms/Use of Force | Passed | 0.0 | 2.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/28/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/8/2026 | OCP1453D | Firearms/Use of Force | Passed | 0.0 | 3.50 |
+| 10/6/2026 | REG3899E | RADAR-LIDAR Agency Practical | Instructed | 0.0 | 16.00 |
+| 9/27/2026 | REG3899E | RADAR-LIDAR Agency Practical | Instructed | 0.0 | 16.00 |
 | 9/9/2026 | OCP4112D | Effects of Sleep and Mental Health | Passed | 0.0 | 0.50 |
 | 8/27/2026 | OCP1670D | Huerta-Contretas  Almestica Case Law Update | Passed | 0.0 | 0.75 |
 | 8/27/2026 | OCP4506D | 40 MM / OC re-certification | Passed | 0.0 | 0.75 |

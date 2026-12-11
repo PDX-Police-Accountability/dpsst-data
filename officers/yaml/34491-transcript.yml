@@ -76,6 +76,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/2/2026
+  course: PDP1109E
+  title: 2026 Command Leadership Workshop
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
+- date: 11/17/2026
+  course: PDP3548E
+  title: 2026 Moral Injury-Recognizing It
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/22/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
@@ -256,6 +268,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 5/6/2026
+  course: PDP3307E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 3/13/2026
   course: PDP2511C
   title: 2026 Rapid Response team (RRT) Monthly Training
@@ -282,6 +300,12 @@ training_records:
   hours: '0.25'
 - date: 2/23/2026
   course: PDP0054C
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.50'
+- date: 2/23/2026
+  course: PDP3307E
   title: '2026-1 IS Public Order: Crowd Theory'
   status: Passed
   score: '0.0'

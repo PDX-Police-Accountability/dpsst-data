@@ -55,6 +55,12 @@ training_records:
   status: Registered
   score: '0.0'
   hours: '0.00'
+- date: 11/24/2026
+  course: PDP0688E
+  title: FTEP New Hire Firearms
+  status: Passed
+  score: '0.0'
+  hours: '25.00'
 - date: 11/19/2026
   course: PDP1469E
   title: First Aid CPR Certification

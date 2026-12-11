@@ -62,6 +62,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/4/2026
+  course: OSH1585E
+  title: DT2/ TASER
+  status: Instructed
+  score: '0.0'
+  hours: '4.00'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance

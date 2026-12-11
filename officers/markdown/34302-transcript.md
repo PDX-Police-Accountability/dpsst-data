@@ -39,6 +39,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/7/2026 | GSP1384E | Airway Circulatory Training And Response | Passed | 0.0 | 2.00 |
+| 12/7/2026 | GSP4007E | Inclusion and Belonging | Passed | 0.0 | 3.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/27/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/23/2026 | GSP1357E | SFST Refresher with Wet Lab | Instructed | 0.0 | 10.00 |

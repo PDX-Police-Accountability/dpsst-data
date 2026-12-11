@@ -113,6 +113,30 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 8/26/2026
+  course: PPP4495E
+  title: Manager as Coach
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 8/11/2026
+  course: PPP2979E
+  title: Mass Shooting Response  Investigation
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 5/19/2026
+  course: PPP0628E
+  title: Swatting and Hoax Bomb Training
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 5/7/2026
+  course: PPP1952E
+  title: ALEAN Conference
+  status: Passed
+  score: '0.0'
+  hours: '11.00'
 - date: 3/11/2026
   course: PPP1747C
   title: District Attorney Updates with DA Nathan Vasquez

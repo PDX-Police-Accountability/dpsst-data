@@ -39,6 +39,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 10/28/2026 | BBP3877E | Tactical training/Pistol and Rifle qualification | Passed | 0.0 | 6.00 |
+| 10/23/2026 | REG3899E | RADAR-LIDAR Agency Practical | Passed | 0.0 | 16.00 |
 | 10/13/2026 | BPT3442D | RADAR/LIDAR Operator Course | Passed | 0.0 | 8.00 |
 | 10/10/2026 | BNS0837D | Intoxilyzer 8000 ReCert | Passed | 0.0 | 6.00 |
 | 6/30/2026 | PDP1622D | 2025 CAO Summaries of New Police Legislation | Passed | 0.0 | 0.25 |

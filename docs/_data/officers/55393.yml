@@ -38,6 +38,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/17/2026
+  course: PDP3548E
+  title: 2026 Moral Injury-Recognizing It
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/21/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met
@@ -200,6 +206,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 5/13/2026
+  course: PDP3307E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 4/22/2026
   course: PDP1332C
   title: 2026 Focused Intervention Team (FIT) Training

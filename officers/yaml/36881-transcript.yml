@@ -68,6 +68,12 @@ training_records:
   status: Registered
   score: '0.0'
   hours: '0.00'
+- date: 12/2/2026
+  course: SAG2539E
+  title: Preventing Targeted Violence
+  status: Passed
+  score: '0.0'
+  hours: '2.50'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
@@ -80,6 +86,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 9/17/2026
+  course: SAG3316E
+  title: OHIA 2026 Major Crimes Conference
+  status: Passed
+  score: '0.0'
+  hours: '20.00'
 - date: 8/12/2026
   course: SAG2609D
   title: Firearms

@@ -12,6 +12,7 @@
 ## Employment
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
+| 12/3/2026 | Portland Police Bureau | Return LOA | Police Off |  |  |
 | 4/1/2026 | Portland Police Bureau | LOA | Police Off |  |  |
 | 11/9/2023 | Portland Police Bureau | Hired | Police Off |  |  |
 ## Certification
@@ -22,7 +23,7 @@
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
 | Maintenance Requirements | LE Annual | 1/1/2026 | 12/31/2026 |
-| Maintenance Requirements | LE Basic 3 Year | 1/1/2025 | 12/31/2027 |
+| Maintenance Requirements | LE Basic 3 Year | 1/1/2025 | 12/31/2028 |
 | Code of Ethics | Law Enforcement Signed | 11/27/2023 |  |
 | Maintenance Requirements | First Aid/CPR Required | 1/1/1900 | 9/2/2026 |
 ## Education

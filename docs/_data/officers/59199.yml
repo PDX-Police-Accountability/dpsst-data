@@ -110,6 +110,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '3.00'
+- date: 11/6/2026
+  course: VND2782E
+  title: Combat First Aid
+  status: Instructed
+  score: '0.0'
+  hours: '2.00'
 - date: 11/5/2026
   course: VND0102E
   title: Digital Forensics

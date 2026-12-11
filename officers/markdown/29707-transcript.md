@@ -46,6 +46,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 10/13/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 11/30/2026 | SMS2087E | Intoxilyzer 8000 | Passed | 0.0 | 6.00 |
 | 11/10/2026 | 26-0004 | DPSST Basic Police COD Self-Study | Passed | 0.0 | 80.00 |
 | 4/14/2026 | GVP2606D | Taser 10 Operator Certification Course | Passed | 0.0 | 8.00 |
 | 12/1/2022 | PDP36927 | 2022-5 CAO Legal Updates for 05/2022 | Passed | 0.0 | 0.25 |

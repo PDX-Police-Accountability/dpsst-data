@@ -54,18 +54,144 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 9/7/2026
+  course: NGP1527E
+  title: HazMat First Responder Awareness Level 1
+  status: Passed
+  score: '0.0'
+  hours: '1.50'
 - date: 9/3/2026
   course: NGP2495D
   title: Pistol, Rifle, 40mm training drills
   status: Passed
   score: '0.0'
   hours: '16.00'
+- date: 9/2/2026
+  course: NGP3384E
+  title: De-escalation Strategies and Techniques
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 9/2/2026
+  course: NGP3156E
+  title: Defensive Tactics
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
+- date: 9/2/2026
+  course: NGP2599E
+  title: Interacting with the Mentally Ill
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 9/2/2026
+  course: NGP2623E
+  title: Off-Duty, Safe, and Ready
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 9/2/2026
+  course: NGP0743E
+  title: Use of Force
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 9/1/2026
+  course: NGP0162E
+  title: Foundations of Ethics for Law Enforcement
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 9/1/2026
+  course: NGP0991E
+  title: Force Response Decision Making  Report Writing
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
+- date: 8/31/2026
+  course: NGP1170E
+  title: Anti-Bias Training for Law Enforcement
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 8/31/2026
+  course: NGP3018E
+  title: Bloodbourne Pathogens for First Responders
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 8/31/2026
+  course: NGP3021E
+  title: Duty to Intercede
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 8/28/2026
   course: NGP3272D
   title: Taser 10 CEW User Certification
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 7/16/2026
+  course: PDP2536E
+  title: 2026-1 IS Able
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
+- date: 7/16/2026
+  course: PDP2692E
+  title: 2026-1 IS Control Tactics
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
+- date: 7/16/2026
+  course: PDP3751E
+  title: 2026-1 IS Legal Updates
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
+- date: 7/16/2026
+  course: PDP3289E
+  title: 2026-1 IS Patrol Vehicle Operations
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
+- date: 7/15/2026
+  course: PDP2009E
+  title: '2026-1 IS CIT: Extreme Risk Protection Orders'
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 7/15/2026
+  course: PDP1671E
+  title: 2026-1 IS Firearms Range
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
+- date: 7/15/2026
+  course: PDP4400E
+  title: '2026-1 IS PT: Intent, Means,  Opportunity'
+  status: Passed
+  score: '0.0'
+  hours: '1.50'
+- date: 7/15/2026
+  course: PDP3046E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 7/15/2026
+  course: PDP2510E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 7/15/2026
+  course: PDP1917E
+  title: 2026-1 Taser Update
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
 - date: 6/26/2026
   course: PDP0976D
   title: Annual OSHA Heat Illness Prevention (CityLearner)

@@ -36,6 +36,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/7/2026 | GSP4007E | Inclusion and Belonging | Passed | 0.0 | 3.00 |
+| 12/7/2026 | GSP1384E | Airway Circulatory Training And Response | Passed | 0.0 | 2.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/7/2026 | GSP1289E | Handgun In-service | Passed | 0.0 | 10.00 |
 | 8/31/2026 | GSP3564D | 2026 Ethics Training | Passed | 0.0 | 1.00 |

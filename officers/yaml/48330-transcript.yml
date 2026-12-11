@@ -63,6 +63,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/7/2026
+  course: GSP1384E
+  title: Airway Circulatory Training And Response
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 12/7/2026
+  course: GSP4007E
+  title: Inclusion and Belonging
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance

@@ -194,6 +194,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 4/22/2026
+  course: PDP3307E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 4/17/2026
   course: PDP2148C
   title: 2026 Annual Honor Guard In-Service

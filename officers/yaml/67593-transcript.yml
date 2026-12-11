@@ -48,6 +48,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 10/23/2026
+  course: REG4543E
+  title: SFST-DID (Hours included in Basic)
+  status: Passed
+  score: '0.0'
+  hours: '0.00'
 - date: 10/8/2026
   course: REG0355D
   title: INTOX 8000 (Hours included in Basic)

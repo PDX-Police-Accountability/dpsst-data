@@ -43,6 +43,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/6/2026
+  course: OSH1902E
+  title: OSP - Use of Force Decision Making and Tactics
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance

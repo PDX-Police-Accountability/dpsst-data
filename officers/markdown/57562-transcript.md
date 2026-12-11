@@ -38,6 +38,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/3/2026 | OCP4021E | Daily Training Bulletins | Passed | 0.0 | 7.15 |
 | 11/30/2026 | OCP4412E | ORS 475.898 Briefing Training | Passed | 0.0 | 0.25 |
 | 11/23/2026 | OCP4119E | Defensive Tactics | Instructed | 0.0 | 4.00 |
 | 11/23/2026 | OCP2753E | Taser Certification | Instructed | 0.0 | 4.00 |

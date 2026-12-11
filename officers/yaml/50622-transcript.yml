@@ -75,6 +75,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/3/2026
+  course: OCP3643E
+  title: Pursuit De-Brief and Policy Review
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 12/3/2026
+  course: OCP4021E
+  title: Daily Training Bulletins
+  status: Passed
+  score: '0.0'
+  hours: '7.15'
 - date: 11/19/2026
   course: OCP0211E
   title: Firearms/Use of Force

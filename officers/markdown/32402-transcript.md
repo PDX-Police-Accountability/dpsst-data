@@ -37,6 +37,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/30/2026 | HBS2946E | InService Session #2 EVO | Passed | 0.0 | 4.50 |
+| 11/30/2026 | HBS3953E | InService Session #2 Firearms | Passed | 0.0 | 4.50 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/30/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 7/15/2026 | HBS3268D | 37th Annual ACFE Fraud Conf - Behavioral Ethics | Passed | 0.0 | 2.00 |

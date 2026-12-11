@@ -76,6 +76,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/2/2026
+  course: PDP1109E
+  title: 2026 Command Leadership Workshop
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 10/20/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met
@@ -238,6 +244,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 5/6/2026
+  course: PDP3307E
+  title: '2026-1 IS Public Order: Crowd Theory'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 4/2/2026
   course: PDP1237D
   title: 2026 DIR 0630.05 Vehicle Interventions  Pursuits

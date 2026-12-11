@@ -75,6 +75,24 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/7/2026
+  course: PDA2307E
+  title: CARE CDD - Executive Level
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
+- date: 12/7/2026
+  course: PDA2331E
+  title: Pursuit Management
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
+- date: 11/30/2026
+  course: PDA0569E
+  title: Intro to LEO Near Miss Reporting System
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/25/2026
   course: PDA1602E
   title: CARE - Comm. Defined Disorder
@@ -93,6 +111,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 11/17/2026
+  course: PDA0464E
+  title: After Action Review / Reporting
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/13/2026
   course: PDA2127E
   title: Handgun Firearms

@@ -52,6 +52,20 @@ employment_records:
   classification: ''
   assignment: ''
 certification_records:
+- status_date: 2/15/2020
+  certificate: Corrections Officer
+  level: Basic
+  status: Expired
+  certificate_date: 12/9/1994
+  expiration_date: ''
+  probation_date: ''
+- status_date: 2/15/2020
+  certificate: Corrections Officer
+  level: Intermediate
+  status: Expired
+  certificate_date: 7/3/1997
+  expiration_date: ''
+  probation_date: ''
 - status_date: 11/22/2010
   certificate: Police Officer
   level: Advanced
@@ -73,21 +87,13 @@ certification_records:
   certificate_date: 7/16/1998
   expiration_date: ''
   probation_date: ''
-- status_date: 12/24/1997
-  certificate: Corrections Officer
-  level: Basic
-  status: Lapsed
-  certificate_date: 12/9/1994
-  expiration_date: ''
-  probation_date: ''
-- status_date: 12/24/1997
-  certificate: Corrections Officer
-  level: Intermediate
-  status: Lapsed
-  certificate_date: 7/3/1997
-  expiration_date: ''
-  probation_date: ''
 training_records:
+- date: 11/17/2026
+  course: PDP3548E
+  title: 2026 Moral Injury-Recognizing It
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/9/2026
   course: PDP4314D
   title: 2026 Rapid Response team (RRT) Monthly Training

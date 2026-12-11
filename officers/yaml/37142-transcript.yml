@@ -156,6 +156,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.50'
+- date: 10/31/2026
+  course: SPP0943E
+  title: October Legal Update
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 10/29/2026
+  course: SPP3105E
+  title: Bloodborn Pathogens for First Responders
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 10/28/2026
   course: SPP0543E
   title: October Legal Updates Use of Force
