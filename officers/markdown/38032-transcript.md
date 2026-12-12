@@ -36,6 +36,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/24/2026 | REG0723E | Active Threat | Instructed | 0.0 | 7.00 |
 | 6/25/2026 | REG3223D | Ethics Maintenance Session | Passed | 0.0 | 1.00 |
 | 6/25/2026 | REG4134D | Kirkpatrick Model Overview | Passed | 0.0 | 1.50 |
 | 6/25/2026 | REG4625D | Training Consistancy Workshop | Passed | 0.0 | 2.00 |

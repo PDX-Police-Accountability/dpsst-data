@@ -42,6 +42,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/7/2026
+  course: OCP4360E
+  title: Adult / Child First Aid / CPR
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 12/3/2026
   course: OCP4021E
   title: Daily Training Bulletins
@@ -1311,6 +1317,10 @@ attribute_records:
   value: LE Basic 3 Year
   effective_date: 1/1/2027
   expiration_date: 12/31/2029
+- topic: Certification Cards
+  value: First Aid and CPR
+  effective_date: 12/7/2026
+  expiration_date: 12/7/2028
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 1/15/2025

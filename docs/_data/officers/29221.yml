@@ -119,6 +119,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/8/2026
+  course: BNP4036E
+  title: Daylight/Lowlight Handgun/Rifle Qualification
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/23/2026
   course: BNP3608E
   title: CPR/First Aid/AED

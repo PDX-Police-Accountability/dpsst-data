@@ -34,6 +34,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/24/2026 | REG0723E | Active Threat | Instructed | 0.0 | 7.00 |
 | 6/24/2026 | REG3217D | Use Of Force Maintenance Session | Passed | 0.0 | 2.00 |
 | 6/24/2026 | REG3754D | Curriculum Revision Process | Passed | 0.0 | 2.00 |
 | 6/23/2026 | REG1272D | Safety Training | Passed | 0.0 | 8.00 |

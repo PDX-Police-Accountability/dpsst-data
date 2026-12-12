@@ -43,6 +43,8 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/4/2026 | ALP4249E | FBI LEEDA Executive Leadership Institute | Passed | 0.0 | 28.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 10/22/2026 | OSH3299E | Oregon House Bill 4138 | Passed | 0.0 | 1.00 |
+| 10/20/2026 | OSH3874E | Critical Incidents, Ethics  Leadership | Passed | 0.0 | 1.00 |
 | 10/14/2026 | OSH0404D | OSP Ethics 2026 | Passed | 0.0 | 1.00 |
 | 10/13/2026 | OSH0717D | Restoring Standards and Strengthing Culture | Passed | 0.0 | 1.00 |
 | 9/23/2026 | OSH3126E | MCS Carlson Sex Abuse Case Study | Passed | 0.0 | 2.00 |

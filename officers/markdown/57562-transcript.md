@@ -27,6 +27,7 @@
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
 | Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
+| Certification Cards | First Aid and CPR | 12/6/2026 | 12/6/2028 |
 | Certification Cards | First Aid and CPR | 1/20/2025 | 1/20/2027 |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2025 | 12/31/2027 |
 | Code of Ethics | Law Enforcement Signed | 9/12/2021 |  |
@@ -38,6 +39,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/6/2026 | OCP0198E | Adult / Child First Aid / CPR | Passed | 0.0 | 2.00 |
 | 12/3/2026 | OCP4021E | Daily Training Bulletins | Passed | 0.0 | 7.15 |
 | 11/30/2026 | OCP4412E | ORS 475.898 Briefing Training | Passed | 0.0 | 0.25 |
 | 11/23/2026 | OCP4119E | Defensive Tactics | Instructed | 0.0 | 4.00 |

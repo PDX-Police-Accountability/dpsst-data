@@ -40,6 +40,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/9/2026 | OCP3399E | Modivational Interviewing | Passed | 0.0 | 0.25 |
 | 12/3/2026 | OCP3643E | Pursuit De-Brief and Policy Review | Passed | 0.0 | 0.25 |
 | 12/3/2026 | OCP4021E | Daily Training Bulletins | Passed | 0.0 | 7.15 |
 | 11/19/2026 | OCP0211E | Firearms/Use of Force | Instructed | 0.0 | 4.00 |

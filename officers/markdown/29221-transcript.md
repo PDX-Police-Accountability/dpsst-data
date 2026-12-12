@@ -48,6 +48,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/8/2026 | BNP4036E | Daylight/Lowlight Handgun/Rifle Qualification | Passed | 0.0 | 0.50 |
 | 11/23/2026 | BNP3608E | CPR/First Aid/AED | Passed | 0.0 | 2.00 |
 | 11/20/2026 | BNP1295E | Bend PD Ethics | Instructed | 0.0 | 1.00 |
 | 10/22/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |

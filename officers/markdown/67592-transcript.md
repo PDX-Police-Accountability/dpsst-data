@@ -29,6 +29,10 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/18/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 12/7/2026 | PDP0381E | FTEP Post PVO Stop Sticks-Box In | Passed | 0.0 | 4.00 |
+| 12/2/2026 | PDP1589E | FTEP Report Writing | Passed | 0.0 | 4.00 |
+| 12/2/2026 | PDP1531E | Body Worn Camera | Passed | 0.0 | 3.00 |
+| 12/1/2026 | PDP0929E | FTEP Control Tactics-Searches | Passed | 0.0 | 2.00 |
 | 11/30/2026 | PDP3971E | FTEP Post DPSST Control Tactics | Passed | 0.0 | 4.00 |
 | 11/24/2026 | PDP0275E | FTEP Geography | Passed | 0.0 | 3.00 |
 | 11/24/2026 | PDP1479E | FTEP Hazmat/WMD Gas Mask | Passed | 0.0 | 4.00 |

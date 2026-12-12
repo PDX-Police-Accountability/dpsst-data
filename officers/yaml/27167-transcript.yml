@@ -67,6 +67,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/24/2026
+  course: REG0723E
+  title: Active Threat
+  status: Instructed
+  score: '0.0'
+  hours: '7.00'
 - date: 6/24/2026
   course: REG3217D
   title: Use Of Force Maintenance Session

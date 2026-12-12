@@ -36,6 +36,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/24/2026 | REG0723E | Active Threat | Instructed | 0.0 | 7.00 |
 | 7/14/2026 | REG2191D | Role Player Indoc Training | Passed | 0.0 | 4.00 |
 | 5/27/2026 | REG2769D | SFST Instructor Hours | Instructed | 0.0 | 9.00 |
 | 8/25/2021 | PDP22491 | 2021-8 Tips  Tech Ballot Measure 110 - Update | Passed | 0.0 | 0.25 |

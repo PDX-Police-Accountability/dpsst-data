@@ -25,6 +25,7 @@
 | ----- | ----- | -------------- | --------------- |
 | Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2027 | 12/31/2029 |
+| Certification Cards | First Aid and CPR | 12/7/2026 | 12/7/2028 |
 | Certification Cards | First Aid and CPR | 1/15/2025 | 1/15/2027 |
 | Code of Ethics | Law Enforcement Signed | 10/10/2022 |  |
 ## Education
@@ -33,6 +34,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/7/2026 | OCP4360E | Adult / Child First Aid / CPR | Passed | 0.0 | 2.00 |
 | 12/3/2026 | OCP4021E | Daily Training Bulletins | Passed | 0.0 | 7.15 |
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/19/2026 | OCP0211E | Firearms/Use of Force | Passed | 0.0 | 2.00 |

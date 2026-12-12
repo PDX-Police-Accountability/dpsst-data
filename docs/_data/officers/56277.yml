@@ -92,6 +92,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 10/1/2026
+  course: BVP4069E
+  title: Police Mountain Bike Class
+  status: Passed
+  score: '0.0'
+  hours: '32.00'
 - date: 9/23/2026
   course: CAP0250D
   title: Vehicle Close Quarter Combat
