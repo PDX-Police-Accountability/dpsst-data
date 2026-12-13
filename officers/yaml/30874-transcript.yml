@@ -87,6 +87,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/1/2026
+  course: 26-0028
+  title: DPSST Middle Management F22 Equivalency
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
@@ -99,18 +105,6 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
-- date: 10/27/2026
-  course: REQMGMT
-  title: 'REQUIRED TRAINING:  Management'
-  status: Required
-  score: '0.0'
-  hours: '0.00'
-- date: 10/27/2026
-  course: MISCMAIN
-  title: 2026 LE Annual Maintenance Met
-  status: Completed
-  score: '0.0'
-  hours: '0.00'
 - date: 9/25/2026
   course: OAC1070D
   title: 'Beyond Report Writing: AI for LE'
