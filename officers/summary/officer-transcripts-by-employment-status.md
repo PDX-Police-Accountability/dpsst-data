@@ -1207,6 +1207,7 @@
 | Peach, Ava G. | 68028 | Portland Police Bureau | Active | Police Officer | Hired | 2026-12-17 | [md](../markdown/68028-transcript.md) - [yaml](../yaml/68028-transcript.yml) |
 | Blashishin, Dmitriy I. | 68029 | Portland Police Bureau | Active | Police Officer | Hired | 2026-12-17 | [md](../markdown/68029-transcript.md) - [yaml](../yaml/68029-transcript.yml) |
 | Boleyn, Bryce F. | 68030 | Portland Police Bureau | Active | Police Officer | Hired | 2026-12-17 | [md](../markdown/68030-transcript.md) - [yaml](../yaml/68030-transcript.yml) |
+| Chen, Kevin R. | 68043 | Portland Police Bureau | Active | Police Officer | Hired | 2026-12-17 | [md](../markdown/68043-transcript.md) - [yaml](../yaml/68043-transcript.yml) |
 | Freshour, Harold W. | 00771 | Portland Police Bureau | Inactive | Police Officer | Resigned | 1987-05-19 | [md](../markdown/00771-transcript.md) - [yaml](../yaml/00771-transcript.yml) |
 | Prechtl, Rolynn F. | 01909 | Portland Police Bureau | Inactive | Police Officer | Retired | 1998-12-01 | [md](../markdown/01909-transcript.md) - [yaml](../yaml/01909-transcript.yml) |
 | Nelson, Thomas W. | 04529 | Portland Police Bureau | Inactive | Detective | Retired | 2002-06-15 | [md](../markdown/04529-transcript.md) - [yaml](../yaml/04529-transcript.yml) |

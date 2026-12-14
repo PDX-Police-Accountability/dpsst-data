@@ -1924,3 +1924,4 @@
 | Peach, Ava G. | 68028 | Portland Police Bureau | Active | Police Officer | Hired | 2026-12-17 | [md](../markdown/68028-transcript.md) - [yaml](../yaml/68028-transcript.yml) |
 | Blashishin, Dmitriy I. | 68029 | Portland Police Bureau | Active | Police Officer | Hired | 2026-12-17 | [md](../markdown/68029-transcript.md) - [yaml](../yaml/68029-transcript.yml) |
 | Boleyn, Bryce F. | 68030 | Portland Police Bureau | Active | Police Officer | Hired | 2026-12-17 | [md](../markdown/68030-transcript.md) - [yaml](../yaml/68030-transcript.yml) |
+| Chen, Kevin R. | 68043 | Portland Police Bureau | Active | Police Officer | Hired | 2026-12-17 | [md](../markdown/68043-transcript.md) - [yaml](../yaml/68043-transcript.yml) |
