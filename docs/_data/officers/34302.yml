@@ -40,6 +40,13 @@ employment_records:
   classification: ''
   assignment: ''
 certification_records:
+- status_date: 2/15/2020
+  certificate: Corrections Officer
+  level: Basic
+  status: Expired
+  certificate_date: 8/28/2000
+  expiration_date: ''
+  probation_date: ''
 - status_date: 11/29/2012
   certificate: Police Officer
   level: Advanced
@@ -59,13 +66,6 @@ certification_records:
   level: Basic
   status: Granted
   certificate_date: 3/17/2006
-  expiration_date: ''
-  probation_date: ''
-- status_date: 12/17/2004
-  certificate: Corrections Officer
-  level: Basic
-  status: Lapsed
-  certificate_date: 8/28/2000
   expiration_date: ''
   probation_date: ''
 training_records:

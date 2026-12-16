@@ -53,6 +53,13 @@ certification_records:
   certificate_date: 9/25/2020
   expiration_date: ''
   probation_date: ''
+- status_date: 2/15/2020
+  certificate: Parole  Probation Officer
+  level: Basic
+  status: Expired
+  certificate_date: 11/5/2001
+  expiration_date: ''
+  probation_date: ''
 - status_date: 11/29/2010
   certificate: Police Officer
   level: Advanced
@@ -72,13 +79,6 @@ certification_records:
   level: Basic
   status: Granted
   certificate_date: 2/11/2005
-  expiration_date: ''
-  probation_date: ''
-- status_date: 7/14/2004
-  certificate: Parole  Probation Officer
-  level: Basic
-  status: Lapsed
-  certificate_date: 11/5/2001
   expiration_date: ''
   probation_date: ''
 training_records:

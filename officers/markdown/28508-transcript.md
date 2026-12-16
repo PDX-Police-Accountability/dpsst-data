@@ -20,9 +20,8 @@
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
 | 10/13/2025 | Police Officer | Advanced | Granted | 10/13/2025 |  |  |
-| 5/16/2011 | Police Officer | Basic | Granted | 5/16/2011 |  |  |
+| 5/16/2011 | Police Officer | Basic | Reactivatd | 2/9/2004 |  |  |
 | 5/16/2011 | Police Officer | Intermediate | Granted | 5/16/2011 |  |  |
-| 4/11/2010 | Police Officer | Basic | Lapsed | 2/9/2004 |  |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |

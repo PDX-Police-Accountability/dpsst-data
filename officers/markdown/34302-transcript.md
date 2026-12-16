@@ -20,10 +20,10 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
+| 2/15/2020 | Corrections Officer | Basic | Expired | 8/28/2000 |  |  |
 | 11/29/2012 | Police Officer | Advanced | Granted | 11/29/2012 |  |  |
 | 10/2/2008 | Police Officer | Intermediate | Granted | 10/2/2008 |  |  |
 | 3/17/2006 | Police Officer | Basic | Granted | 3/17/2006 |  |  |
-| 12/17/2004 | Corrections Officer | Basic | Lapsed | 8/28/2000 |  |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |

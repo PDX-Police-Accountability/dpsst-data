@@ -22,10 +22,10 @@
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
 | 9/25/2020 | Police Officer | Supervisory | Granted | 9/25/2020 |  |  |
+| 2/15/2020 | Parole  Probation Officer | Basic | Expired | 11/5/2001 |  |  |
 | 11/29/2010 | Police Officer | Advanced | Granted | 11/29/2010 |  |  |
 | 11/29/2010 | Police Officer | Intermediate | Granted | 11/29/2010 |  |  |
 | 2/11/2005 | Police Officer | Basic | Granted | 2/11/2005 |  |  |
-| 7/14/2004 | Parole  Probation Officer | Basic | Lapsed | 11/5/2001 |  |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
