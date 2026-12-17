@@ -39,6 +39,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/12/2026 | BBP2941E | Taser 10 Emergy Weapon | Passed | 0.0 | 8.00 |
 | 10/28/2026 | BBP3877E | Tactical training/Pistol and Rifle qualification | Passed | 0.0 | 6.00 |
 | 10/23/2026 | REG3899E | RADAR-LIDAR Agency Practical | Passed | 0.0 | 16.00 |
 | 10/13/2026 | BPT3442D | RADAR/LIDAR Operator Course | Passed | 0.0 | 8.00 |

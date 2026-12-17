@@ -124,12 +124,30 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/8/2026
+  course: PDP2950E
+  title: 2026 Crowd Management Incident Commander (CMIC)
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
 - date: 12/2/2026
   course: PDP1109E
   title: 2026 Command Leadership Workshop
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 11/17/2026
+  course: PDP1437E
+  title: '2026 Disability Series: Brain Injury'
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 11/17/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/19/2026
   course: PDP3233D
   title: 2026 Command In-Service

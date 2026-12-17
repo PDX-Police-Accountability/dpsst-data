@@ -92,6 +92,7 @@
 | 12/15/2023 | PDA3294A | 2023 Annual Firearms Training  Qualification | Passed | 0.0 | 4.00 |
 | 12/12/2023 | PDA4233A | Use of Force | Passed | 0.0 | 3.00 |
 | 12/12/2023 | PDA0372A | Securus Investigation Training | Passed | 0.0 | 2.00 |
+| 12/11/2023 | PDA0384E | Semi-Annual Legal Training: Privacy Act | Passed | 0.0 | 0.50 |
 | 9/21/2023 | SAG2607A | Financial Crimes  Digital Evidence Conference | Passed | 0.0 | 15.00 |
 | 8/22/2023 | BPT0333A | Struggle Well | Passed | 0.0 | 16.00 |
 | 5/12/2023 | PDS3342A | CPR/First Aid | Passed | 0.0 | 2.50 |

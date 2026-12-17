@@ -22,6 +22,7 @@
 | ----- | ----- | -------------- | --------------- |
 | Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2027 | 12/31/2029 |
+| Certification Cards | First Aid and CPR | 12/4/2026 | 12/4/2028 |
 | Certification Cards | First Aid and CPR | 1/18/2025 | 1/18/2027 |
 | Code of Ethics | Law Enforcement Signed | 2/27/2024 |  |
 | Code of Ethics | Law Enforcement Signed | 1/23/2023 |  |
@@ -31,7 +32,10 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/4/2026 | PDP4532E | CPR/First Aid | Passed | 0.0 | 1.00 |
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
+| 11/23/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 11/19/2026 | PDP2905E | 2026 Crisis Negotiation Team (CNT) Annual Training | Passed | 0.0 | 8.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/22/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/19/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |

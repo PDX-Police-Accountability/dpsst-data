@@ -34,6 +34,16 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/25/2026 | PDP0368E | 2026 Explosive Disposal Unit (MEDU) Weekly Trng | Passed | 0.0 | 9.00 |
+| 11/18/2026 | PDP0368E | 2026 Explosive Disposal Unit (MEDU) Weekly Trng | Passed | 0.0 | 9.00 |
+| 11/13/2026 | PDP2133E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
+| 11/2/2026 | PDP3568E | 2026 FTO In-Service - Presentation Slides | Passed | 0.0 | 0.75 |
+| 11/2/2026 | PDP2222E | 2026 FTO In-Service - PVO for FTO Video | Passed | 0.0 | 0.75 |
+| 11/2/2026 | PDP2529E | 2026 FTO In-Service -Tracwire Rolling Log Review | Passed | 0.0 | 0.25 |
+| 11/2/2026 | PDP1984E | 2026 FTO In-Service -  SEG Changes | Passed | 0.0 | 0.25 |
+| 11/2/2026 | PDP2357E | 2026 FTO In-Service -  Wellness 2.0 | Passed | 0.0 | 0.25 |
+| 11/2/2026 | PDP0314E | 2026 FTO In-Service - DA Report Writing for FTOs | Passed | 0.0 | 1.50 |
+| 11/2/2026 | PDP2114E | 2026 FTO In-Service - Make up Course | Passed | 0.0 | 3.75 |
 | 10/13/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/2/2026 | PDP2513D | 2026 Explosive Disposal Unit (MEDU) Weekly Trng | Passed | 0.0 | 9.00 |
 | 8/19/2026 | PDP0713D | 2026 Explosive Disposal Unit (MEDU) Weekly Trng | Passed | 0.0 | 9.00 |

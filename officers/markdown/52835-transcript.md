@@ -35,6 +35,11 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/11/2026 | PDP1052E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
+| 11/17/2026 | PDP2490E | 2026 Investigators IS - Mass Casualty Incidents | Passed | 0.0 | 1.75 |
+| 11/13/2026 | PDP2133E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
+| 11/12/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |
+| 11/5/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |
 | 10/27/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/9/2026 | PDP4314D | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
 | 10/8/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |

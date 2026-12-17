@@ -38,9 +38,11 @@
 | 11/19/2026 | OCS1832E | Pistol Mounted Optic Course | Passed | 0.0 | 20.00 |
 | 11/4/2026 | OCS0209E | 2026 Fall Patrol Rifle | Passed | 0.0 | 4.00 |
 | 9/28/2026 | OCS2025D | Shooting/Moving around vehicles, Shoot/No-Shoot | Passed | 0.0 | 1.00 |
+| 9/20/2026 | OCS1179E | Weapons Defense/Retention | Passed | 0.0 | 1.00 |
 | 8/21/2026 | OCS2306D | Marksmanship/Single Hand Shooting | Passed | 0.0 | 1.00 |
 | 7/29/2026 | OCS1503D | Draw Speed/Marksmanship, Movement | Passed | 0.0 | 1.00 |
 | 7/18/2026 | OCS2313D | Vehicle extractions | Passed | 0.0 | 1.00 |
+| 7/16/2026 | OCS1386E | Vehicle Extractions | Passed | 0.0 | 1.00 |
 | 6/30/2026 | OCS2360D | June 2026 Patrol Rifle | Passed | 0.0 | 1.00 |
 | 4/24/2026 | OCS2098C | 2026 Annual Handgun Qualification | Passed | 0.0 | 1.00 |
 | 4/24/2026 | OCS2002C | Peer Quarterly training | Passed | 0.0 | 4.00 |

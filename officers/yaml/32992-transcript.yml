@@ -78,6 +78,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/12/2026
+  course: BBP2941E
+  title: Taser 10 Emergy Weapon
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/28/2026
   course: BBP3877E
   title: Tactical training/Pistol and Rifle qualification

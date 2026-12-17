@@ -30,6 +30,7 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 9/8/2029 | PDP1012D | AA [ETH-101-H] Introduction to Ethics in Policing | Passed | 0.0 | 0.50 |
 | 7/29/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 11/20/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 11/11/2026 | PDP2021E | 2026-3 Advanced Academy Wellness | Passed | 0.0 | 8.50 |
 | 11/11/2026 | PDP1068E | 2026-3 Advanced Academy Control Tactics | Passed | 0.0 | 54.50 |
 | 11/11/2026 | PDP3282E | 2026-3 Advanced Academy Law | Passed | 0.0 | 29.00 |

@@ -54,6 +54,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '25.00'
+- date: 11/23/2026
+  course: PDP2469E
+  title: 2025 CAO Summaries of New Police Legislation
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/19/2026
   course: PDP1469E
   title: First Aid CPR Certification

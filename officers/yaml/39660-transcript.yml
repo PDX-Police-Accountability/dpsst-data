@@ -38,6 +38,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/15/2026
+  course: PDP0587E
+  title: Cybersecurity Awareness for City Employees
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 6/4/2026
   course: PDP3134D
   title: 2025-2026 Police Interceptor Utility Summary

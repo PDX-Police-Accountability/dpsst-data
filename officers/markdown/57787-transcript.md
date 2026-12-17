@@ -34,6 +34,10 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/1/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
+| 11/19/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 11/12/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 27.00 |
+| 11/5/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |
 | 9/16/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 8/20/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |
 | 8/20/2026 | PDP1796D | 2026 Lead Screening Consent Form | Passed | 0.0 | 0.25 |

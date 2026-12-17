@@ -40,9 +40,11 @@
 | 10/29/2026 | OCS0862E | Use of Force Decision Making MILO | Passed | 0.0 | 1.00 |
 | 10/15/2026 | OCS0979E | October ITF DTs | Passed | 0.0 | 1.00 |
 | 9/28/2026 | OCS2025D | Shooting/Moving around vehicles, Shoot/No-Shoot | Passed | 0.0 | 1.00 |
+| 9/20/2026 | OCS1179E | Weapons Defense/Retention | Passed | 0.0 | 1.00 |
 | 8/21/2026 | OCS2306D | Marksmanship/Single Hand Shooting | Passed | 0.0 | 1.00 |
 | 7/29/2026 | OCS1503D | Draw Speed/Marksmanship, Movement | Passed | 0.0 | 1.00 |
 | 7/18/2026 | OCS2313D | Vehicle extractions | Passed | 0.0 | 1.00 |
+| 7/16/2026 | OCS1386E | Vehicle Extractions | Passed | 0.0 | 1.00 |
 | 6/30/2026 | OCS2360D | June 2026 Patrol Rifle | Passed | 0.0 | 1.00 |
 | 4/24/2026 | OCS2098C | 2026 Annual Handgun Qualification | Passed | 0.0 | 1.00 |
 | 4/18/2026 | OCS4097C | SAR Chainsaw Operation and Safety | Passed | 0.0 | 8.00 |

@@ -34,7 +34,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/1/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
 | 11/17/2026 | PDP4621E | Cellebrite C2C Live User Forum | Passed | 0.0 | 6.00 |
+| 11/4/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/15/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 10/15/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
 | 10/15/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |

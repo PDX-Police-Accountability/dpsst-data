@@ -41,6 +41,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/1/2026 | PDP2419E | 2026 Sergeants Leadership Workshop | Passed | 0.0 | 8.00 |
+| 12/1/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
 | 11/17/2026 | PDP3548E | 2026 Moral Injury-Recognizing It | Passed | 0.0 | 8.00 |
 | 10/22/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/8/2026 | PDP1640E | 2026 Axon Taser 7 Operator Certification Course | Passed | 0.0 | 1.00 |

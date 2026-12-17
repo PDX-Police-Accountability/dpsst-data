@@ -43,6 +43,7 @@
 | 12/3/2026 | GPN2776E | ALERRT Room Entry | Passed | 0.0 | 1.00 |
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 11/18/2026 | ENT1372E | Active Assailant - Region 5 - Monk  Krantz | Passed | 0.0 | 4.00 |
 | 11/9/2026 | GPN2790E | LSCMI Refresher | Passed | 0.0 | 3.00 |
 | 11/2/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/27/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |

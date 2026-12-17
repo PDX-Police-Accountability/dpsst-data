@@ -29,6 +29,8 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/18/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 12/10/2026 | PDP2740E | FTEP Intro to Property and Evidence | Passed | 0.0 | 2.00 |
+| 12/10/2026 | PDP1643E | RegJIN RMS MRE | Passed | 0.0 | 14.00 |
 | 12/7/2026 | PDP0381E | FTEP Post PVO Stop Sticks-Box In | Passed | 0.0 | 4.00 |
 | 12/2/2026 | PDP1589E | FTEP Report Writing | Passed | 0.0 | 4.00 |
 | 12/2/2026 | PDP1531E | Body Worn Camera | Passed | 0.0 | 3.00 |
@@ -36,6 +38,8 @@
 | 11/30/2026 | PDP3971E | FTEP Post DPSST Control Tactics | Passed | 0.0 | 4.00 |
 | 11/24/2026 | PDP0275E | FTEP Geography | Passed | 0.0 | 3.00 |
 | 11/24/2026 | PDP1479E | FTEP Hazmat/WMD Gas Mask | Passed | 0.0 | 4.00 |
+| 11/24/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
+| 11/23/2026 | PDP0814E | 2026 Mobile Field Force Baton and Pepper Spray | Passed | 0.0 | 0.50 |
 | 10/23/2026 | REG4543E | SFST-DID (Hours included in Basic) | Passed | 0.0 | 0.00 |
 | 10/8/2026 | REG0355D | INTOX 8000 (Hours included in Basic) | Passed | 0.0 | 0.00 |
 | 8/3/2026 | M10-23A | DPSST Basic Police Course | Registered | 0.0 | 0.00 |

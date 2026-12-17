@@ -34,6 +34,12 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/23/2026 | PDP0153E | 2026 PPB Lead Exposures Information | Passed | 0.0 | 0.25 |
+| 11/23/2026 | PDP3695E | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |
+| 11/23/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 11/23/2026 | PDP2523E | 2026 Lead Screening Consent Form | Passed | 0.0 | 0.25 |
+| 11/23/2026 | PDP1246E | 2026 Oregon State Lead Quick Facts | Passed | 0.0 | 0.25 |
+| 11/23/2026 | PDP3644E | 2026 OSHA Lead Exposure Quick Card | Passed | 0.0 | 0.25 |
 | 10/26/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 10/26/2026 | PDP2901E | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
 | 9/3/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |

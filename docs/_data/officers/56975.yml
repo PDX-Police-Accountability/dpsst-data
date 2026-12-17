@@ -38,12 +38,36 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/1/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/18/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/17/2026
   course: PDP4621E
   title: Cellebrite C2C Live User Forum
   status: Passed
   score: '0.0'
   hours: '6.00'
+- date: 11/12/2026
+  course: PDP0953E
+  title: 2026 PPB Detective Academy
+  status: Passed
+  score: '0.0'
+  hours: '36.00'
+- date: 11/5/2026
+  course: PDP0953E
+  title: 2026 PPB Detective Academy
+  status: Passed
+  score: '0.0'
+  hours: '36.00'
 - date: 10/29/2026
   course: PDP2536E
   title: 2026-1 IS Able

@@ -36,6 +36,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/24/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
 | 11/12/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 11/12/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
 | 11/12/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
@@ -46,6 +47,8 @@
 | 11/11/2026 | PDP3046E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
 | 11/11/2026 | PDP2510E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
 | 11/11/2026 | PDP1917E | 2026-1 Taser Update | Passed | 0.0 | 2.25 |
+| 11/10/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
+| 11/10/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 8/20/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |
 | 8/20/2026 | PDP1796D | 2026 Lead Screening Consent Form | Passed | 0.0 | 0.25 |
 | 8/20/2026 | PDP2542D | 2026 Oregon State Lead Quick Facts | Passed | 0.0 | 0.25 |

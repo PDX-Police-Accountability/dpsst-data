@@ -42,6 +42,9 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/17/2026 | PDP0120E | Cellebrite C2C Live User Forum | Passed | 0.0 | 6.00 |
+| 11/16/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 11/12/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |
+| 11/5/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |
 | 10/8/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/24/2026 | PDP4169D | 2026 Axon Taser 7 Operator Certification Course | Passed | 0.0 | 1.00 |
 | 9/16/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |

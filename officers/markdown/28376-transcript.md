@@ -41,7 +41,11 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/11/2026 | PDP1052E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
+| 12/1/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
 | 11/17/2026 | PDP3548E | 2026 Moral Injury-Recognizing It | Passed | 0.0 | 8.00 |
+| 11/13/2026 | PDP2133E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
+| 11/5/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/9/2026 | PDP4314D | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
 | 10/7/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/11/2026 | PDP3585D | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |

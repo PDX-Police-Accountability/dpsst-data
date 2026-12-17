@@ -44,6 +44,7 @@
 | 11/18/2026 | PDP3046E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
 | 11/18/2026 | PDP2510E | 2026-1 IS Public Order: Crowd Theory | Passed | 0.0 | 2.00 |
 | 11/17/2026 | PDP3548E | 2026 Moral Injury-Recognizing It | Passed | 0.0 | 8.00 |
+| 11/9/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/8/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/15/2026 | PDP0825D | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
 | 8/12/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |

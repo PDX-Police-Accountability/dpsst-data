@@ -34,7 +34,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/11/2026 | PDP1052E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
 | 12/1/2026 | PDP2419E | 2026 Sergeants Leadership Workshop | Passed | 0.0 | 8.00 |
+| 11/13/2026 | PDP2133E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
 | 10/28/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/22/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 10/22/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |

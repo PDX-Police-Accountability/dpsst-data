@@ -45,10 +45,12 @@
 | 10/24/2026 | OCS0370E | EVOC trailer operator course | Instructed | 0.0 | 5.00 |
 | 10/16/2026 | OCS0003E | CNT Monthly Training - Vehicle Driving | Passed | 0.0 | 6.00 |
 | 9/28/2026 | OCS2025D | Shooting/Moving around vehicles, Shoot/No-Shoot | Passed | 0.0 | 1.00 |
+| 9/20/2026 | OCS1179E | Weapons Defense/Retention | Passed | 0.0 | 1.00 |
 | 8/21/2026 | OCS2306D | Marksmanship/Single Hand Shooting | Passed | 0.0 | 1.00 |
 | 7/29/2026 | OCS1503D | Draw Speed/Marksmanship, Movement | Passed | 0.0 | 1.00 |
 | 7/18/2026 | OCS2313D | Vehicle extractions | Passed | 0.0 | 1.00 |
 | 7/17/2026 | OCS1014D | CNT Monthly Training - Scenario/Equipment | Passed | 0.0 | 6.00 |
+| 7/16/2026 | OCS1386E | Vehicle Extractions | Passed | 0.0 | 1.00 |
 | 6/30/2026 | OCS2360D | June 2026 Patrol Rifle | Passed | 0.0 | 1.00 |
 | 6/19/2026 | OCS2213C | CNT Monthly Training - SWAT / CNT joint scenarios | Passed | 0.0 | 8.00 |
 | 6/16/2026 | OCS2622C | LE Ethics: 2025 Make-Up Hours | Passed | 0.0 | 0.00 |

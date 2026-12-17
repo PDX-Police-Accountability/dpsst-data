@@ -24,6 +24,24 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/11/2026
+  course: PDP1052E
+  title: 2026 Rapid Response team (RRT) Monthly Training
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
+- date: 12/10/2026
+  course: PDP0227E
+  title: Field Training Officer Certification
+  status: Passed
+  score: '0.0'
+  hours: '36.00'
+- date: 11/27/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/19/2026
   course: PDP2536E
   title: 2026-1 IS Able
@@ -84,6 +102,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 11/13/2026
+  course: PDP2133E
+  title: 2026 Rapid Response team (RRT) Monthly Training
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
 - date: 10/23/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025

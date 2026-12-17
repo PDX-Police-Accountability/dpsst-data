@@ -44,6 +44,36 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/11/2026
+  course: PDP1052E
+  title: 2026 Rapid Response team (RRT) Monthly Training
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
+- date: 11/17/2026
+  course: PDP2490E
+  title: 2026 Investigators IS - Mass Casualty Incidents
+  status: Passed
+  score: '0.0'
+  hours: '1.75'
+- date: 11/13/2026
+  course: PDP2133E
+  title: 2026 Rapid Response team (RRT) Monthly Training
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
+- date: 11/12/2026
+  course: PDP0953E
+  title: 2026 PPB Detective Academy
+  status: Passed
+  score: '0.0'
+  hours: '36.00'
+- date: 11/5/2026
+  course: PDP0953E
+  title: 2026 PPB Detective Academy
+  status: Passed
+  score: '0.0'
+  hours: '36.00'
 - date: 10/27/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025

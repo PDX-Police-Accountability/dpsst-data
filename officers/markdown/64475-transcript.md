@@ -33,6 +33,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/12/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/4/2026 | PDP2305E | 2025 Disability Series: I/DD | Passed | 0.0 | 0.50 |
 | 10/4/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 10/1/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |

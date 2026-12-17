@@ -36,6 +36,10 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/11/2026 | PDP1052E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
+| 12/8/2026 | PDP2950E | 2026 Crowd Management Incident Commander (CMIC) | Passed | 0.0 | 9.00 |
+| 11/19/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 11/13/2026 | PDP2133E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
 | 11/12/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 11/11/2026 | PDP1671E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
 | 11/5/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |

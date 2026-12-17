@@ -33,6 +33,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/5/2026 | PDP1893E | 2026 SERT Training - FIREARMS | Passed | 0.0 | 9.00 |
 | 10/15/2026 | PDP0352D | 2026 SERT Training - SCENARIO | Passed | 0.0 | 9.00 |
 | 10/1/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 10/1/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |

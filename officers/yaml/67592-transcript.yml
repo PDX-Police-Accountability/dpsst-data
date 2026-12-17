@@ -30,6 +30,18 @@ training_records:
   status: Required
   score: '0.0'
   hours: '50.00'
+- date: 12/11/2026
+  course: PDP1643E
+  title: RegJIN RMS MRE
+  status: Passed
+  score: '0.0'
+  hours: '14.00'
+- date: 12/10/2026
+  course: PDP2740E
+  title: FTEP Intro to Property and Evidence
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 12/7/2026
   course: PDP0381E
   title: FTEP Post PVO Stop Sticks-Box In
@@ -60,6 +72,54 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 11/29/2026
+  course: PDP1818E
+  title: 2024 DIR 0640.80, Bias Event Response
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/29/2026
+  course: PDP2769E
+  title: 2026 Bias Event Response
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/25/2026
+  course: PDP3995E
+  title: 2021 Online IS Language Access - Translation
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/25/2026
+  course: PDP2234E
+  title: 2021 Online IS Procedural Justice
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 11/25/2026
+  course: PDP1207E
+  title: 2019-6 TT Training Roster
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/25/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/25/2026
+  course: PDP3288E
+  title: Annual OSHA Heat Illness Prevention
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/25/2026
+  course: PDP1588E
+  title: School Emergency Actions
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/24/2026
   course: PDP0275E
   title: FTEP Geography
@@ -72,6 +132,36 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 11/23/2026
+  course: PDP2454E
+  title: 2025 PVO-101/Stop Stick Training for Post Academy
+  status: Passed
+  score: '0.0'
+  hours: '1.25'
+- date: 11/23/2026
+  course: PDP3665E
+  title: 2025 All Sworn IS - PVO Stop Stick Hyperlink
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 11/23/2026
+  course: PDP0982E
+  title: 'DIR 0910.00 Update: De Minimis Force'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/23/2026
+  course: PDP0029E
+  title: "[PVO-101] Patrol Vehicle Operations Policy"
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/22/2026
+  course: PDP1777E
+  title: 2026-2 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/23/2026
   course: REG4543E
   title: SFST-DID (Hours included in Basic)

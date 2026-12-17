@@ -107,6 +107,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 9/20/2026
+  course: OCS1179E
+  title: Weapons Defense/Retention
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 8/21/2026
   course: OCS2306D
   title: Marksmanship/Single Hand Shooting
@@ -131,6 +137,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '6.00'
+- date: 7/16/2026
+  course: OCS1386E
+  title: Vehicle Extractions
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 6/19/2026
   course: OCS2213C
   title: CNT Monthly Training - SWAT / CNT joint scenarios

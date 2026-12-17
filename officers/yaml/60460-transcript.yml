@@ -31,6 +31,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/30/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance
@@ -43,6 +49,42 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/10/2026
+  course: PDP3695E
+  title: 2026 Lead Exposure Screening
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/10/2026
+  course: PDP0153E
+  title: 2026 PPB Lead Exposures Information
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/10/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/10/2026
+  course: PDP2523E
+  title: 2026 Lead Screening Consent Form
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/10/2026
+  course: PDP1246E
+  title: 2026 Oregon State Lead Quick Facts
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/10/2026
+  course: PDP3644E
+  title: 2026 OSHA Lead Exposure Quick Card
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/19/2026
   course: PDP0355E
   title: '2026 Disability Series: Brain Injury'

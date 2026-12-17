@@ -34,6 +34,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/14/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 9/20/2026 | PDP0450D | 2023 Video Evidence Basics for the Police UoF | Passed | 0.0 | 1.50 |
 | 9/20/2026 | PDP1389D | 2025 Disability Series: I/DD | Passed | 0.0 | 0.50 |
 | 9/20/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |

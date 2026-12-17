@@ -74,12 +74,24 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/10/2026
+  course: SPP1739E
+  title: Crisis Intervention Team Training
+  status: Passed
+  score: '0.0'
+  hours: '40.00'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/20/2026
+  course: EGP1052E
+  title: FETT Breachers Circle
+  status: Passed
+  score: '0.0'
+  hours: '40.00'
 - date: 11/12/2026
   course: EGP3374E
   title: Deflection Program Update (Bias)

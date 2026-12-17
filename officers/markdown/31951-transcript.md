@@ -26,7 +26,7 @@
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
 | Certification Cards | First Aid and CPR | 2/3/2026 | 2/3/2028 |
-| Maintenance Requirements | LE Annual | 1/1/2025 | 12/31/2025 |
+| Maintenance Requirements | LE Annual | 1/1/2026 | 12/31/2026 |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2025 | 12/31/2027 |
 | Code of Ethics | Signed | 10/1/2010 |  |
 ## Education
@@ -39,11 +39,20 @@
 | 11/4/2026 | VND3214E | Case Study of Chris Lovrien Murders | Instructed | 0.0 | 4.00 |
 | 10/20/2026 | SAG2819E | Firearms - Night Range | Passed | 0.0 | 0.00 |
 | 9/17/2026 | RSS2573D | 2026 OHIA Major Crimes Conference | Passed | 0.0 | 12.00 |
+| 2/5/2026 | SAG0567E | Oregon TITAN Fusion Center ACISS | Passed | 0.0 | 2.00 |
+| 2/5/2026 | SAG0363E | Active Listening | Passed | 0.0 | 2.00 |
+| 2/5/2026 | SAG1819E | Legal Updates | Passed | 0.0 | 2.00 |
+| 2/4/2026 | SAG1560E | Building Searches | Passed | 0.0 | 4.00 |
+| 2/4/2026 | SAG3513E | OIS and Use of Force | Passed | 0.0 | 2.00 |
 | 2/3/2026 | SAG2918C | First Aid  CPR | Passed | 0.0 | 4.00 |
 | 2/2/2026 | SAG3697E | Airway training video and discussion | Passed | 0.0 | 2.00 |
 | 2/2/2026 | SAG1411E | DOJ - Government Ethics Laws | Passed | 0.0 | 0.00 |
+| 2/2/2026 | SAG4016E | Evidence Handling | Passed | 0.0 | 1.00 |
+| 2/2/2026 | SAG2670E | Report Writing | Passed | 0.0 | 1.00 |
+| 2/2/2026 | SAG2020E | WSIN training | Passed | 0.0 | 1.00 |
 | 12/31/2025 | MAINTMUH | Maintenance Makeup Ethics | Passed | 0.0 | 1.00 |
-| 12/31/2025 | MAINTMUF | Maintenance Makeup Firearms/Use of Force | Passed | 0.0 | 4.00 |
+| 12/31/2025 | MAINTMUF | Maintenance Makeup Firearms/Use of Force | Passed | 0.0 | 6.00 |
+| 12/31/2025 | MISCMAIN | 2025 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 5/16/2025 | SAG0868A | 4th Annual OCCIA Conference | Passed | 0.0 | 8.00 |
 | 2/12/2025 | SAG0481A | Airway Anatomy training | Passed | 0.0 | 1.00 |
 | 1/29/2025 | SAG1349A | Firearms training | Passed | 0.0 | 2.00 |

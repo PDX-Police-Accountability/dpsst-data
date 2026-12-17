@@ -56,6 +56,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 9/20/2026
+  course: OCS1179E
+  title: Weapons Defense/Retention
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 8/26/2026
   course: PPP3603E
   title: Police Bike Training
@@ -77,6 +83,12 @@ training_records:
 - date: 7/18/2026
   course: OCS2313D
   title: Vehicle extractions
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 7/16/2026
+  course: OCS1386E
+  title: Vehicle Extractions
   status: Passed
   score: '0.0'
   hours: '1.00'

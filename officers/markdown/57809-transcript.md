@@ -34,6 +34,13 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/24/2026 | PDP4091E | 2023 Video Evidence Basics for the Police UoF | Passed | 0.0 | 1.50 |
+| 11/24/2026 | PDP4456E | 2020 Trng Managing Critical Incidents Well Sgts | Passed | 0.0 | 0.25 |
+| 11/24/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
+| 11/24/2026 | PDP0243E | Acting Sergeant Orientation and Training | Passed | 0.0 | 2.50 |
+| 11/24/2026 | PDP4158E | After Action Reports PowerPoint (2020) | Passed | 0.0 | 0.50 |
+| 11/24/2026 | PDP1628E | HR Rule 2.02, Prohibition Against Workplace | Passed | 0.0 | 0.25 |
+| 11/12/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/7/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 7/30/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 7/30/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |

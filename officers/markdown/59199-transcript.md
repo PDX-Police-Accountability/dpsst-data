@@ -43,7 +43,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/10/2026 | SPP1739E | Crisis Intervention Team Training | Passed | 0.0 | 40.00 |
 | 11/25/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 11/20/2026 | EGP1052E | FETT Breachers Circle | Passed | 0.0 | 40.00 |
 | 11/12/2026 | EGP3374E | Deflection Program Update (Bias) | Passed | 0.0 | 0.75 |
 | 11/12/2026 | EGP1699E | The Duty to Intervene: Legal Updates  Policies | Passed | 0.0 | 2.00 |
 | 11/12/2026 | EGP2002E | Victim Advocacy Training | Passed | 0.0 | 1.00 |

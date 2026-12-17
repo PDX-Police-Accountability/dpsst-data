@@ -36,6 +36,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/10/2026
+  course: PDP0227E
+  title: Field Training Officer Certification
+  status: Passed
+  score: '0.0'
+  hours: '36.00'
 - date: 11/12/2026
   course: PDP2536E
   title: 2026-1 IS Able

@@ -33,6 +33,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/10/2026 | PDP0227E | Field Training Officer Certification | Passed | 0.0 | 36.00 |
 | 11/12/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 11/12/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
 | 11/12/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |

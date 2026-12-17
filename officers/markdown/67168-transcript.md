@@ -30,10 +30,14 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 7/29/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 11/24/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
+| 11/24/2026 | PDP0615E | AA [CIT-113-H] Responding to a MH Facility | Passed | 0.0 | 0.50 |
+| 11/16/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 11/11/2026 | PDP2021E | 2026-3 Advanced Academy Wellness | Passed | 0.0 | 8.50 |
 | 11/11/2026 | PDP1068E | 2026-3 Advanced Academy Control Tactics | Passed | 0.0 | 54.50 |
 | 11/11/2026 | PDP3282E | 2026-3 Advanced Academy Law | Passed | 0.0 | 29.00 |
 | 11/11/2026 | PDP0696E | 2026-3 Advanced Academy Firearms | Passed | 0.0 | 31.25 |
+| 11/11/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 11/10/2026 | PDP3634E | 2026-3 Advanced Academy Patrol Tactics | Passed | 0.0 | 83.25 |
 | 11/7/2026 | PDP4595E | 2026-3 Advanced Academy PVO | Passed | 0.0 | 38.25 |
 | 11/4/2026 | PDP0667E | 2026-3 Advanced Academy Crisis Int Training | Passed | 0.0 | 21.00 |

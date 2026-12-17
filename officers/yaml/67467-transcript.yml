@@ -30,6 +30,258 @@ training_records:
   status: Required
   score: '0.0'
   hours: '50.00'
+- date: 11/29/2026
+  course: PDP4103E
+  title: '2025-9, Legal Updates: State Crimes'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/29/2026
+  course: PDP1437E
+  title: '2026 Disability Series: Brain Injury'
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 11/29/2026
+  course: PDP0462E
+  title: 2026 DIR 0630.05 Vehicle Interventions  Pursuits
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/29/2026
+  course: PDP0499E
+  title: '2026 Disability Series: d/Deaf and Hard of Hearing'
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/29/2026
+  course: PDP3245E
+  title: DIR 0630.05 Vehicle Interventions  Pursuits
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/26/2026
+  course: PDP3332E
+  title: 2025-1 Bridging the Language Gap
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/26/2026
+  course: PDP2234E
+  title: 2021 Online IS Procedural Justice
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 11/26/2026
+  course: PDP1818E
+  title: 2024 DIR 0640.80, Bias Event Response
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/26/2026
+  course: PDP2815E
+  title: 2024 ECIT Dispatch Update Video
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/26/2026
+  course: PDP0010E
+  title: 2025 Bridging the Language Gap (Curricula)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/26/2026
+  course: PDP0153E
+  title: 2026 PPB Lead Exposures Information
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/26/2026
+  course: PDP2769E
+  title: 2026 Bias Event Response
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/26/2026
+  course: PDP3695E
+  title: 2026 Lead Exposure Screening
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/26/2026
+  course: PDP2523E
+  title: 2026 Lead Screening Consent Form
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/26/2026
+  course: PDP0814E
+  title: 2026 Mobile Field Force Baton and Pepper Spray
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/26/2026
+  course: PDP1246E
+  title: 2026 Oregon State Lead Quick Facts
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/26/2026
+  course: PDP3644E
+  title: 2026 OSHA Lead Exposure Quick Card
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/26/2026
+  course: PDP3840E
+  title: Annual CIU NTR Alarm Response Training - Reed
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/26/2026
+  course: PDP4546E
+  title: 'AA [VPU007] Revisiting Directive 0850.10: Custody'
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/26/2026
+  course: PDP2408E
+  title: DIR 0640.37, Communication with Persons Who Have
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/26/2026
+  course: PDP0982E
+  title: 'DIR 0910.00 Update: De Minimis Force'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/25/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/25/2026
+  course: PDP0783E
+  title: 2026-11 Deflection Intake and Reporting
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/25/2026
+  course: PDP1588E
+  title: School Emergency Actions
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/22/2026
+  course: PDP3995E
+  title: 2021 Online IS Language Access - Translation
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/22/2026
+  course: PDP1517E
+  title: '2025-7, Legal Updates: Search  Seizure'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/18/2026
+  course: PDP2326E
+  title: 2025-07 CAO Legal Updates for 10/2024
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/18/2026
+  course: PDP2238E
+  title: 2025-10 CAO Legal Updates for 03/2025
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/18/2026
+  course: PDP3059E
+  title: 2024-3 TT Pursuits
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/18/2026
+  course: PDP3127E
+  title: 2025-07 CAO Legal Updates for 08 - 09/2024
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/18/2026
+  course: PDP2327E
+  title: 2025-07 CAO Legal Updates for 12/2024
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/18/2026
+  course: PDP2417E
+  title: 2025-07 CAO Legal Updates for 01/2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/18/2026
+  course: PDP1602E
+  title: 2025-07 CAO Legal Updates for 11/2024
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/18/2026
+  course: PDP0417E
+  title: 2025 Airway Circulatory Anatomy and Physiology
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
+- date: 11/18/2026
+  course: PDP3129E
+  title: 2025-10 CAO Updates Disorderly Conduct  ORS
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/18/2026
+  course: PDP1275E
+  title: 2025-2026 Police Interceptor Utility Summary
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/18/2026
+  course: PDP2165E
+  title: Annual HRAR 2.04 Gender Identity Nondiscrimination
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/18/2026
+  course: PDP1983E
+  title: ORS 181A.440 Airways Part 5
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/18/2026
+  course: PDP1208E
+  title: ORS 181A.440 Airways Part 1
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/18/2026
+  course: PDP3497E
+  title: ORS 181A.440 Airways Part 2
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/18/2026
+  course: PDP1384E
+  title: ORS 181A.440 Airways Part 3
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/18/2026
+  course: PDP3447E
+  title: ORS 181A.440 Airways Part 4
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/17/2026
   course: PDP1010E
   title: RegJIN RMS MRE
@@ -66,6 +318,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '25.00'
+- date: 11/9/2026
+  course: PDP4040E
+  title: 2025-07 CAO Legal Updates for 07/2024
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/5/2026
   course: PDP0246E
   title: FTEP Report Writing
@@ -78,12 +336,48 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 11/5/2026
+  course: PDP2469E
+  title: 2025 CAO Summaries of New Police Legislation
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/4/2026
   course: PDP3526E
   title: FTEP Control Tactics Searches
   status: Passed
   score: '0.0'
   hours: '3.00'
+- date: 11/4/2026
+  course: PDP4417E
+  title: '2025-12 CAO Legal Updates: Inventory Searches'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/4/2026
+  course: PDP1777E
+  title: 2026-2 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/3/2026
+  course: PDP4131E
+  title: 2019-4 TT Emailing Security Reports
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/3/2026
+  course: PDP2351E
+  title: 2019-5 TT Enforcement of Protection Orders
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/3/2026
+  course: PDP3288E
+  title: Annual OSHA Heat Illness Prevention
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/2/2026
   course: PDP3691E
   title: FTEP HAZMAT/WMD APR Gas Mask

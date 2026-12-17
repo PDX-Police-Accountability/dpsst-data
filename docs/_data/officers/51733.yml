@@ -50,6 +50,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.75'
+- date: 10/14/2026
+  course: PDP2905E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/1/2026
   course: PDP3262E
   title: 2026 PPB Lead Exposures Information

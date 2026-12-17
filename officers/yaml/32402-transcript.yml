@@ -62,6 +62,24 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/1/2026
+  course: HBS2430E
+  title: Virtual-Investigating Domestic Violence
+  status: Passed
+  score: '0.0'
+  hours: '1.50'
+- date: 12/1/2026
+  course: HBS4476E
+  title: Virtual - Implicit Bias
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 12/1/2026
+  course: HBS2263E
+  title: Virtual - Airborne Bloodborne Pathogens
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/30/2026
   course: HBS2946E
   title: 'InService Session #2 EVO'

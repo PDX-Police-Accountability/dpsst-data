@@ -50,12 +50,30 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/25/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/12/2026
+  course: PDP0953E
+  title: 2026 PPB Detective Academy
+  status: Passed
+  score: '0.0'
+  hours: '36.00'
+- date: 11/5/2026
+  course: PDP0953E
+  title: 2026 PPB Detective Academy
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
 - date: 11/2/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance Met

@@ -30,6 +30,24 @@ training_records:
   status: Required
   score: '0.0'
   hours: '50.00'
+- date: 11/24/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/24/2026
+  course: PDP0615E
+  title: AA [CIT-113-H] Responding to a MH Facility
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/16/2026
+  course: PDP1437E
+  title: '2026 Disability Series: Brain Injury'
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
 - date: 11/11/2026
   course: PDP2021E
   title: 2026-3 Advanced Academy Wellness
@@ -54,6 +72,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '31.25'
+- date: 11/11/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/10/2026
   course: PDP3634E
   title: 2026-3 Advanced Academy Patrol Tactics

@@ -60,6 +60,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 11/2/2026
+  course: PDP2469E
+  title: 2025 CAO Summaries of New Police Legislation
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/28/2026
   course: PDP2156E
   title: Amended DOJ Settlement Agreement (04/2022)

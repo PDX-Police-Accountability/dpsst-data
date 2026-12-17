@@ -29,6 +29,10 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 10/23/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 12/1/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
+| 12/1/2026 | PDP0537E | AA [ETH-101-H] Intro to Ethics in Policing v3 | Passed | 0.0 | 0.50 |
+| 12/1/2026 | PDP2947E | AA [PJU-101-H] Introduction to PJPL v2 | Passed | 0.0 | 0.50 |
+| 11/2/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/20/2026 | PDP0019D | 2026 FTEP Control Tactics-Searches | Passed | 0.0 | 3.00 |
 | 10/15/2026 | PDP3022D | 2026 RegJIN RMS/MRE Training | Passed | 0.0 | 14.00 |
 | 10/15/2026 | PDP1776E | 2024 Bias Event Response | Passed | 0.0 | 0.25 |

@@ -88,12 +88,24 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 11/29/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/17/2026
   course: PDP3548E
   title: 2026 Moral Injury-Recognizing It
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 11/16/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 9/28/2026
   course: PDP3117D
   title: '2026 Disability Series: Brain Injury'

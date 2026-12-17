@@ -36,7 +36,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/23/2026 | PDP1824E | 2026 Red Dot Sight for Pistol Transition Course | Instructed | 0.0 | 5.00 |
 | 11/19/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
+| 11/19/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 11/18/2026 | PDP2009E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
 | 11/18/2026 | PDP1671E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
 | 11/18/2026 | PDP4400E | 2026-1 IS PT: Intent, Means,  Opportunity | Passed | 0.0 | 1.50 |

@@ -28,6 +28,14 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/26/2026 | PDP0417E | 2025 Airway Circulatory Anatomy and Physiology | Passed | 0.0 | 2.25 |
+| 11/26/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
+| 11/26/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 11/26/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
+| 11/26/2026 | PDP1983E | ORS 181A.440 Airways Part 5 | Passed | 0.0 | 0.50 |
+| 11/26/2026 | PDP3497E | ORS 181A.440 Airways Part 2 | Passed | 0.0 | 0.50 |
+| 11/26/2026 | PDP1384E | ORS 181A.440 Airways Part 3 | Passed | 0.0 | 0.50 |
+| 11/26/2026 | PDP3447E | ORS 181A.440 Airways Part 4 | Passed | 0.0 | 0.50 |
 | 10/12/2026 | E11PDP19 | FTM Equivalency Review (Portland Police Bureau) | Completed | 0.0 | 50.00 |
 | 9/19/2026 | PDP1389D | 2025 Disability Series: I/DD | Passed | 0.0 | 0.50 |
 | 9/19/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |

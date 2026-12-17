@@ -38,6 +38,10 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/1/2026 | PDP0319E | 2026 Sworn In-Service Recording - ABLE Part 2 | Passed | 0.0 | 1.00 |
+| 12/1/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
+| 11/28/2026 | PDP3404E | 2026 Sworn In-Service Recording - ABLE Part 1 | Passed | 0.0 | 0.75 |
+| 11/28/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
 | 10/28/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 9/30/2026 | PDP2104D | 2019-4 TT Emailing Security Reports | Passed | 0.0 | 0.25 |
 | 9/30/2026 | PDP0840D | 2019-5 TT Enforcement of Protection Orders | Passed | 0.0 | 0.25 |

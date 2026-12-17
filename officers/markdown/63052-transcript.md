@@ -33,8 +33,15 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/11/2026 | PDP1052E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 11/13/2026 | PDP2133E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
+| 11/9/2026 | PDP4091E | 2023 Video Evidence Basics for the Police UoF | Passed | 0.0 | 1.50 |
+| 11/9/2026 | PDP4456E | 2020 Trng Managing Critical Incidents Well Sgts | Passed | 0.0 | 0.25 |
+| 11/9/2026 | PDP0243E | Acting Sergeant Orientation and Training | Passed | 0.0 | 2.50 |
+| 11/9/2026 | PDP4158E | After Action Reports PowerPoint (2020) | Passed | 0.0 | 0.50 |
+| 11/9/2026 | PDP1628E | HR Rule 2.02, Prohibition Against Workplace | Passed | 0.0 | 0.25 |
 | 11/2/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/30/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/22/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |

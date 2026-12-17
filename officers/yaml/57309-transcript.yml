@@ -122,6 +122,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 7/16/2026
+  course: OCS1386E
+  title: Vehicle Extractions
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 6/30/2026
   course: OCS2360D
   title: June 2026 Patrol Rifle

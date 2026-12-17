@@ -51,12 +51,30 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/14/2026
+  course: PDP1102E
+  title: 2026 K-9 (K9) Weekly Training
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 12/1/2026
   course: PDP2419E
   title: 2026 Sergeants Leadership Workshop
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 11/30/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/8/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/15/2026
   course: PDP0352D
   title: 2026 SERT Training - SCENARIO

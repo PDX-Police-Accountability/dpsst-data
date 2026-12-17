@@ -37,6 +37,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/1/2026 | HBS2430E | Virtual-Investigating Domestic Violence | Passed | 0.0 | 1.50 |
+| 12/1/2026 | HBS4476E | Virtual - Implicit Bias | Passed | 0.0 | 1.00 |
+| 12/1/2026 | HBS2263E | Virtual - Airborne Bloodborne Pathogens | Passed | 0.0 | 1.00 |
 | 11/30/2026 | HBS2946E | InService Session #2 EVO | Passed | 0.0 | 4.50 |
 | 11/30/2026 | HBS3953E | InService Session #2 Firearms | Passed | 0.0 | 4.50 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |

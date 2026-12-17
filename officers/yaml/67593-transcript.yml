@@ -30,6 +30,18 @@ training_records:
   status: Required
   score: '0.0'
   hours: '50.00'
+- date: 12/13/2026
+  course: PDP1643E
+  title: RegJIN RMS MRE
+  status: Passed
+  score: '0.0'
+  hours: '14.00'
+- date: 12/10/2026
+  course: PDP2740E
+  title: FTEP Intro to Property and Evidence
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 12/7/2026
   course: PDP0381E
   title: FTEP Post PVO Stop Sticks-Box In
@@ -72,6 +84,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 11/23/2026
+  course: PDP1777E
+  title: 2026-2 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/23/2026
+  course: PDP3288E
+  title: Annual OSHA Heat Illness Prevention
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/23/2026
   course: REG4543E
   title: SFST-DID (Hours included in Basic)

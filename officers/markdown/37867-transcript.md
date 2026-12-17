@@ -35,6 +35,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/8/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 11/5/2026 | PDP1893E | 2026 SERT Training - FIREARMS | Passed | 0.0 | 9.00 |
 | 10/21/2026 | PDP4257E | 2026 FTO In-Service -  SEG Changes | Passed | 0.0 | 0.25 |
 | 10/21/2026 | PDP2986E | 2026 FTO In-Service -  Wellness 2.0 | Passed | 0.0 | 0.25 |
 | 10/21/2026 | PDP3841E | 2026 FTO In-Service - DA Report Writing for FTOs | Passed | 0.0 | 1.50 |

@@ -95,6 +95,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/30/2026
+  course: MKP3446E
+  title: Lexipol - November 2026
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
@@ -104,6 +110,12 @@ training_records:
 - date: 11/9/2026
   course: MKP2701E
   title: Public Meetings Law
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 10/31/2026
+  course: MKP3441E
+  title: Lexipol - October 2026
   status: Passed
   score: '0.0'
   hours: '0.50'

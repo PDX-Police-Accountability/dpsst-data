@@ -34,7 +34,15 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
+| 11/24/2026 | PDP2529E | 2026 FTO In-Service -Tracwire Rolling Log Review | Passed | 0.0 | 0.25 |
+| 11/24/2026 | PDP2114E | 2026 FTO In-Service - Make up Course | Passed | 0.0 | 3.75 |
 | 11/18/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
+| 11/9/2026 | PDP3568E | 2026 FTO In-Service - Presentation Slides | Passed | 0.0 | 0.75 |
+| 11/9/2026 | PDP2222E | 2026 FTO In-Service - PVO for FTO Video | Passed | 0.0 | 0.75 |
+| 11/9/2026 | PDP1984E | 2026 FTO In-Service -  SEG Changes | Passed | 0.0 | 0.25 |
+| 11/9/2026 | PDP2357E | 2026 FTO In-Service -  Wellness 2.0 | Passed | 0.0 | 0.25 |
+| 11/9/2026 | PDP0314E | 2026 FTO In-Service - DA Report Writing for FTOs | Passed | 0.0 | 1.50 |
+| 11/9/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/21/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/4/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 8/17/2026 | REG3932D | Intoxilyzer 8000 Instructor Course | Passed | 0.0 | 7.00 |

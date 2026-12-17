@@ -35,6 +35,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/9/2026 | PDP4047E | Investigative Police Interviews w/limited prof | Instructed | 0.0 | 1.50 |
+| 11/4/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
+| 11/4/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 9/24/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 9/24/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
 | 9/24/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |

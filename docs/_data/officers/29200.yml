@@ -75,6 +75,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/8/2026
+  course: PDA0660E
+  title: Multi-Jurisdiction Collab MMIP Cases
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 12/7/2026
   course: PDA2307E
   title: CARE CDD - Executive Level
@@ -87,6 +93,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '3.00'
+- date: 12/7/2026
+  course: 45032E
+  title: Use of Drones - An Introduction
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 11/30/2026
   course: PDA0569E
   title: Intro to LEO Near Miss Reporting System

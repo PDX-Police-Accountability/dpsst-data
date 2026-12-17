@@ -67,6 +67,48 @@ certification_records:
   expiration_date: 12/2/2027
   probation_date: ''
 training_records:
+- date: 11/19/2026
+  course: PDP1437E
+  title: '2026 Disability Series: Brain Injury'
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 11/19/2026
+  course: PDP0153E
+  title: 2026 PPB Lead Exposures Information
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/19/2026
+  course: PDP3695E
+  title: 2026 Lead Exposure Screening
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/19/2026
+  course: PDP2523E
+  title: 2026 Lead Screening Consent Form
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/19/2026
+  course: PDP0814E
+  title: 2026 Mobile Field Force Baton and Pepper Spray
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/19/2026
+  course: PDP1246E
+  title: 2026 Oregon State Lead Quick Facts
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/19/2026
+  course: PDP3644E
+  title: 2026 OSHA Lead Exposure Quick Card
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 9/1/2026
   course: PDP0825D
   title: Cybersecurity Awareness for City Employees

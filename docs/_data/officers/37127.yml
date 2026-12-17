@@ -390,6 +390,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 12/11/2023
+  course: PDA0384E
+  title: 'Semi-Annual Legal Training: Privacy Act'
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/21/2023
   course: SAG2607A
   title: Financial Crimes  Digital Evidence Conference

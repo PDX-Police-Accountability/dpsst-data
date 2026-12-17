@@ -44,6 +44,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/1/2026 | HBS4476E | Virtual - Implicit Bias | Passed | 0.0 | 1.00 |
+| 12/1/2026 | HBS2430E | Virtual-Investigating Domestic Violence | Passed | 0.0 | 1.50 |
+| 12/1/2026 | HBS2263E | Virtual - Airborne Bloodborne Pathogens | Passed | 0.0 | 1.00 |
 | 10/9/2026 | HBS0230D | InService Session #2 EVO | Passed | 0.0 | 4.50 |
 | 10/9/2026 | HBS1157D | InService Session #2 Firearms | Passed | 0.0 | 4.50 |
 | 10/7/2026 | HBS0734D | Field Training Officer Updates | Passed | 0.0 | 2.00 |

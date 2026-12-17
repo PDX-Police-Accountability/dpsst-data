@@ -24,6 +24,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/23/2026
+  course: PDP1824E
+  title: 2026 Red Dot Sight for Pistol Transition Course
+  status: Instructed
+  score: '0.0'
+  hours: '5.00'
 - date: 11/19/2026
   course: PDP2536E
   title: 2026-1 IS Able
@@ -84,6 +90,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 11/5/2026
+  course: PDP1893E
+  title: 2026 SERT Training - FIREARMS
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
 - date: 10/28/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025

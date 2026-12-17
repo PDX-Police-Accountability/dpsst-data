@@ -30,6 +30,30 @@ training_records:
   status: Required
   score: '0.0'
   hours: '50.00'
+- date: 12/1/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 12/1/2026
+  course: PDP0537E
+  title: AA [ETH-101-H] Intro to Ethics in Policing v3
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 12/1/2026
+  course: PDP2947E
+  title: AA [PJU-101-H] Introduction to PJPL v2
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/2/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/20/2026
   course: PDP0019D
   title: 2026 FTEP Control Tactics-Searches

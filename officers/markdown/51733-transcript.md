@@ -35,6 +35,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 10/22/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
+| 10/14/2026 | PDP2905E | 2026 Crisis Negotiation Team (CNT) Annual Training | Passed | 0.0 | 8.00 |
 | 10/1/2026 | PDP3262E | 2026 PPB Lead Exposures Information | Passed | 0.0 | 0.25 |
 | 10/1/2026 | PDP4390E | 2026 Oregon State Lead Quick Facts | Passed | 0.0 | 0.25 |
 | 10/1/2026 | PDP0635E | 2026 OSHA Lead Exposure Quick Card | Passed | 0.0 | 0.25 |

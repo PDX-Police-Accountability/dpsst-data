@@ -35,6 +35,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/17/2026 | PDP3548E | 2026 Moral Injury-Recognizing It | Passed | 0.0 | 8.00 |
+| 11/5/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 9/30/2026 | PDP0921D | 2025 IS - PVO Stop Stick Hyperlink | Passed | 0.0 | 0.75 |
 | 9/30/2026 | PDP1345D | 2025 IS - PVO - Stop Sticks | Passed | 0.0 | 1.00 |
 | 9/30/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |

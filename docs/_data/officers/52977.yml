@@ -56,6 +56,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 11/9/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/5/2026
   course: PDP2536E
   title: 2026-1 IS Able

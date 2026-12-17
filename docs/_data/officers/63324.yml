@@ -24,12 +24,30 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/4/2026
+  course: PDP4532E
+  title: CPR/First Aid
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/23/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/19/2026
+  course: PDP2905E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
@@ -1341,6 +1359,10 @@ attribute_records:
   value: LE Basic 3 Year
   effective_date: 1/1/2027
   expiration_date: 12/31/2029
+- topic: Certification Cards
+  value: First Aid and CPR
+  effective_date: 12/4/2026
+  expiration_date: 12/4/2028
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 1/18/2025

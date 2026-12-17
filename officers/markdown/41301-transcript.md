@@ -34,6 +34,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/1/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
+| 11/20/2026 | PDP1485E | 2026 Axon Taser 7 Operator Certification Course | Passed | 0.0 | 1.00 |
 | 11/19/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 11/19/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
 | 11/19/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |

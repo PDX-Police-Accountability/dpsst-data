@@ -41,6 +41,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/9/2026 | HSU2179E | Critical Incident Symposium - Online | Passed | 0.0 | 9.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/17/2026 | HSU2296D | Firearms | Instructed | 0.0 | 4.00 |
 | 10/16/2026 | HSU0234D | Tactical Combat Casualty Care | Passed | 0.0 | 2.00 |

@@ -38,6 +38,42 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/24/2026
+  course: PDP4091E
+  title: 2023 Video Evidence Basics for the Police UoF
+  status: Passed
+  score: '0.0'
+  hours: '1.50'
+- date: 11/24/2026
+  course: PDP4456E
+  title: 2020 Trng Managing Critical Incidents Well Sgts
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/24/2026
+  course: PDP0243E
+  title: Acting Sergeant Orientation and Training
+  status: Passed
+  score: '0.0'
+  hours: '2.50'
+- date: 11/24/2026
+  course: PDP4158E
+  title: After Action Reports PowerPoint (2020)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/24/2026
+  course: PDP1628E
+  title: HR Rule 2.02, Prohibition Against Workplace
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/18/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/7/2026
   course: PDP0355E
   title: '2026 Disability Series: Brain Injury'

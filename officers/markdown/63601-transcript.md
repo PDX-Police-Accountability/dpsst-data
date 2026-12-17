@@ -33,6 +33,10 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/3/2026 | PDP1152E | 2025 Disability Series: I/DD | Passed | 0.0 | 0.50 |
+| 11/3/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
+| 11/3/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 11/3/2026 | PDP0587E | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
 | 10/20/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 7/23/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 7/23/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |

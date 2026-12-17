@@ -50,6 +50,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/19/2026
+  course: PDP2905E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
+- date: 11/18/2026
+  course: PDP2905E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/22/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
@@ -68,6 +80,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 10/14/2026
+  course: PDP2905E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/9/2026
   course: PDP0355E
   title: '2026 Disability Series: Brain Injury'

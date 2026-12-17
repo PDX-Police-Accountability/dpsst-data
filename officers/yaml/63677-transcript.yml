@@ -31,6 +31,24 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/10/2026
+  course: PDP0227E
+  title: Field Training Officer Certification
+  status: Passed
+  score: '0.0'
+  hours: '36.00'
+- date: 12/1/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/30/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/28/2026
   course: PDP2009E
   title: '2026-1 IS CIT: Extreme Risk Protection Orders'

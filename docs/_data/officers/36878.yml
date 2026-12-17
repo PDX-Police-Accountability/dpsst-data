@@ -51,8 +51,8 @@ certification_records:
 - status_date: 11/25/2008
   certificate: Police Officer
   level: Basic
-  status: Granted
-  certificate_date: 11/25/2008
+  status: Reactivatd
+  certificate_date: 1/27/2000
   expiration_date: ''
   probation_date: ''
 - status_date: 11/25/2008
@@ -60,13 +60,6 @@ certification_records:
   level: Intermediate
   status: Granted
   certificate_date: 11/25/2008
-  expiration_date: ''
-  probation_date: ''
-- status_date: 11/23/2004
-  certificate: Police Officer
-  level: Basic
-  status: Lapsed
-  certificate_date: 1/27/2000
   expiration_date: ''
   probation_date: ''
 training_records:

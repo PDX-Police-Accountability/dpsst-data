@@ -21,9 +21,8 @@
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
 | 5/2/2018 | Police Officer | Supervisory | Granted | 5/2/2018 |  |  |
 | 11/25/2008 | Police Officer | Advanced | Granted | 11/25/2008 |  |  |
-| 11/25/2008 | Police Officer | Basic | Granted | 11/25/2008 |  |  |
+| 11/25/2008 | Police Officer | Basic | Reactivatd | 1/27/2000 |  |  |
 | 11/25/2008 | Police Officer | Intermediate | Granted | 11/25/2008 |  |  |
-| 11/23/2004 | Police Officer | Basic | Lapsed | 1/27/2000 |  |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |

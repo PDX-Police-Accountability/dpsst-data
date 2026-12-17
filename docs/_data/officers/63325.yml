@@ -37,18 +37,48 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/3/2026
+  course: PDP2210E
+  title: CPR/First Aid
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/24/2026
+  course: PDP2421E
+  title: 2025 All Sworn In-Service - PVO - Stop Sticks
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/24/2026
+  course: PDP3665E
+  title: 2025 All Sworn IS - PVO Stop Stick Hyperlink
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 11/24/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/7/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/6/2026
   course: PDP0355E
   title: '2026 Disability Series: Brain Injury'
@@ -1176,6 +1206,10 @@ attribute_records:
   value: LE Basic 3 Year
   effective_date: 1/1/2027
   expiration_date: 12/31/2029
+- topic: Certification Cards
+  value: First Aid and CPR
+  effective_date: 12/3/2026
+  expiration_date: 12/3/2028
 - topic: Maintenance Requirements
   value: LE Annual
   effective_date: 1/1/2026

@@ -31,6 +31,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/5/2026
+  course: PDP1893E
+  title: 2026 SERT Training - FIREARMS
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
 - date: 10/15/2026
   course: PDP0352D
   title: 2026 SERT Training - SCENARIO

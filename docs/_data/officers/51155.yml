@@ -50,6 +50,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/30/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance
@@ -62,6 +68,54 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/11/2026
+  course: PDP2529E
+  title: 2026 FTO In-Service -Tracwire Rolling Log Review
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/11/2026
+  course: PDP2357E
+  title: 2026 FTO In-Service -  Wellness 2.0
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/11/2026
+  course: PDP0314E
+  title: 2026 FTO In-Service - DA Report Writing for FTOs
+  status: Passed
+  score: '0.0'
+  hours: '1.50'
+- date: 11/11/2026
+  course: PDP2114E
+  title: 2026 FTO In-Service - Make up Course
+  status: Passed
+  score: '0.0'
+  hours: '3.75'
+- date: 11/5/2026
+  course: PDP2222E
+  title: 2026 FTO In-Service - PVO for FTO Video
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 11/4/2026
+  course: PDP3568E
+  title: 2026 FTO In-Service - Presentation Slides
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 11/4/2026
+  course: PDP1984E
+  title: 2026 FTO In-Service -  SEG Changes
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/4/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/27/2026
   course: PDP0355E
   title: '2026 Disability Series: Brain Injury'

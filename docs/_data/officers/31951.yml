@@ -74,6 +74,36 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '12.00'
+- date: 2/5/2026
+  course: SAG0567E
+  title: Oregon TITAN Fusion Center ACISS
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 2/5/2026
+  course: SAG0363E
+  title: Active Listening
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 2/5/2026
+  course: SAG1819E
+  title: Legal Updates
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 2/4/2026
+  course: SAG1560E
+  title: Building Searches
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
+- date: 2/4/2026
+  course: SAG3513E
+  title: OIS and Use of Force
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 2/3/2026
   course: SAG2918C
   title: First Aid  CPR
@@ -92,6 +122,24 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.00'
+- date: 2/2/2026
+  course: SAG4016E
+  title: Evidence Handling
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 2/2/2026
+  course: SAG2670E
+  title: Report Writing
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 2/2/2026
+  course: SAG2020E
+  title: WSIN training
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 12/31/2025
   course: MAINTMUH
   title: Maintenance Makeup Ethics
@@ -103,7 +151,13 @@ training_records:
   title: Maintenance Makeup Firearms/Use of Force
   status: Passed
   score: '0.0'
-  hours: '4.00'
+  hours: '6.00'
+- date: 12/31/2025
+  course: MISCMAIN
+  title: 2025 LE Annual Maintenance
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
 - date: 5/16/2025
   course: SAG0868A
   title: 4th Annual OCCIA Conference
@@ -3903,8 +3957,8 @@ attribute_records:
   expiration_date: 2/3/2028
 - topic: Maintenance Requirements
   value: LE Annual
-  effective_date: 1/1/2025
-  expiration_date: 12/31/2025
+  effective_date: 1/1/2026
+  expiration_date: 12/31/2026
 - topic: Maintenance Requirements
   value: LE Basic 3 Year
   effective_date: 1/1/2025

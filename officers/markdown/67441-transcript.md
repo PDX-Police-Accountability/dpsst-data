@@ -29,6 +29,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 10/23/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 11/10/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/20/2026 | PDP0019D | 2026 FTEP Control Tactics-Searches | Passed | 0.0 | 3.00 |
 | 10/20/2026 | PDP0203E | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |
 | 10/20/2026 | PDP2697E | 2026 Lead Screening Consent Form | Passed | 0.0 | 0.25 |

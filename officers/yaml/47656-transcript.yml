@@ -50,18 +50,48 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 11/19/2026
+  course: PDP2905E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/18/2026
+  course: PDP2905E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
+- date: 11/18/2026
+  course: PDP2905E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Instructed
+  score: '0.0'
+  hours: '8.00'
+- date: 11/2/2026
+  course: PDP1215E
+  title: 2026-10 CAO Analysis of PPB Related Laws, 2025
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/22/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 10/14/2026
+  course: PDP2905E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Instructed
+  score: '0.0'
+  hours: '8.00'
 - date: 9/22/2026
   course: PDP3117D
   title: '2026 Disability Series: Brain Injury'

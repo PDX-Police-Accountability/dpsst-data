@@ -50,6 +50,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 11/5/2026
+  course: PDP1893E
+  title: 2026 SERT Training - FIREARMS
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
 - date: 10/27/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025

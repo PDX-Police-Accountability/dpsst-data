@@ -34,5 +34,6 @@
 | 11/19/2026 | PDP1469E | First Aid CPR Certification | Passed | 0.0 | 4.00 |
 | 11/18/2026 | PDP0851E | LEDS Certification | Passed | 0.0 | 4.00 |
 | 11/17/2026 | PDP4184E | Intro to Police Vehicle Operations | Passed | 0.0 | 1.00 |
+| 11/11/2026 | PDP2469E | 2025 CAO Summaries of New Police Legislation | Passed | 0.0 | 0.25 |
 | 10/28/2026 | PDP2156E | Amended DOJ Settlement Agreement (04/2022) | Passed | 0.0 | 1.00 |
 | 10/27/2026 | PDP1740E | FTEP Policy and Procedures | Passed | 0.0 | 6.00 |

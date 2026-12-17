@@ -68,6 +68,30 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/1/2026
+  course: PDP0319E
+  title: 2026 Sworn In-Service Recording - ABLE Part 2
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 12/1/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 11/28/2026
+  course: PDP3404E
+  title: 2026 Sworn In-Service Recording - ABLE Part 1
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 11/28/2026
+  course: PDP3276E
+  title: '2026-11 CAO Legal Update: Amplified Sound'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
 - date: 10/28/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
