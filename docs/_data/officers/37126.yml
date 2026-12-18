@@ -37,28 +37,28 @@ certification_records:
 - status_date: 10/31/2026
   certificate: Police Officer
   level: Advanced
-  status: Lapsed
+  status: Lapsed-UR
   certificate_date: 11/15/2010
   expiration_date: 7/31/2031
   probation_date: ''
 - status_date: 10/31/2026
   certificate: Police Officer
   level: Basic
-  status: Lapsed
+  status: Lapsed-UR
   certificate_date: 6/12/2000
   expiration_date: 7/31/2031
   probation_date: ''
 - status_date: 10/31/2026
   certificate: Police Officer
   level: Intermediate
-  status: Lapsed
+  status: Lapsed-UR
   certificate_date: 11/15/2010
   expiration_date: 7/31/2031
   probation_date: ''
 - status_date: 10/31/2026
   certificate: Police Officer
   level: Supervisory
-  status: Lapsed
+  status: Lapsed-UR
   certificate_date: 11/4/2024
   expiration_date: 7/31/2031
   probation_date: ''

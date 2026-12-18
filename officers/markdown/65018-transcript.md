@@ -16,6 +16,7 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
+| 12/16/2026 | Police Officer | Intermediate | App Recd |  |  |  |
 | 7/23/2025 | Police Officer | Basic | Granted | 7/23/2025 |  |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |

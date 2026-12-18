@@ -1045,7 +1045,7 @@
 | 12/31/2009 | 09-1274 | Briefing Trg - Multiple Topics,Consolidated Roster | Passed | 0.0 | 2.50 |
 | 12/16/2009 | 09-0637 | Writing Search Warrarts | Passed | 0.0 | 4.00 |
 | 12/16/2009 | 09-1083 | SFST Refresher | Passed | 0.0 | 4.00 |
-| 11/13/2009 | 09-1081 | SFST  Drugs That Impair Driving (DID) | Passed | 0.0 | 16.00 |
+| 11/13/2009 | 09-1081 | Advanced Roadside Impaired Driving Enforcement | Passed | 0.0 | 16.00 |
 | 9/30/2009 | 09-1196 | Motor Officer In-Service Training | Passed | 0.0 | 9.00 |
 | 8/13/2009 | 09-0594 | Three Flags Safety Belt Training Conference | Passed | 0.0 | 8.00 |
 | 7/15/2009 | 09-1196 | Motor Officer In-Service Training | Passed | 0.0 | 4.00 |

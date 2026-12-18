@@ -43,14 +43,14 @@ certification_records:
 - status_date: 7/6/2022
   certificate: Police Officer
   level: Intermediate
-  status: Granted
+  status: Granted-UR
   certificate_date: 7/6/2022
   expiration_date: 12/20/2026
   probation_date: ''
 - status_date: 11/30/2021
   certificate: Police Officer
   level: Basic
-  status: Granted
+  status: Granted-UR
   certificate_date: 11/30/2021
   expiration_date: 12/20/2026
   probation_date: ''

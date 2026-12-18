@@ -872,7 +872,7 @@
 | 12/16/2009 | 09-0637 | Writing Search Warrarts | Instructed | 0.0 | 8.00 |
 | 12/9/2009 | 09-0637 | Writing Search Warrarts | Instructed | 0.0 | 4.00 |
 | 12/8/2009 | 09-0637 | Writing Search Warrarts | Instructed | 0.0 | 8.00 |
-| 11/13/2009 | 09-1081 | SFST  Drugs That Impair Driving (DID) | Passed | 0.0 | 16.00 |
+| 11/13/2009 | 09-1081 | Advanced Roadside Impaired Driving Enforcement | Passed | 0.0 | 16.00 |
 | 10/2/2009 | 09-1196 | Motor Officer In-Service Training | Instructed | 0.0 | 10.00 |
 | 10/1/2009 | 09-1196 | Motor Officer In-Service Training | Instructed | 0.0 | 10.00 |
 | 9/30/2009 | 09-1196 | Motor Officer In-Service Training | Instructed | 0.0 | 10.00 |

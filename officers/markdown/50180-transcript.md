@@ -694,7 +694,7 @@
 | 6/26/2009 | 09-0009 | DPSST Basic Police COD | Passed | 0.0 | 80.00 |
 | 6/22/2009 | 09-0952 | CPR / First Aid | Passed | 0.0 | 3.00 |
 | 6/16/2009 | 09-1075 | Intoxilyzer 8000 | Passed | 0.0 | 8.00 |
-| 5/7/2009 | 09-1081 | SFST  Drugs That Impair Driving (DID) | Passed | 0.0 | 24.00 |
+| 5/7/2009 | 09-1081 | Advanced Roadside Impaired Driving Enforcement | Passed | 0.0 | 24.00 |
 | 4/2/2009 | 09-1122 | Law  Legal - Other | Passed | 0.0 | 47.50 |
 | 4/2/2009 | 09-0114 | Defensive Tactics | Passed | 0.0 | 88.25 |
 | 4/2/2009 | 09-0121 | Patrol Tactics - DT Focus | Passed | 0.0 | 68.00 |

@@ -19,10 +19,10 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
-| 10/31/2026 | Police Officer | Advanced | Lapsed | 11/15/2010 | 7/31/2031 |  |
-| 10/31/2026 | Police Officer | Basic | Lapsed | 6/12/2000 | 7/31/2031 |  |
-| 10/31/2026 | Police Officer | Intermediate | Lapsed | 11/15/2010 | 7/31/2031 |  |
-| 10/31/2026 | Police Officer | Supervisory | Lapsed | 11/4/2024 | 7/31/2031 |  |
+| 10/31/2026 | Police Officer | Advanced | Lapsed-UR | 11/15/2010 | 7/31/2031 |  |
+| 10/31/2026 | Police Officer | Basic | Lapsed-UR | 6/12/2000 | 7/31/2031 |  |
+| 10/31/2026 | Police Officer | Intermediate | Lapsed-UR | 11/15/2010 | 7/31/2031 |  |
+| 10/31/2026 | Police Officer | Supervisory | Lapsed-UR | 11/4/2024 | 7/31/2031 |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |

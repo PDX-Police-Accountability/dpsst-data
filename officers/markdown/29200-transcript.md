@@ -42,7 +42,6 @@
 | 12/8/2026 | PDA0660E | Multi-Jurisdiction Collab MMIP Cases | Passed | 0.0 | 3.00 |
 | 12/7/2026 | PDA2307E | CARE CDD - Executive Level | Passed | 0.0 | 4.00 |
 | 12/7/2026 | PDA2331E | Pursuit Management | Passed | 0.0 | 3.00 |
-| 12/7/2026 | 45032E | Use of Drones - An Introduction | Passed | 0.0 | 2.00 |
 | 11/30/2026 | PDA0569E | Intro to LEO Near Miss Reporting System | Passed | 0.0 | 1.00 |
 | 11/25/2026 | PDA1602E | CARE - Comm. Defined Disorder | Passed | 0.0 | 4.00 |
 | 11/24/2026 | PDA0354E | Comm Policing-Improve Efficacy and Build Trust | Passed | 0.0 | 6.00 |

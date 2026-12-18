@@ -20,8 +20,8 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
-| 7/6/2022 | Police Officer | Intermediate | Granted | 7/6/2022 | 12/20/2026 |  |
-| 11/30/2021 | Police Officer | Basic | Granted | 11/30/2021 | 12/20/2026 |  |
+| 7/6/2022 | Police Officer | Intermediate | Granted-UR | 7/6/2022 | 12/20/2026 |  |
+| 11/30/2021 | Police Officer | Basic | Granted-UR | 11/30/2021 | 12/20/2026 |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |

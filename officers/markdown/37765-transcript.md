@@ -636,10 +636,10 @@
 | 1/13/2010 | 10-0812 | Crash Investigations | Passed | 0.0 | 2.00 |
 | 12/31/2009 | 09-1274 | Briefing Trg - Multiple Topics,Consolidated Roster | Passed | 0.0 | 0.75 |
 | 12/16/2009 | 09-1083 | SFST Refresher | Instructed | 0.0 | 8.00 |
-| 12/4/2009 | 09-1081 | SFST  Drugs That Impair Driving (DID) | Passed | 0.0 | 16.00 |
+| 12/4/2009 | 09-1081 | Advanced Roadside Impaired Driving Enforcement | Passed | 0.0 | 16.00 |
 | 11/27/2009 | 09-1083 | SFST Refresher | Instructed | 0.0 | 4.00 |
-| 11/13/2009 | 09-1081 | SFST  Drugs That Impair Driving (DID) | Instructed | 0.0 | 16.00 |
-| 11/3/2009 | 09-1081 | SFST  Drugs That Impair Driving (DID) | Instructed | 0.0 | 16.00 |
+| 11/13/2009 | 09-1081 | Advanced Roadside Impaired Driving Enforcement | Instructed | 0.0 | 16.00 |
+| 11/3/2009 | 09-1081 | Advanced Roadside Impaired Driving Enforcement | Instructed | 0.0 | 16.00 |
 | 10/29/2009 | 09-1083 | SFST Refresher | Instructed | 0.0 | 4.00 |
 | 9/29/2009 | 09-1196 | Motor Officer In-Service Training | Passed | 0.0 | 9.00 |
 | 9/25/2009 | 09-1008 | Drug Recognition Expert /SFST Instructor Course | Instructed | 0.0 | 30.00 |
