@@ -40,6 +40,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/17/2026 | PDS3431E | Implicit Bias | Passed | 0.0 | 2.00 |
 | 11/4/2026 | PDS1642E | Patrol Tactics | Passed | 0.0 | 4.00 |
 | 10/13/2026 | PDS2886E | Range | Passed | 0.0 | 2.00 |
 | 8/7/2026 | PDS2822E | Firearms | Passed | 0.0 | 4.00 |

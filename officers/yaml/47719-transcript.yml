@@ -50,6 +50,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/11/2026
+  course: BVP0161E
+  title: Child Abuse
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 12/11/2026
+  course: BVP0450E
+  title: Missing Persons
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance

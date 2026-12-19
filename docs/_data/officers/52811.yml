@@ -255,6 +255,12 @@ training_records:
   status: Instructed
   score: '0.0'
   hours: '4.00'
+- date: 7/21/2026
+  course: PDS3431E
+  title: Implicit Bias
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 7/20/2026
   course: PDS1195E
   title: Less Lethal

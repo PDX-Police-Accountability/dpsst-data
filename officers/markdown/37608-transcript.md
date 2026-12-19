@@ -42,6 +42,7 @@
 | 11/6/2026 | PDS1245E | Flying While Armed | Passed | 0.0 | 1.00 |
 | 10/28/2026 | PDS1642E | Patrol Tactics | Passed | 0.0 | 4.00 |
 | 10/23/2026 | PDS2886E | Range | Passed | 0.0 | 2.00 |
+| 10/8/2026 | PDS3431E | Implicit Bias | Passed | 0.0 | 2.00 |
 | 8/12/2026 | PDS2822E | Firearms | Passed | 0.0 | 4.00 |
 | 6/21/2026 | PDS0644E | ICS-100 | Passed | 0.0 | 2.00 |
 | 6/21/2026 | PDS0394E | ICS-700 | Passed | 0.0 | 4.00 |

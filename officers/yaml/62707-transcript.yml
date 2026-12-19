@@ -73,6 +73,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '24.00'
+- date: 11/9/2026
+  course: MNP3038E
+  title: Taser Instructor Course
+  status: Passed
+  score: '0.0'
+  hours: '24.00'
 - date: 10/21/2026
   course: PSU0759D
   title: Tactical Baton Refresher

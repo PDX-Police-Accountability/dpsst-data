@@ -35,6 +35,10 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 11/11/2026 | PDS3024E | ConSim | Passed | 0.0 | 2.00 |
+| 11/11/2026 | PDS1559E | Defensive Tactics | Passed | 0.0 | 4.00 |
+| 11/11/2026 | PDS1425E | OC Training | Passed | 0.0 | 1.00 |
+| 11/11/2026 | PDS4374E | Taser | Passed | 0.0 | 1.00 |
 | 11/2/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/28/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/20/2026 | PDS2470E | Range | Passed | 0.0 | 8.00 |

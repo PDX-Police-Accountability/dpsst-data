@@ -33,6 +33,10 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/3/2026 | PDP2789E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
+| 12/3/2026 | PDP2254E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
+| 12/3/2026 | PDP4407E | 2026-1 IS ABLE | Passed | 0.0 | 2.25 |
+| 12/3/2026 | PDP4023E | 2026-1 IS Patrol Vehicle Operations | Passed | 0.0 | 2.25 |
 | 11/11/2026 | PDP2009E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
 | 11/11/2026 | PDP1671E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
 | 11/11/2026 | PDP4400E | 2026-1 IS PT: Intent, Means,  Opportunity | Passed | 0.0 | 1.50 |

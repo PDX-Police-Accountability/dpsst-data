@@ -42,6 +42,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 10/30/2026 | PDS2886E | Range | Passed | 0.0 | 2.00 |
+| 7/3/2026 | PDS3431E | Implicit Bias | Passed | 0.0 | 2.00 |
 | 6/16/2026 | PDS1974D | Firearms | Passed | 0.0 | 4.00 |
 | 5/28/2026 | PDS3946E | Defensive Tactics | Instructed | 0.0 | 4.00 |
 | 5/13/2026 | PDS0565E | Red Dot Range | Passed | 0.0 | 20.00 |

@@ -92,6 +92,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 12/1/2026
+  course: HBS2930E
+  title: Virtual - Suicide Prevention in Jail
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 12/1/2026
+  course: HBS1845E
+  title: Virtual - Opioid Crisis
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance

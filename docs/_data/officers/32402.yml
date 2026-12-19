@@ -80,6 +80,24 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 12/1/2026
+  course: HBS1846E
+  title: Virtual - Suicide Prevention in Jail
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 12/1/2026
+  course: HBS3075E
+  title: Virtual - Opioid Crisis
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 12/1/2026
+  course: HBS2964E
+  title: Virtual-Officer Wellness  MH Awareness
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 11/30/2026
   course: HBS2946E
   title: 'InService Session #2 EVO'

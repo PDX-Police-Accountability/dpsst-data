@@ -33,6 +33,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/3/2026 | PDP2789E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
 | 11/19/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 11/18/2026 | PDP1671E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
 | 11/18/2026 | PDP1917E | 2026-1 Taser Update | Passed | 0.0 | 2.25 |

@@ -38,6 +38,10 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/16/2026 | PDS3024E | ConSim | Passed | 0.0 | 2.00 |
+| 11/16/2026 | PDS1559E | Defensive Tactics | Passed | 0.0 | 4.00 |
+| 11/16/2026 | PDS1425E | OC Training | Passed | 0.0 | 1.00 |
+| 11/16/2026 | PDS4374E | Taser | Passed | 0.0 | 1.00 |
 | 11/10/2026 | PDS2177E | Quartermaster Training | Passed | 0.0 | 2.00 |
 | 11/6/2026 | PDS1642E | Patrol Tactics | Instructed | 0.0 | 8.00 |
 | 11/4/2026 | PDS1642E | Patrol Tactics | Instructed | 0.0 | 8.00 |
@@ -47,18 +51,22 @@
 | 10/26/2026 | PDS1642E | Patrol Tactics | Instructed | 0.0 | 8.00 |
 | 10/23/2026 | PDS1642E | Patrol Tactics | Instructed | 0.0 | 8.00 |
 | 10/19/2026 | PDS0162E | Patrol Tactics IDC | Passed | 0.0 | 6.00 |
+| 10/8/2026 | PDS1313E | ConSim IDC | Passed | 0.0 | 2.00 |
+| 10/8/2026 | PDS3162E | Defensive Tactics IDC | Passed | 0.0 | 2.00 |
 | 9/24/2026 | PDS4009E | Range IDC | Instructed | 0.0 | 2.00 |
 | 9/23/2026 | PDS1305E | Red Dot Range | Instructed | 0.0 | 8.00 |
 | 9/22/2026 | PDS0587E | Red Dot Range | Instructed | 0.0 | 8.00 |
 | 9/22/2026 | PDS0323E | Defensive Tactics | Instructed | 0.0 | 4.00 |
 | 9/16/2026 | PDS3411E | ConSim | Passed | 0.0 | 6.00 |
 | 9/16/2026 | PDS1605E | Less Lethal | Passed | 0.0 | 2.00 |
+| 9/11/2026 | PDS3576E | Defensive Tactics IDC | Passed | 0.0 | 4.00 |
 | 9/3/2026 | PDS2099D | Glock Armorer Course | Passed | 0.0 | 8.00 |
 | 9/2/2026 | PDS3187E | UNET Range IDC | Passed | 0.0 | 4.00 |
 | 8/21/2026 | PDS2822E | Firearms | Instructed | 0.0 | 4.00 |
 | 8/19/2026 | PDS2822E | Firearms | Instructed | 0.0 | 4.00 |
 | 8/17/2026 | PDS2822E | Firearms | Instructed | 0.0 | 4.00 |
 | 8/12/2026 | PDS2822E | Firearms | Instructed | 0.0 | 4.00 |
+| 8/11/2026 | PDS3431E | Implicit Bias | Passed | 0.0 | 2.00 |
 | 8/5/2026 | PDS2774E | Springfield Saint Armorer Course | Passed | 0.0 | 8.00 |
 | 8/4/2026 | PDS3692E | Taser 7 | Passed | 0.0 | 2.00 |
 | 8/3/2026 | PDS2822E | Firearms | Instructed | 0.0 | 4.00 |

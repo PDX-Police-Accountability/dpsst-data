@@ -30,6 +30,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 11/13/2026
+  course: GPP2832E
+  title: Annual Taser 10 Training
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 10/22/2026
   course: PDP2536E
   title: 2026-1 IS Able

@@ -40,6 +40,13 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/10/2026 | PDP4407E | 2026-1 IS ABLE | Passed | 0.0 | 2.25 |
+| 12/10/2026 | PDP2789E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
+| 12/2/2026 | PDP0336E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
+| 12/2/2026 | PDP0124E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
+| 12/2/2026 | PDP3109E | 2026-1 IS Public Order Crowd Theory | Passed | 0.0 | 2.00 |
+| 12/2/2026 | PDP3508E | 2026-1 IS Patrol Tactics: Intent, Means  Opp | Passed | 0.0 | 1.50 |
+| 12/2/2026 | PDP2374E | 2026-1 IS Taser Update | Passed | 0.0 | 2.25 |
 | 11/19/2026 | PDP2905E | 2026 Crisis Negotiation Team (CNT) Annual Training | Passed | 0.0 | 8.00 |
 | 11/19/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 11/18/2026 | PDP2905E | 2026 Crisis Negotiation Team (CNT) Annual Training | Passed | 0.0 | 8.00 |

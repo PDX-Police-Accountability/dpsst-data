@@ -37,6 +37,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/11/2026 | BVP0161E | Child Abuse | Passed | 0.0 | 0.50 |
+| 12/11/2026 | BVP0450E | Missing Persons | Passed | 0.0 | 0.50 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/24/2026 | BVP2436E | Ernie and Joe: Crisis Cops | Passed | 0.0 | 3.00 |
 | 10/24/2026 | BVP0512E | Motivational Ethics | Passed | 0.0 | 1.75 |

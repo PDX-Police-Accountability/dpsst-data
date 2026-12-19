@@ -39,6 +39,10 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 10/29/2026 | PDS3024E | ConSim | Passed | 0.0 | 2.00 |
+| 10/29/2026 | PDS1559E | Defensive Tactics | Passed | 0.0 | 4.00 |
+| 10/29/2026 | PDS1425E | OC Training | Passed | 0.0 | 1.00 |
+| 10/29/2026 | PDS4374E | Taser | Passed | 0.0 | 1.00 |
 | 10/28/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 5/9/2026 | PDS4443D | Emergency Fire and Life Safety Drill | Passed | 0.0 | 0.50 |
 | 5/9/2026 | PDS2153E | Emergency Drill | Passed | 0.0 | 0.50 |

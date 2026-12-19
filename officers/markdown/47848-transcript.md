@@ -35,6 +35,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/10/2026 | PDP4407E | 2026-1 IS ABLE | Passed | 0.0 | 2.25 |
+| 12/9/2026 | PDP0336E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
 | 10/29/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/12/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/3/2026 | PDP0540D | 2026 Trng BWC Body 4 Conversion Train the Trainer | Instructed | 0.0 | 2.50 |

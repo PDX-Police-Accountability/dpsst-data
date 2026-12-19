@@ -40,6 +40,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/8/2026 | OCS1309E | Crisist Intervention Training | Passed | 0.0 | 4.00 |
 | 11/17/2026 | OCS1762E | Crisis Intervention:Overall Effective Models | Passed | 0.0 | 4.00 |
 | 10/29/2026 | OCS0862E | Use of Force Decision Making MILO | Passed | 0.0 | 1.00 |
 | 10/23/2026 | OCS1785E | Crisis intervention: First look | Passed | 0.0 | 1.00 |

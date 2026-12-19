@@ -69,6 +69,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/5/2026
+  course: OCS4610E
+  title: Leading from the Front
+  status: Passed
+  score: '0.0'
+  hours: '12.00'
 - date: 11/18/2026
   course: BPT3484E
   title: EmergencyVehOperations Inst Course Shadow Hrs

@@ -68,6 +68,30 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/16/2026
+  course: PDS3024E
+  title: ConSim
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 11/16/2026
+  course: PDS1559E
+  title: Defensive Tactics
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
+- date: 11/16/2026
+  course: PDS1425E
+  title: OC Training
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/16/2026
+  course: PDS4374E
+  title: Taser
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/10/2026
   course: PDS2177E
   title: Quartermaster Training
@@ -122,6 +146,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '6.00'
+- date: 10/8/2026
+  course: PDS1313E
+  title: ConSim IDC
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 10/8/2026
+  course: PDS3162E
+  title: Defensive Tactics IDC
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 9/24/2026
   course: PDS4009E
   title: Range IDC
@@ -158,6 +194,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 9/11/2026
+  course: PDS3576E
+  title: Defensive Tactics IDC
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 9/3/2026
   course: PDS2099D
   title: Glock Armorer Course
@@ -194,6 +236,12 @@ training_records:
   status: Instructed
   score: '0.0'
   hours: '4.00'
+- date: 8/11/2026
+  course: PDS3431E
+  title: Implicit Bias
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 8/5/2026
   course: PDS2774E
   title: Springfield Saint Armorer Course

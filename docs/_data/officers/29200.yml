@@ -93,6 +93,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '3.00'
+- date: 12/7/2026
+  course: PDA3374E
+  title: Use of Drones - An Introduction
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 11/30/2026
   course: PDA0569E
   title: Intro to LEO Near Miss Reporting System

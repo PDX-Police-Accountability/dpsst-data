@@ -12,6 +12,7 @@
 ## Employment
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
+| 1/14/2026 | Portland Police Bureau | LOA | Police Off |  |  |
 | 7/9/2009 | Portland Police Bureau | Hired | Police Off |  |  |
 | 8/15/2008 | University of Portland DPS | Inactive | CPS |  |  |
 | 1/9/2005 | University of Portland DPS | Hired | CPS |  |  |

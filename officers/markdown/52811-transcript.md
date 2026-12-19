@@ -71,6 +71,7 @@
 | 8/12/2026 | GSP2230D | SWAT -- Pool Rescue Exercises | Passed | 0.0 | 10.00 |
 | 8/5/2026 | PDS2774E | Springfield Saint Armorer Course | Passed | 0.0 | 8.00 |
 | 8/4/2026 | PDS2822E | Firearms | Instructed | 0.0 | 4.00 |
+| 7/21/2026 | PDS3431E | Implicit Bias | Passed | 0.0 | 2.00 |
 | 7/20/2026 | PDS1195E | Less Lethal | Passed | 0.0 | 1.00 |
 | 7/17/2026 | PDS3172E | PIT Instructor Course | Passed | 0.0 | 24.00 |
 | 7/17/2026 | PDS2297E | Range IDC | Passed | 0.0 | 6.00 |

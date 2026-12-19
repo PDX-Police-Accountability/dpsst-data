@@ -36,6 +36,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 11/18/2026 | GSP2182E | When a Structure Catches Fire Webinar | Passed | 0.0 | 1.00 |
 | 10/27/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/16/2026 | GSP3053E | Sniper Training | Passed | 0.0 | 10.00 |
 | 10/15/2026 | GSP1379E | SWAT Training - Warrant Contingencies | Passed | 0.0 | 10.00 |

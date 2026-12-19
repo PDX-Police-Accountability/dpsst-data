@@ -37,6 +37,11 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/9/2029 | PDP3508E | 2026-1 IS Patrol Tactics: Intent, Means  Opp | Passed | 0.0 | 1.50 |
+| 12/10/2026 | PDP2789E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
+| 12/10/2026 | PDP4407E | 2026-1 IS ABLE | Passed | 0.0 | 2.25 |
+| 12/9/2026 | PDP0124E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
+| 12/9/2026 | PDP3109E | 2026-1 IS Public Order Crowd Theory | Passed | 0.0 | 2.00 |
 | 11/30/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
 | 11/10/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/12/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |

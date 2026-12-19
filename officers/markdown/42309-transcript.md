@@ -12,6 +12,7 @@
 ## Employment
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
+| 1/8/2026 | Portland Police Bureau | LOA | Police Off |  |  |
 | 10/1/2016 | Portland Police Bureau | Demotion | Police Off |  |  |
 | 1/14/2016 | Portland Police Bureau | Promotion | Sergeant |  |  |
 | 6/27/2002 | Portland Police Bureau | Hired | Police Off |  |  |

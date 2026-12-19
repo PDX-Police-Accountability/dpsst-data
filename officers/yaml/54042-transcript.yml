@@ -80,6 +80,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/8/2026
+  course: OCS1309E
+  title: Crisist Intervention Training
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 11/17/2026
   course: OCS1762E
   title: Crisis Intervention:Overall Effective Models

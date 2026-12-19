@@ -101,6 +101,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/2/2026
+  course: BVP0450E
+  title: Missing Persons
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/24/2026
   course: BVP4285E
   title: Child Abuse

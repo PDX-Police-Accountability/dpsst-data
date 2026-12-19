@@ -33,6 +33,15 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/9/2029 | PDP3508E | 2026-1 IS Patrol Tactics: Intent, Means  Opp | Passed | 0.0 | 1.50 |
+| 12/10/2026 | PDP4407E | 2026-1 IS ABLE | Passed | 0.0 | 2.25 |
+| 12/10/2026 | PDP2254E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
+| 12/10/2026 | PDP2789E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
+| 12/10/2026 | PDP4023E | 2026-1 IS Patrol Vehicle Operations | Passed | 0.0 | 2.25 |
+| 12/9/2026 | PDP0336E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
+| 12/9/2026 | PDP0124E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
+| 12/9/2026 | PDP3109E | 2026-1 IS Public Order Crowd Theory | Passed | 0.0 | 2.00 |
+| 12/9/2026 | PDP2374E | 2026-1 IS Taser Update | Passed | 0.0 | 2.25 |
 | 10/13/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 10/13/2026 | PDP3101E | Annual OSHA Heat Illness Prevention (CityLearner) | Passed | 0.0 | 0.50 |
 | 10/13/2026 | PDP2901E | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |

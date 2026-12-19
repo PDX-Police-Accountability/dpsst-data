@@ -36,6 +36,15 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/3/2026 | PDP2789E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
+| 12/3/2026 | PDP4407E | 2026-1 IS ABLE | Passed | 0.0 | 2.25 |
+| 12/3/2026 | PDP2254E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
+| 12/3/2026 | PDP4023E | 2026-1 IS Patrol Vehicle Operations | Passed | 0.0 | 2.25 |
+| 12/2/2026 | PDP0124E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
+| 12/2/2026 | PDP0336E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
+| 12/2/2026 | PDP2374E | 2026-1 IS Taser Update | Passed | 0.0 | 2.25 |
+| 12/2/2026 | PDP3508E | 2026-1 IS Patrol Tactics: Intent, Means  Opp | Passed | 0.0 | 1.50 |
+| 12/2/2026 | PDP3109E | 2026-1 IS Public Order Crowd Theory | Passed | 0.0 | 2.00 |
 | 11/29/2026 | OSH1540E | OSP Ethics 2026 | Passed | 0.0 | 1.00 |
 | 11/8/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 9/20/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |

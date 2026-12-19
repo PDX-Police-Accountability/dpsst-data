@@ -29,8 +29,11 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/18/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 12/15/2026 | PDP1175E | FTEP Orientation | Passed | 0.0 | 7.00 |
+| 12/14/2026 | PDP1735E | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
 | 12/11/2026 | PDP1643E | RegJIN RMS MRE | Passed | 0.0 | 14.00 |
 | 12/10/2026 | PDP2740E | FTEP Intro to Property and Evidence | Passed | 0.0 | 2.00 |
+| 12/10/2026 | PDP1850E | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
 | 12/7/2026 | PDP0381E | FTEP Post PVO Stop Sticks-Box In | Passed | 0.0 | 4.00 |
 | 12/2/2026 | PDP1589E | FTEP Report Writing | Passed | 0.0 | 4.00 |
 | 12/2/2026 | PDP1531E | Body Worn Camera | Passed | 0.0 | 3.00 |

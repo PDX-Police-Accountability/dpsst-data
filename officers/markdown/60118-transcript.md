@@ -48,6 +48,7 @@
 | 11/4/2026 | PDS1642E | Patrol Tactics | Passed | 0.0 | 4.00 |
 | 11/2/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/28/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
+| 10/17/2026 | PDS3431E | Implicit Bias | Passed | 0.0 | 2.00 |
 | 10/13/2026 | PDS2886E | Range | Passed | 0.0 | 2.00 |
 | 7/27/2026 | PDS1195E | Less Lethal | Passed | 0.0 | 1.00 |
 | 6/25/2026 | PDS1974D | Firearms | Passed | 0.0 | 4.00 |

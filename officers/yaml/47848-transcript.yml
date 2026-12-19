@@ -43,6 +43,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/10/2026
+  course: PDP4407E
+  title: 2026-1 IS ABLE
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
+- date: 12/9/2026
+  course: PDP0336E
+  title: 2026-1 IS Firearms Range
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
 - date: 10/29/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
