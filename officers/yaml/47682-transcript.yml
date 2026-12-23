@@ -34,33 +34,33 @@ employment_records:
   classification: ''
   assignment: ''
 certification_records:
-- status_date: 7/6/2023
+- status_date: 12/4/2026
   certificate: Police Officer
   level: Advanced
-  status: Granted
+  status: Lapsed
   certificate_date: 7/6/2023
-  expiration_date: 12/4/2026
+  expiration_date: 9/4/2031
   probation_date: ''
-- status_date: 6/3/2022
-  certificate: Police Officer
-  level: Intermediate
-  status: Granted
-  certificate_date: 6/3/2022
-  expiration_date: 12/4/2026
-  probation_date: ''
-- status_date: 5/17/2021
-  certificate: Police Officer
-  level: Supervisory
-  status: Granted
-  certificate_date: 5/17/2021
-  expiration_date: 12/4/2026
-  probation_date: ''
-- status_date: 8/25/2008
+- status_date: 12/4/2026
   certificate: Police Officer
   level: Basic
-  status: Granted
+  status: Lapsed
   certificate_date: 8/25/2008
-  expiration_date: 12/4/2026
+  expiration_date: 9/4/2031
+  probation_date: ''
+- status_date: 12/4/2026
+  certificate: Police Officer
+  level: Intermediate
+  status: Lapsed
+  certificate_date: 6/3/2022
+  expiration_date: 9/4/2031
+  probation_date: ''
+- status_date: 12/4/2026
+  certificate: Police Officer
+  level: Supervisory
+  status: Lapsed
+  certificate_date: 5/17/2021
+  expiration_date: 9/4/2031
   probation_date: ''
 training_records:
 - date: 1/22/2026
