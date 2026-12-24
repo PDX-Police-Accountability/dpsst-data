@@ -32,7 +32,8 @@
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
-| Maintenance Requirements | LE Annual | 1/1/2026 | 12/31/2026 |
+| Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
+| Maintenance Requirements | LE Annual | 1/1/2026 | 1/1/1950 |
 | Certification Cards | First Aid and CPR | 7/9/2025 | 7/9/2027 |
 | Maintenance Requirements | LE Leadership 3 Year | 1/1/2025 | 12/31/2027 |
 | Code of Ethics | Signed | 4/13/2004 |  |
@@ -43,7 +44,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/22/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 12/2/2026 | PDP1109E | 2026 Command Leadership Workshop | Passed | 0.0 | 4.00 |
+| 11/24/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/5/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 11/5/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
 | 11/5/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |

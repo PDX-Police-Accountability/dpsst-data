@@ -34,11 +34,13 @@
 | 11/11/2026 | PDP3282E | 2026-3 Advanced Academy Law | Passed | 0.0 | 29.00 |
 | 11/11/2026 | PDP0696E | 2026-3 Advanced Academy Firearms | Passed | 0.0 | 31.25 |
 | 11/10/2026 | PDP3634E | 2026-3 Advanced Academy Patrol Tactics | Passed | 0.0 | 83.25 |
+| 11/9/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/8/2026 | PDP4595E | 2026-3 Advanced Academy PVO | Passed | 0.0 | 38.25 |
 | 11/4/2026 | PDP0667E | 2026-3 Advanced Academy Crisis Int Training | Passed | 0.0 | 21.00 |
 | 11/4/2026 | PDP3010E | 2026-3 Advanced Academy Public Order | Passed | 0.0 | 9.00 |
 | 11/3/2026 | PDP0528E | 2026-3 Advanced Academy Fitness | Passed | 0.0 | 6.50 |
 | 11/3/2026 | PDP2913E | 2026-3 Advanced Academy MDT Operations | Passed | 0.0 | 1.25 |
+| 11/3/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/2/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/29/2026 | PDP3259E | 2026-3 Advanced Academy CEW | Passed | 0.0 | 1.25 |
 | 10/28/2026 | PDP3100E | 2026-3 Advanced Academy Able Training | Passed | 0.0 | 9.00 |
@@ -56,6 +58,7 @@
 | 9/16/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/16/2026 | PDP4308D | AA [ETH-101-H] Introduction to Ethics in Policing | Passed | 0.0 | 0.50 |
 | 9/14/2026 | PDP2997E | 2026-3 Advanced Academy Patrol Tactics | Passed | 0.0 | 9.50 |
+| 9/1/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 8/15/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |
 | 8/15/2026 | PDP1796D | 2026 Lead Screening Consent Form | Passed | 0.0 | 0.25 |
 | 8/3/2026 | PDP2542D | 2026 Oregon State Lead Quick Facts | Passed | 0.0 | 0.25 |

@@ -117,6 +117,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.75'
+- date: 9/18/2026
+  course: PDP4481E
+  title: 2026-3 Range Qualification 40mm Less Lethal Qual
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/18/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 9/11/2026
   course: PDP3585D
   title: 2026 Rapid Response team (RRT) Monthly Training

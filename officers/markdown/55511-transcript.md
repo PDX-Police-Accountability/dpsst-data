@@ -27,10 +27,11 @@
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
+| Maintenance Requirements | LE Basic 3 Year | 1/1/2027 | 12/31/2029 |
 | Maintenance Requirements | LE Annual | 1/1/2026 | 12/31/2026 |
 | Certification Cards | First Aid and CPR | 9/9/2025 | 9/9/2027 |
 | Code of Ethics | Law Enforcement Signed | 4/3/2024 |  |
-| Maintenance Requirements | LE Basic 3 Year | 1/1/2024 | 12/31/2026 |
+| Maintenance Requirements | LE Basic 3 Year | 1/1/2024 | 1/1/1950 |
 | Code of Ethics | Law Enforcement Signed | 3/4/2023 |  |
 | Code of Ethics | Law Enforcement Signed | 7/8/2019 |  |
 ## Education
@@ -40,6 +41,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/22/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/19/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 11/19/2026 | PDP0153E | 2026 PPB Lead Exposures Information | Passed | 0.0 | 0.25 |
 | 11/19/2026 | PDP3695E | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |

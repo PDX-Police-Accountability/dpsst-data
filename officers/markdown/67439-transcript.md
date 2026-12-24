@@ -42,6 +42,8 @@
 | 10/8/2026 | PDP1718E | 2024 DIR 0640.80, Bias Event Response | Passed | 0.0 | 0.25 |
 | 10/8/2026 | PDP4431E | 2025 Airway Circulatory Anatomy and Physiology | Passed | 0.0 | 2.25 |
 | 10/8/2026 | PDP1418E | 2021 Online IS Language Access - Translation | Passed | 0.0 | 0.25 |
+| 10/8/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 10/8/2026 | PDP0025E | 2026-3 Range Qual Secondary Firearm (25 Rd) | Passed | 0.0 | 0.50 |
 | 10/7/2026 | PDP2957D | FTEP Post DPSST Control Tactics | Passed | 0.0 | 4.00 |
 | 10/7/2026 | PDP2968E | 2025 Extreme Risk Protection Orders (ERPOs) | Passed | 0.0 | 0.25 |
 | 10/7/2026 | PDP2305E | 2025 Disability Series: I/DD | Passed | 0.0 | 0.50 |
@@ -53,6 +55,7 @@
 | 10/6/2026 | PDP4151E | 2025-1 Revisiting DIR 0850.10: Custody, Civil | Passed | 0.0 | 0.50 |
 | 10/6/2026 | PDP1060E | 2025-1 Bridging the Language Gap | Passed | 0.0 | 0.25 |
 | 10/6/2026 | PDP2859E | 2025-10, Legal Updates: Miranda  Right to | Passed | 0.0 | 0.25 |
+| 10/6/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 10/5/2026 | PDP0896D | FTEP HazmatWMD Awareness Gas Mask | Passed | 0.0 | 2.00 |
 | 10/5/2026 | PDP2063E | 2024 ECIT Dispatch Update Video | Passed | 0.0 | 0.25 |
 | 10/5/2026 | PDP1839E | 2024-3 TT Pursuits | Passed | 0.0 | 0.25 |

@@ -44,6 +44,12 @@
 | 10/21/2026 | PDP1977E | 2026 FTO In-Service - Presentation Slides | Passed | 0.0 | 0.75 |
 | 10/21/2026 | PDP3533E | 2026 FTO In-Service -PVO for FTO Video | Passed | 0.0 | 0.75 |
 | 10/21/2026 | PDP2831E | 2026 FTO In-Service -Tracwire Rolling Log Review | Passed | 0.0 | 0.25 |
+| 10/21/2026 | PDP4481E | 2026-3 Range Qualification 40mm Less Lethal Qual | Passed | 0.0 | 0.50 |
+| 10/21/2026 | PDP1644E | 2026-3 Range Qualification AR-15 Qual (20 Yard) | Passed | 0.0 | 0.50 |
+| 10/21/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 10/21/2026 | PDP3053E | 2026-3 Range Qual Secondary Firearm (50 Rd) | Passed | 0.0 | 0.50 |
+| 10/20/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 10/20/2026 | PDP3053E | 2026-3 Range Qual Secondary Firearm (50 Rd) | Passed | 0.0 | 0.50 |
 | 10/15/2026 | PDP0352D | 2026 SERT Training - SCENARIO | Passed | 0.0 | 9.00 |
 | 10/13/2026 | PDP2010D | OTOA Large Caliber Rifle Operator | Instructed | 0.0 | 9.00 |
 | 9/28/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |

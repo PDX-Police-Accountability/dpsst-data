@@ -80,6 +80,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '40.00'
+- date: 9/30/2026
+  course: PPP3187E
+  title: Anti-Harassment in the Workplace
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 9/16/2026
   course: PPP0689D
   title: AB4
@@ -98,12 +104,24 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '40.00'
+- date: 6/30/2026
+  course: PPP3625E
+  title: De-Escalation Training
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 5/1/2026
   course: PPP2739E
   title: Taser 7 Use of Force Scenarios
   status: Passed
   score: '0.0'
   hours: '0.50'
+- date: 4/30/2026
+  course: PPP0972E
+  title: Missing Persons cognitive impairments/disabilities
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 4/29/2026
   course: PPP0443E
   title: Airport Explosive Detection K9 Training April 2026
@@ -116,6 +134,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '30.00'
+- date: 3/31/2026
+  course: PPP2050E
+  title: Shaping an Ethical Workplace Culture
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 3/30/2026
   course: PPP1546C
   title: Safety
@@ -170,6 +194,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 1/30/2026
+  course: PPP2834E
+  title: 'Advanced Policing: Emotional Intelligence'
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 1/28/2026
   course: PPP0690C
   title: Airport Explosive Detection K9 Training January

@@ -46,6 +46,8 @@
 | 11/9/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/21/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/4/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
+| 9/30/2026 | PDP1644E | 2026-3 Range Qualification AR-15 Qual (20 Yard) | Passed | 0.0 | 0.50 |
+| 9/30/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 8/17/2026 | REG3932D | Intoxilyzer 8000 Instructor Course | Passed | 0.0 | 7.00 |
 | 8/17/2026 | PDP3747D | Intoxilyzer 8000 Certification | Passed | 0.0 | 6.00 |
 | 8/10/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |

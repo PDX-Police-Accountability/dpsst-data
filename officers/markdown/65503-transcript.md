@@ -20,8 +20,10 @@
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
+| Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
+| Certification Cards | First Aid and CPR | 12/15/2026 | 12/15/2028 |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2026 | 12/31/2028 |
-| Maintenance Requirements | LE Annual | 1/1/2026 | 12/31/2026 |
+| Maintenance Requirements | LE Annual | 1/1/2026 | 1/1/1950 |
 | Code of Ethics | Law Enforcement Signed | 10/7/2024 |  |
 ## Education
 | date | degree | school | major | hours |
@@ -29,6 +31,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/22/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 12/15/2026 | PDP2104E | CPR/First Aid | Passed | 0.0 | 1.00 |
+| 10/9/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 8/6/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 8/6/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
 | 8/6/2026 | PDP3751E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |

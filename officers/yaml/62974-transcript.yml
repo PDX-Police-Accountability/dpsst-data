@@ -54,6 +54,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '7.15'
+- date: 12/2/2026
+  course: LCP2666E
+  title: Search, Seizures, and Warrants
+  status: Passed
+  score: '0.0'
+  hours: '16.00'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance

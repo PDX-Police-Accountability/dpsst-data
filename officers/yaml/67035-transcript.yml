@@ -30,6 +30,12 @@ training_records:
   status: Required
   score: '0.0'
   hours: '50.00'
+- date: 12/16/2026
+  course: BKS0814E
+  title: Firearms
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 11/11/2026
   course: PDP1068E
   title: 2026-3 Advanced Academy Control Tactics
@@ -60,6 +66,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '83.25'
+- date: 11/9/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/8/2026
   course: PDP4595E
   title: 2026-3 Advanced Academy PVO

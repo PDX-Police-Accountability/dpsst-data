@@ -63,6 +63,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: MISCMAIN
+  title: 2026 LE Annual Maintenance
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
 - date: 12/1/2026
   course: PDP2419E
   title: 2026 Sergeants Leadership Workshop
@@ -141,6 +147,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 9/23/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/14/2026
   course: PDP3117D
   title: '2026 Disability Series: Brain Injury'
@@ -177,6 +189,24 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 9/2/2026
+  course: PDP4481E
+  title: 2026-3 Range Qualification 40mm Less Lethal Qual
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/2/2026
+  course: PDP1644E
+  title: 2026-3 Range Qualification AR-15 Qual (20 Yard)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/2/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 6/22/2026
   course: PDP2055C
   title: 2026 Patrol Rifle Operator Summer In-Service
@@ -5892,8 +5922,12 @@ training_records:
 attribute_records:
 - topic: Maintenance Requirements
   value: LE Annual
+  effective_date: 1/1/2027
+  expiration_date: 12/31/2027
+- topic: Maintenance Requirements
+  value: LE Annual
   effective_date: 1/1/2026
-  expiration_date: 12/31/2026
+  expiration_date: 1/1/1950
 - topic: Maintenance Requirements
   value: LE Leadership 3 Year
   effective_date: 1/1/2026

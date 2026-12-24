@@ -39,6 +39,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/16/2026 | WBP2520E | Q4 Firearms Qualifications | Passed | 0.0 | 0.50 |
 | 11/24/2026 | WBP3421E | Firearms - Night Range | Passed | 0.0 | 4.00 |
 | 11/24/2026 | WBP3421E | Firearms - Night Range | Instructed | 0.0 | 8.00 |
 | 10/20/2026 | WBP1978E | ConSim Training - Active Threat  Officer Down | Passed | 0.0 | 3.00 |

@@ -37,6 +37,9 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/28/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
+| 11/24/2026 | PDP4481E | 2026-3 Range Qualification 40mm Less Lethal Qual | Passed | 0.0 | 0.50 |
+| 11/24/2026 | PDP1644E | 2026-3 Range Qualification AR-15 Qual (20 Yard) | Passed | 0.0 | 0.50 |
+| 11/24/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 1.00 |
 | 11/23/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 11/23/2026 | PDP1824E | 2026 Red Dot Sight for Pistol Transition Course | Passed | 0.0 | 5.00 |
 | 11/23/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |

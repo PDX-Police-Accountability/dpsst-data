@@ -36,6 +36,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/11/2026 | PDP1052E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
+| 11/18/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/13/2026 | PDP2133E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
 | 11/12/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |
 | 11/5/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |

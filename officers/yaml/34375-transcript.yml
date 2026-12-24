@@ -126,6 +126,24 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/8/2026
+  course: OSA0140E
+  title: Guide Dogs of the Desert
+  status: Passed
+  score: '0.0'
+  hours: '1.75'
+- date: 12/8/2026
+  course: OSA0436E
+  title: FBI IGG Program Overview Training
+  status: Passed
+  score: '0.0'
+  hours: '1.50'
+- date: 12/7/2026
+  course: OSA1140E
+  title: Self Management and Clear Communication
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 9/18/2026
   course: STS1031D
   title: FIREARMS

@@ -36,6 +36,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 10/13/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/8/2026
   course: PDP0355E
   title: '2026 Disability Series: Brain Injury'

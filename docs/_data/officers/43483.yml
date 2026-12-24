@@ -88,6 +88,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 11/10/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 10/20/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met
@@ -448,6 +454,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 9/12/2025
+  course: PDP1866E
+  title: Crisis Systems Management Level 1 CSM
+  status: Passed
+  score: '0.0'
+  hours: '40.00'
 - date: 8/20/2025
   course: PDP1832B
   title: '2025-7, Legal Updates: Search  Seizure'

@@ -74,6 +74,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/5/2026
+  course: HBS0349E
+  title: 'InService Session #2 Firearms'
+  status: Passed
+  score: '0.0'
+  hours: '4.50'
+- date: 12/5/2026
+  course: HBS3859E
+  title: 'InService Session #2 EVO'
+  status: Passed
+  score: '0.0'
+  hours: '4.50'
 - date: 12/1/2026
   course: HBS4476E
   title: Virtual - Implicit Bias
@@ -110,6 +122,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 12/1/2026
+  course: HBS2528E
+  title: Virtual - Ethics in Law Enforcement
+  status: Passed
+  score: '0.0'
+  hours: '0.05'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance

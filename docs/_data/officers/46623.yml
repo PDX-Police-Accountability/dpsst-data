@@ -69,6 +69,24 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/10/2026
+  course: PDP1644E
+  title: 2026-3 Range Qualification AR-15 Qual (20 Yard)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/10/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/10/2026
+  course: PDP3053E
+  title: 2026-3 Range Qual Secondary Firearm (50 Rd)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/22/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met

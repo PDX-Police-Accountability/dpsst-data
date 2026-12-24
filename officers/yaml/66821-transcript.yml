@@ -54,6 +54,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.75'
+- date: 9/22/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/16/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 8/5/2026
   course: PDP3717D
   title: 2025 Field Drug Test Kits

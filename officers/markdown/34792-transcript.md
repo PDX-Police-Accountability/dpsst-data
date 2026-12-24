@@ -4,7 +4,7 @@
 | name | Carnighan, Lencin F. |
 | dpsst_identifier | 34792 |
 | agency | Portland Police Bureau |
-| employment_status | Active |
+| employment_status | Inactive |
 | rank | Police Officer |
 | level |  |
 | classification |  |
@@ -12,6 +12,7 @@
 ## Employment
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
+| 12/14/2026 | Portland Police Bureau | Resigned | Police Off |  |  |
 | 3/26/2026 | Portland Police Bureau | Hired | Police Off |  |  |
 | 3/23/2026 | Talent Police Department | Resigned | Police Off |  |  |
 | 10/29/2007 | Talent Police Department | Reclassed | Police Off |  |  |
@@ -21,9 +22,9 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
-| 12/15/2021 | Police Officer | Advanced | Granted | 12/15/2021 |  |  |
-| 7/8/2020 | Police Officer | Intermediate | Granted | 7/8/2020 |  |  |
-| 1/14/2009 | Police Officer | Basic | Granted | 1/14/2009 |  |  |
+| 12/15/2021 | Police Officer | Advanced | Granted | 12/15/2021 | 3/14/2027 |  |
+| 7/8/2020 | Police Officer | Intermediate | Granted | 7/8/2020 | 3/14/2027 |  |
+| 1/14/2009 | Police Officer | Basic | Granted | 1/14/2009 | 3/14/2027 |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
@@ -52,7 +53,9 @@
 | 11/4/2026 | PDP3010E | 2026-3 Advanced Academy Public Order | Passed | 0.0 | 9.00 |
 | 11/3/2026 | PDP2913E | 2026-3 Advanced Academy MDT Operations | Passed | 0.0 | 1.25 |
 | 11/3/2026 | PDP0528E | 2026-3 Advanced Academy Fitness | Passed | 0.0 | 6.50 |
+| 11/3/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/2/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 11/2/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 10/29/2026 | PDP3259E | 2026-3 Advanced Academy CEW | Passed | 0.0 | 1.25 |
 | 10/28/2026 | PDP3100E | 2026-3 Advanced Academy Able Training | Passed | 0.0 | 9.00 |
 | 10/21/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |

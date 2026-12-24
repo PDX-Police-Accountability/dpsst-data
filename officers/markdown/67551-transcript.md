@@ -78,8 +78,10 @@
 | 11/12/2026 | PDP4261E | FTEP Orientation | Passed | 0.0 | 7.00 |
 | 11/11/2026 | PDP0375E | Body Worn Camera | Passed | 0.0 | 3.00 |
 | 11/10/2026 | PDP2504E | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
+| 11/10/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 11/9/2026 | PDP1797E | FTEP Post DPSST Control Tactics | Passed | 0.0 | 4.00 |
 | 11/9/2026 | PDP1879E | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
+| 11/9/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/8/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 11/6/2026 | PDP0499E | 2026 Disability Series: d/Deaf and Hard of Hearing | Passed | 0.0 | 0.50 |
 | 11/6/2026 | PDP0814E | 2026 Mobile Field Force Baton and Pepper Spray | Passed | 0.0 | 0.50 |

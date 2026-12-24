@@ -21,7 +21,8 @@
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
-| Maintenance Requirements | LE Annual | 1/1/2026 | 12/31/2026 |
+| Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
+| Maintenance Requirements | LE Annual | 1/1/2026 | 1/1/1950 |
 | Certification Cards | First Aid and CPR | 5/1/2025 | 5/1/2027 |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2025 | 12/31/2027 |
 | Code of Ethics | Law Enforcement Signed | 6/19/2018 |  |
@@ -34,6 +35,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/22/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 12/3/2026 | PDP2789E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
 | 12/3/2026 | PDP4407E | 2026-1 IS ABLE | Passed | 0.0 | 2.25 |
 | 12/3/2026 | PDP2254E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
@@ -43,8 +45,10 @@
 | 12/2/2026 | PDP2374E | 2026-1 IS Taser Update | Passed | 0.0 | 2.25 |
 | 12/2/2026 | PDP3508E | 2026-1 IS Patrol Tactics: Intent, Means  Opp | Passed | 0.0 | 1.50 |
 | 12/2/2026 | PDP3109E | 2026-1 IS Public Order Crowd Theory | Passed | 0.0 | 2.00 |
+| 12/2/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 11/24/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/12/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
+| 9/28/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 9/8/2026 | PDP2597D | 2026 Field Training Officer (FTO) In-Service | Passed | 0.0 | 9.00 |
 | 9/7/2026 | PDP0825D | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
 | 8/18/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |

@@ -43,6 +43,8 @@
 | 9/5/2026 | PDP2542D | 2026 Oregon State Lead Quick Facts | Passed | 0.0 | 0.25 |
 | 9/5/2026 | PDP0853D | 2026 OSHA Lead Exposure Quick Card | Passed | 0.0 | 0.25 |
 | 9/5/2026 | PDP0193D | 2026 PPB Lead Exposures Information | Passed | 0.0 | 0.25 |
+| 9/5/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 9/5/2026 | PDP3053E | 2026-3 Range Qual Secondary Firearm (50 Rd) | Passed | 0.0 | 0.50 |
 | 7/15/2026 | PDP0783D | 2020 Trng Managing Critical Incidents Well Sgts | Passed | 0.0 | 0.25 |
 | 7/15/2026 | PDP0450D | 2023 Video Evidence Basics for the Police UoF | Passed | 0.0 | 1.50 |
 | 7/15/2026 | PDP4491D | After Action Reports PowerPoint (2020) | Passed | 0.0 | 0.50 |

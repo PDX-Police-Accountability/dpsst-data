@@ -45,13 +45,20 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/15/2026 | PPP3989E | Red Dot Sight Training  Qual | Passed | 0.0 | 4.00 |
+| 9/30/2026 | PPP3187E | Anti-Harassment in the Workplace | Passed | 0.0 | 1.00 |
 | 9/16/2026 | PPP0689D | AB4 | Passed | 0.0 | 1.00 |
+| 6/30/2026 | PPP3625E | De-Escalation Training | Passed | 0.0 | 1.00 |
+| 6/1/2026 | PPP0948E | LEDS Recertification | Passed | 0.0 | 1.00 |
 | 5/14/2026 | OAC4552C | Creating Thriving Police Cultures | Passed | 0.0 | 2.00 |
 | 5/13/2026 | OAC3967C | Leadership for Reducing Org Stress in LE | Passed | 0.0 | 3.00 |
 | 5/13/2026 | OAC2101C | Leadership for Reducing Org Stress in LE | Passed | 0.0 | 2.50 |
 | 5/12/2026 | OAC2485C | Leading with Peer Support and CISM | Passed | 0.0 | 1.00 |
+| 4/30/2026 | PPP0972E | Missing Persons cognitive impairments/disabilities | Passed | 0.0 | 1.00 |
+| 3/31/2026 | PPP2050E | Shaping an Ethical Workplace Culture | Passed | 0.0 | 1.00 |
 | 3/11/2026 | PPP1747C | District Attorney Updates with DA Nathan Vasquez | Passed | 0.0 | 1.00 |
 | 2/24/2026 | PPP2940C | Management  Leadership | Passed | 0.0 | 2.00 |
+| 1/30/2026 | PPP2834E | Advanced Policing: Emotional Intelligence | Passed | 0.0 | 1.00 |
 | 1/27/2026 | PPP4574C | 2026 Annual Qualification Handgun  Rifle | Passed | 0.0 | 4.00 |
 | 12/31/2025 | MISCMAIN | 2025 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/20/2025 | PPP1808C | Handgun Training | Passed | 0.0 | 4.00 |

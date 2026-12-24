@@ -20,6 +20,7 @@
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
+| Certification Cards | First Aid and CPR | 12/14/2026 | 12/14/2028 |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2026 | 12/31/2028 |
 | Maintenance Requirements | LE Annual | 1/1/2026 | 12/31/2026 |
 | Code of Ethics | Law Enforcement Signed | 10/7/2024 |  |
@@ -29,13 +30,16 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/14/2026 | PDP3878E | CPR/First Aid | Passed | 0.0 | 1.00 |
 | 11/25/2026 | PDP1970E | 2025 AR In-Service Wrap Up | Passed | 0.0 | 0.25 |
 | 11/25/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
 | 11/25/2026 | PDP0783E | 2026-11 Deflection Intake and Reporting | Passed | 0.0 | 0.25 |
 | 11/25/2026 | PDP2019E | ALPR Training (Motorola) | Passed | 0.0 | 1.50 |
 | 11/23/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 9/30/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 9/28/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/27/2026 | PDP1351D | Annual OSHA Heat Illness Prevention (CityLearner) | Passed | 0.0 | 0.50 |
+| 9/23/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 9/16/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
 | 9/16/2026 | PDP2009E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
 | 9/16/2026 | PDP2692E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |

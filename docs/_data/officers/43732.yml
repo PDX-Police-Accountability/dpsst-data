@@ -63,6 +63,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: MISCMAIN
+  title: 2026 LE Annual Maintenance
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
 - date: 12/11/2026
   course: PDP1052E
   title: 2026 Rapid Response team (RRT) Monthly Training
@@ -99,6 +105,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '9.00'
+- date: 10/5/2026
+  course: PDP4481E
+  title: 2026-3 Range Qualification 40mm Less Lethal Qual
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 10/5/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/1/2026
   course: PDP2536E
   title: 2026-1 IS Able
@@ -159,6 +177,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 9/30/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/11/2026
   course: PDP3585D
   title: 2026 Rapid Response team (RRT) Monthly Training
@@ -6005,13 +6029,17 @@ training_records:
   hours: '0.00'
 attribute_records:
 - topic: Maintenance Requirements
+  value: LE Annual
+  effective_date: 1/1/2027
+  expiration_date: 12/31/2027
+- topic: Maintenance Requirements
   value: LE Leadership 3 Year
   effective_date: 1/1/2026
   expiration_date: 12/31/2028
 - topic: Maintenance Requirements
   value: LE Annual
   effective_date: 1/1/2026
-  expiration_date: 12/31/2026
+  expiration_date: 1/1/1950
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 4/25/2025

@@ -56,6 +56,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: MISCMAIN
+  title: 2026 LE Annual Maintenance
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
 - date: 11/11/2026
   course: PDP1215E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
@@ -128,6 +134,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 10/21/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 10/15/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 9/15/2026
   course: PDP3117D
   title: '2026 Disability Series: Brain Injury'
@@ -155,6 +173,12 @@ training_records:
 - date: 9/14/2026
   course: PDP3309D
   title: 2026 Investigators IS - Exemption Review Legal
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 9/14/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
   status: Passed
   score: '0.0'
   hours: '1.00'
@@ -4300,13 +4324,17 @@ training_records:
   hours: '600.00'
 attribute_records:
 - topic: Maintenance Requirements
+  value: LE Annual
+  effective_date: 1/1/2027
+  expiration_date: 12/31/2027
+- topic: Maintenance Requirements
   value: LE Basic 3 Year
   effective_date: 1/1/2026
   expiration_date: 12/31/2028
 - topic: Maintenance Requirements
   value: LE Annual
   effective_date: 1/1/2026
-  expiration_date: 12/31/2026
+  expiration_date: 1/1/1950
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 5/6/2025

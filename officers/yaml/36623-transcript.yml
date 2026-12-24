@@ -38,6 +38,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: MISCMAIN
+  title: 2026 LE Annual Maintenance
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
 - date: 10/8/2026
   course: PDP2536E
   title: 2026-1 IS Able
@@ -155,6 +161,12 @@ training_records:
 - date: 10/6/2026
   course: PDP2901E
   title: Cybersecurity Awareness for City Employees
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/27/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
   status: Passed
   score: '0.0'
   hours: '0.50'
@@ -4403,8 +4415,12 @@ training_records:
 attribute_records:
 - topic: Maintenance Requirements
   value: LE Annual
+  effective_date: 1/1/2027
+  expiration_date: 12/31/2027
+- topic: Maintenance Requirements
+  value: LE Annual
   effective_date: 1/1/2026
-  expiration_date: 12/31/2026
+  expiration_date: 1/1/1950
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 4/10/2025

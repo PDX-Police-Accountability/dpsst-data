@@ -39,16 +39,21 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/6/2026 | PDS1642E | Patrol Tactics | Passed | 0.0 | 4.00 |
 | 10/2/2026 | PPP3673E | Rifle Training | Passed | 0.0 | 2.00 |
+| 9/30/2026 | PPP3187E | Anti-Harassment in the Workplace | Passed | 0.0 | 1.00 |
 | 9/16/2026 | PPP0689D | AB4 | Passed | 0.0 | 1.00 |
+| 6/30/2026 | PPP3625E | De-Escalation Training | Passed | 0.0 | 1.00 |
 | 6/13/2026 | PPP1255C | Duty to Render Aid and Duty to Intervene | Passed | 0.0 | 0.50 |
 | 6/2/2026 | PPP3243C | OC Deployment and Rendering Aid | Passed | 0.0 | 0.50 |
 | 6/2/2026 | PPP1777E | OC Deployment and Rendering Aid | Passed | 0.0 | 0.50 |
 | 5/1/2026 | PPP2739E | Taser 7 Use of Force Scenarios | Passed | 0.0 | 0.50 |
+| 4/30/2026 | PPP0972E | Missing Persons cognitive impairments/disabilities | Passed | 0.0 | 1.00 |
+| 3/31/2026 | PPP2050E | Shaping an Ethical Workplace Culture | Passed | 0.0 | 1.00 |
 | 3/30/2026 | PPP1546C | Safety | Passed | 0.0 | 1.00 |
 | 3/23/2026 | PPP1263E | Taser Training | Passed | 0.0 | 1.00 |
 | 3/23/2026 | PPP4138E | Annual Taser Training | Passed | 0.0 | 1.00 |
 | 2/23/2026 | PPP0470C | Case Law Updates and Report Writing | Passed | 0.0 | 2.00 |
 | 2/9/2026 | PPP4466C | Active Shooter and Winning Mindset | Passed | 0.0 | 4.00 |
+| 1/30/2026 | PPP2834E | Advanced Policing: Emotional Intelligence | Passed | 0.0 | 1.00 |
 | 1/20/2026 | PPP0818C | Wellness | Passed | 0.0 | 1.00 |
 | 1/16/2026 | PPP4574C | 2026 Annual Qualification Handgun  Rifle | Passed | 0.0 | 4.00 |
 | 9/27/2025 | PPP1024B | Defensive Tactics | Passed | 0.0 | 4.00 |

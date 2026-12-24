@@ -36,6 +36,7 @@
 | 12/12/2026 | PDP1643E | RegJIN RMS MRE | Passed | 0.0 | 14.00 |
 | 12/10/2026 | PDP2740E | FTEP Intro to Property and Evidence | Passed | 0.0 | 2.00 |
 | 12/10/2026 | PDP1850E | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
+| 12/10/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 12/7/2026 | PDP0381E | FTEP Post PVO Stop Sticks-Box In | Passed | 0.0 | 4.00 |
 | 12/2/2026 | PDP1589E | FTEP Report Writing | Passed | 0.0 | 4.00 |
 | 12/2/2026 | PDP1531E | Body Worn Camera | Passed | 0.0 | 3.00 |

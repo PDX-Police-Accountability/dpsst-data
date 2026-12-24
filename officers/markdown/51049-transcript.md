@@ -38,6 +38,7 @@
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/13/2026 | PDP2133E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
+| 11/6/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 1.00 |
 | 11/4/2026 | PDP2009E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
 | 11/4/2026 | PDP1671E | 2026-1 IS Firearms Range | Passed | 0.0 | 2.25 |
 | 11/4/2026 | PDP4400E | 2026-1 IS PT: Intent, Means,  Opportunity | Passed | 0.0 | 1.50 |

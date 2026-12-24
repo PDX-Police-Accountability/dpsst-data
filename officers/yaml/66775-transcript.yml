@@ -3,26 +3,25 @@ header_record:
   name: Paxton, Christopher W.
   dpsst_identifier: '66775'
   agency: Portland Police Bureau
-  employment_status: Active
+  employment_status: Inactive
   rank: Police Officer
   level: ''
   classification: ''
   assignment: ''
 employment_records:
+- date: 12/14/2026
+  agency: Portland Police Bureau
+  action: Resigned
+  rank: Police Off
+  classification: ''
+  assignment: ''
 - date: 9/25/2025
   agency: Portland Police Bureau
   action: Hired
   rank: Police Off
   classification: ''
   assignment: ''
-certification_records:
-- status_date: 9/25/2025
-  certificate: Police Officer
-  level: Basic
-  status: Required
-  certificate_date: ''
-  expiration_date: ''
-  probation_date: 3/25/2027
+certification_records: []
 training_records:
 - date: 11/30/2026
   course: PDP3276E
@@ -48,6 +47,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.75'
+- date: 9/7/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 7/26/2026
   course: PDP2130D
   title: 2026 Lead Exposure Screening

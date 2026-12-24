@@ -366,6 +366,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '7.00'
+- date: 9/16/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/15/2026
   course: PDP4122D
   title: FTEP Post Basic CEW
@@ -384,6 +390,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '25.00'
+- date: 9/14/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/10/2026
   course: PDP1256D
   title: FTEP Intro to Property and Evidence

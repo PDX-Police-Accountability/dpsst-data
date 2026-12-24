@@ -37,6 +37,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/18/2026 | OSH2846E | DT2/TASER | Instructed | 0.0 | 4.00 |
 | 12/10/2026 | OSH2222E | DT2/ TASER | Instructed | 0.0 | 4.00 |
 | 12/8/2026 | OSH1173E | OSP - Use of Force Decision Making and Tactics | Passed | 0.0 | 3.00 |
 | 12/4/2026 | OSH1585E | DT2/ TASER | Instructed | 0.0 | 4.00 |

@@ -98,6 +98,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 12/1/2026
+  course: HBS3863E
+  title: Virtual - Ethics in Law Enforcement
+  status: Passed
+  score: '0.0'
+  hours: '0.05'
 - date: 11/30/2026
   course: HBS2946E
   title: 'InService Session #2 EVO'
@@ -122,6 +128,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 8/31/2026
+  course: HBS2865E
+  title: LEDs Recertification
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 7/15/2026
   course: HBS3268D
   title: 37th Annual ACFE Fraud Conf - Behavioral Ethics

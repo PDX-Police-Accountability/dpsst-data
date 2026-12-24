@@ -166,6 +166,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/17/2026
+  course: OSH4154E
+  title: OSP - Use of Force Decision Making and Tactics
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 12/10/2026
   course: PLS3010E
   title: SFST Refresher

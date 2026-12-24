@@ -24,6 +24,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: MISCMAIN
+  title: 2026 LE Annual Maintenance
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
+- date: 12/16/2026
+  course: PDP2153E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 11/19/2026
   course: PDP2905E
   title: 2026 Crisis Negotiation Team (CNT) Annual Training
@@ -102,6 +114,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 10/14/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/13/2026
   course: PDP0355E
   title: '2026 Disability Series: Brain Injury'
@@ -132,6 +150,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '5.00'
+- date: 9/1/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 8/22/2026
   course: PDP2130D
   title: 2026 Lead Exposure Screening
@@ -1269,8 +1293,12 @@ training_records:
 attribute_records:
 - topic: Maintenance Requirements
   value: LE Annual
+  effective_date: 1/1/2027
+  expiration_date: 12/31/2027
+- topic: Maintenance Requirements
+  value: LE Annual
   effective_date: 1/1/2026
-  expiration_date: 12/31/2026
+  expiration_date: 1/1/1950
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 3/25/2025

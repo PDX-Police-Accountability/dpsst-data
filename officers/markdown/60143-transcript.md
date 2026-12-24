@@ -23,7 +23,8 @@
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2027 | 12/31/2029 |
-| Maintenance Requirements | LE Annual | 1/1/2026 | 12/31/2026 |
+| Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
+| Maintenance Requirements | LE Annual | 1/1/2026 | 1/1/1950 |
 | Certification Cards | First Aid and CPR | 5/17/2025 | 5/17/2027 |
 | Code of Ethics | Law Enforcement Signed | 1/17/2021 |  |
 | Code of Ethics | Law Enforcement Signed | 10/7/2019 |  |
@@ -35,6 +36,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/9/2029 | PDP3508E | 2026-1 IS Patrol Tactics: Intent, Means  Opp | Passed | 0.0 | 1.50 |
+| 12/22/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 12/10/2026 | PDP2254E | 2026-1 IS Control Tactics | Passed | 0.0 | 2.25 |
 | 12/10/2026 | PDP4407E | 2026-1 IS ABLE | Passed | 0.0 | 2.25 |
 | 12/10/2026 | PDP2789E | 2026-1 IS Legal Updates | Passed | 0.0 | 2.25 |
@@ -43,6 +45,7 @@
 | 12/9/2026 | PDP0124E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
 | 12/9/2026 | PDP3109E | 2026-1 IS Public Order Crowd Theory | Passed | 0.0 | 2.00 |
 | 12/9/2026 | PDP2374E | 2026-1 IS Taser Update | Passed | 0.0 | 2.25 |
+| 12/9/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 11/30/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/24/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
@@ -52,6 +55,8 @@
 | 11/5/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |
 | 10/30/2026 | VND1736E | Forensic Experiential Trauma Interview | Passed | 0.0 | 26.00 |
 | 10/30/2026 | PDP1443E | FETI Forensic Exp Trauma Interviewing | Passed | 0.0 | 32.00 |
+| 10/19/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 10/19/2026 | PDP3053E | 2026-3 Range Qual Secondary Firearm (50 Rd) | Passed | 0.0 | 0.50 |
 | 10/1/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/10/2026 | PDP0825D | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
 | 8/20/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |

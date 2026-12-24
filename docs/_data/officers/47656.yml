@@ -44,6 +44,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/16/2026
+  course: PDP2153E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
+- date: 12/16/2026
+  course: PDP2153E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Instructed
+  score: '0.0'
+  hours: '8.00'
 - date: 12/1/2026
   course: PDP2419E
   title: 2026 Sergeants Leadership Workshop
@@ -74,6 +86,12 @@ training_records:
   status: Instructed
   score: '0.0'
   hours: '8.00'
+- date: 11/11/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/2/2026
   course: PDP1215E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025

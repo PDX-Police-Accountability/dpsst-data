@@ -44,6 +44,7 @@
 | 11/11/2026 | PDP0696E | 2026-3 Advanced Academy Firearms | Passed | 0.0 | 31.25 |
 | 11/11/2026 | PDP3282E | 2026-3 Advanced Academy Law | Passed | 0.0 | 29.00 |
 | 11/10/2026 | PDP3634E | 2026-3 Advanced Academy Patrol Tactics | Passed | 0.0 | 83.25 |
+| 11/9/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/8/2026 | PDP4595E | 2026-3 Advanced Academy PVO | Passed | 0.0 | 38.25 |
 | 11/4/2026 | PDP0667E | 2026-3 Advanced Academy Crisis Int Training | Passed | 0.0 | 21.00 |
 | 11/4/2026 | PDP3010E | 2026-3 Advanced Academy Public Order | Passed | 0.0 | 9.00 |
@@ -72,6 +73,7 @@
 | 8/31/2026 | PDP0853D | 2026 OSHA Lead Exposure Quick Card | Passed | 0.0 | 0.25 |
 | 8/31/2026 | PDP0193D | 2026 PPB Lead Exposures Information | Passed | 0.0 | 0.25 |
 | 8/31/2026 | PDP0825D | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
+| 8/31/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 7/12/2026 | PDP1351D | Annual OSHA Heat Illness Prevention (CityLearner) | Passed | 0.0 | 0.50 |
 | 7/8/2026 | PDP2726D | 2020-10 CAO Legal Updates for 10/2020 | Passed | 0.0 | 0.25 |
 | 7/3/2026 | PDP0533D | 2025 CAO Summaries of New Police Legislation | Passed | 0.0 | 0.25 |

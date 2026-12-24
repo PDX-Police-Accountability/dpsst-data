@@ -90,12 +90,24 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 10/21/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/20/2026
   course: PDP3117D
   title: '2026 Disability Series: Brain Injury'
   status: Passed
   score: '0.0'
   hours: '0.75'
+- date: 9/5/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 8/25/2026
   course: PDP2130D
   title: 2026 Lead Exposure Screening

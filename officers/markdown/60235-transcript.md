@@ -43,6 +43,9 @@
 | 10/3/2026 | PDP0635E | 2026 OSHA Lead Exposure Quick Card | Passed | 0.0 | 0.25 |
 | 10/3/2026 | PDP0203E | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |
 | 10/3/2026 | PDP2697E | 2026 Lead Screening Consent Form | Passed | 0.0 | 0.25 |
+| 9/16/2026 | PDP4481E | 2026-3 Range Qualification 40mm Less Lethal Qual | Passed | 0.0 | 0.50 |
+| 9/16/2026 | PDP1644E | 2026-3 Range Qualification AR-15 Qual (20 Yard) | Passed | 0.0 | 0.50 |
+| 9/16/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 9/1/2026 | PDP0825D | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
 | 7/17/2026 | PDP1351D | Annual OSHA Heat Illness Prevention (CityLearner) | Passed | 0.0 | 0.50 |
 | 6/11/2026 | PDP1622D | 2025 CAO Summaries of New Police Legislation | Passed | 0.0 | 0.25 |

@@ -49,6 +49,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.75'
+- date: 9/22/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/19/2026
   course: PDP0825D
   title: Cybersecurity Awareness for City Employees

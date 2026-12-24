@@ -3,12 +3,18 @@ header_record:
   name: Carnighan, Lencin F.
   dpsst_identifier: '34792'
   agency: Portland Police Bureau
-  employment_status: Active
+  employment_status: Inactive
   rank: Police Officer
   level: ''
   classification: ''
   assignment: ''
 employment_records:
+- date: 12/14/2026
+  agency: Portland Police Bureau
+  action: Resigned
+  rank: Police Off
+  classification: ''
+  assignment: ''
 - date: 3/26/2026
   agency: Portland Police Bureau
   action: Hired
@@ -51,21 +57,21 @@ certification_records:
   level: Advanced
   status: Granted
   certificate_date: 12/15/2021
-  expiration_date: ''
+  expiration_date: 3/14/2027
   probation_date: ''
 - status_date: 7/8/2020
   certificate: Police Officer
   level: Intermediate
   status: Granted
   certificate_date: 7/8/2020
-  expiration_date: ''
+  expiration_date: 3/14/2027
   probation_date: ''
 - status_date: 1/14/2009
   certificate: Police Officer
   level: Basic
   status: Granted
   certificate_date: 1/14/2009
-  expiration_date: ''
+  expiration_date: 3/14/2027
   probation_date: ''
 training_records:
 - date: 11/25/2026
@@ -140,12 +146,24 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '6.50'
+- date: 11/3/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/2/2026
   course: PDP1215E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 11/2/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/29/2026
   course: PDP3259E
   title: 2026-3 Advanced Academy CEW

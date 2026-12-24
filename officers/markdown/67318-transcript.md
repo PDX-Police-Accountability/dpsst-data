@@ -93,6 +93,7 @@
 | 9/15/2026 | PDP4122D | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
 | 9/14/2026 | PDP0971D | FTEP HAZMAT/WMD APR Gas Mask | Passed | 0.0 | 2.00 |
 | 9/14/2026 | PDP0303D | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
+| 9/14/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 9/10/2026 | PDP1256D | FTEP Intro to Property and Evidence | Passed | 0.0 | 2.50 |
 | 9/9/2026 | PDP3188D | RegJIN RMS MRE | Passed | 0.0 | 14.00 |
 | 9/9/2026 | PDP0785D | 2025-1 Revisiting DIR 0850.10: Custody, Civil | Passed | 0.0 | 0.50 |

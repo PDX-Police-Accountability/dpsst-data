@@ -40,12 +40,16 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 10/28/2026 | PPP2108E | Police K9 Training | Passed | 0.0 | 40.00 |
 | 10/28/2026 | PPP2766E | Police K9 Training | Passed | 0.0 | 40.00 |
+| 9/30/2026 | PPP3187E | Anti-Harassment in the Workplace | Passed | 0.0 | 1.00 |
 | 9/16/2026 | PPP0689D | AB4 | Passed | 0.0 | 1.00 |
 | 7/29/2026 | PPP3043E | Police K9 Traning | Passed | 0.0 | 37.00 |
 | 7/29/2026 | PPP3667E | Police K9 Traning | Passed | 0.0 | 40.00 |
+| 6/30/2026 | PPP3625E | De-Escalation Training | Passed | 0.0 | 1.00 |
 | 5/1/2026 | PPP2739E | Taser 7 Use of Force Scenarios | Passed | 0.0 | 0.50 |
+| 4/30/2026 | PPP0972E | Missing Persons cognitive impairments/disabilities | Passed | 0.0 | 1.00 |
 | 4/29/2026 | PPP0443E | Airport Explosive Detection K9 Training April 2026 | Passed | 0.0 | 40.00 |
 | 4/22/2026 | PPP3208E | Airport Explosive Detection K9 Training June 2026 | Passed | 0.0 | 30.00 |
+| 3/31/2026 | PPP2050E | Shaping an Ethical Workplace Culture | Passed | 0.0 | 1.00 |
 | 3/30/2026 | PPP1546C | Safety | Passed | 0.0 | 1.00 |
 | 3/25/2026 | PPP0208C | Airport Explosive Detection K9 Training March | Passed | 0.0 | 30.00 |
 | 3/23/2026 | PPP1263E | Taser Training | Passed | 0.0 | 1.00 |
@@ -55,6 +59,7 @@
 | 2/25/2026 | PPP4507C | Airport Explosive Detection K9 Training February | Passed | 0.0 | 30.00 |
 | 2/18/2026 | PPP0470C | Case Law Updates and Report Writing | Passed | 0.0 | 2.00 |
 | 2/9/2026 | PPP4466C | Active Shooter and Winning Mindset | Passed | 0.0 | 4.00 |
+| 1/30/2026 | PPP2834E | Advanced Policing: Emotional Intelligence | Passed | 0.0 | 1.00 |
 | 1/28/2026 | PPP0690C | Airport Explosive Detection K9 Training January | Passed | 0.0 | 36.00 |
 | 1/20/2026 | PPP0818C | Wellness | Passed | 0.0 | 1.00 |
 | 1/16/2026 | PPP4574C | 2026 Annual Qualification Handgun  Rifle | Passed | 0.0 | 4.00 |

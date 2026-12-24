@@ -24,6 +24,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: MISCMAIN
+  title: 2026 LE Annual Maintenance
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
 - date: 11/28/2026
   course: PDP3276E
   title: '2026-11 CAO Legal Update: Amplified Sound'
@@ -42,6 +48,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.75'
+- date: 10/12/2026
+  course: PDP1644E
+  title: 2026-3 Range Qualification AR-15 Qual (20 Yard)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 10/12/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/24/2026
   course: PDP2536E
   title: 2026-1 IS Able
@@ -102,12 +120,30 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 9/23/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/7/2026
+  course: PDP1644E
+  title: 2026-3 Range Qualification AR-15 Qual (20 Yard)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/5/2026
   course: PDP1989D
   title: 2026 Patrol Rifle New Operator Courses
   status: Passed
   score: '0.0'
   hours: '54.00'
+- date: 9/4/2026
+  course: PDP2516E
+  title: 2026-3 Range Qualification AR-15 Qual (100 Yard)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 7/23/2026
   course: PDP2130D
   title: 2026 Lead Exposure Screening
@@ -1497,8 +1533,16 @@ training_records:
 attribute_records:
 - topic: Maintenance Requirements
   value: LE Annual
+  effective_date: 1/1/2027
+  expiration_date: 12/31/2027
+- topic: Maintenance Requirements
+  value: LE Basic 3 Year
+  effective_date: 1/1/2027
+  expiration_date: 12/31/2029
+- topic: Maintenance Requirements
+  value: LE Annual
   effective_date: 1/1/2026
-  expiration_date: 12/31/2026
+  expiration_date: 1/1/1950
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 4/24/2025
@@ -1506,7 +1550,7 @@ attribute_records:
 - topic: Maintenance Requirements
   value: LE Basic 3 Year
   effective_date: 1/1/2024
-  expiration_date: 12/31/2026
+  expiration_date: 1/1/1950
 - topic: Code of Ethics
   value: Law Enforcement Signed
   effective_date: 12/7/2023

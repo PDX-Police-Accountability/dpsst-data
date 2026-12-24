@@ -50,6 +50,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/16/2026
+  course: PDP1682E
+  title: 2026 Explosive Disposal Unit (MEDU) Weekly Trng
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
 - date: 12/9/2026
   course: PDP0368E
   title: 2026 Explosive Disposal Unit (MEDU) Weekly Trng
@@ -92,6 +98,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 10/20/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 10/9/2026
   course: PDP3703E
   title: HDS Public Safety Bomb Tech Recert

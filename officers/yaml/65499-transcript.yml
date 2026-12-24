@@ -24,6 +24,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/14/2026
+  course: PDP3878E
+  title: CPR/First Aid
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/25/2026
   course: PDP1970E
   title: 2025 AR In-Service Wrap Up
@@ -54,6 +60,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 9/30/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/28/2026
   course: PDP3117D
   title: '2026 Disability Series: Brain Injury'
@@ -63,6 +75,12 @@ training_records:
 - date: 9/27/2026
   course: PDP1351D
   title: Annual OSHA Heat Illness Prevention (CityLearner)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/23/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
   status: Passed
   score: '0.0'
   hours: '0.50'
@@ -847,6 +865,10 @@ training_records:
   score: '0.0'
   hours: '1.00'
 attribute_records:
+- topic: Certification Cards
+  value: First Aid and CPR
+  effective_date: 12/14/2026
+  expiration_date: 12/14/2028
 - topic: Maintenance Requirements
   value: LE Basic 3 Year
   effective_date: 1/1/2026

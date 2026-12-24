@@ -110,6 +110,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.75'
+- date: 9/30/2026
+  course: PDP1644E
+  title: 2026-3 Range Qualification AR-15 Qual (20 Yard)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/30/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 8/17/2026
   course: REG3932D
   title: Intoxilyzer 8000 Instructor Course

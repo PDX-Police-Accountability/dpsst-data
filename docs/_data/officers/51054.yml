@@ -44,6 +44,30 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 11/16/2026
+  course: PDP4481E
+  title: 2026-3 Range Qualification 40mm Less Lethal Qual
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/9/2026
+  course: PDP1644E
+  title: 2026-3 Range Qualification AR-15 Qual (20 Yard)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/9/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/9/2026
+  course: PDP3053E
+  title: 2026-3 Range Qual Secondary Firearm (50 Rd)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/5/2026
   course: PDP1893E
   title: 2026 SERT Training - FIREARMS
@@ -56,6 +80,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 10/27/2026
+  course: PDP3387E
+  title: 2026 SERT Training - ITERATION
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
 - date: 10/20/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met

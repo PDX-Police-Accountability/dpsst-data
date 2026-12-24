@@ -105,6 +105,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
+- date: 10/20/2026
+  course: GSP0502E
+  title: 'ICS G0191: Emergency Ops Center/ICS interface'
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 9/25/2026
   course: OAC1070D
   title: 'Beyond Report Writing: AI for LE'

@@ -85,6 +85,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 9/4/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/4/2026
+  course: PDP3053E
+  title: 2026-3 Range Qual Secondary Firearm (50 Rd)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 7/23/2026
   course: PDP1351D
   title: Annual OSHA Heat Illness Prevention (CityLearner)

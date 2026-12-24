@@ -73,9 +73,11 @@
 | 9/16/2026 | PDP2542D | 2026 Oregon State Lead Quick Facts | Passed | 0.0 | 0.25 |
 | 9/16/2026 | PDP0853D | 2026 OSHA Lead Exposure Quick Card | Passed | 0.0 | 0.25 |
 | 9/16/2026 | PDP0193D | 2026 PPB Lead Exposures Information | Passed | 0.0 | 0.25 |
+| 9/16/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 9/15/2026 | PDP4122D | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
 | 9/14/2026 | PDP0971D | FTEP HAZMAT/WMD APR Gas Mask | Passed | 0.0 | 2.00 |
 | 9/14/2026 | PDP0303D | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
+| 9/14/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 9/10/2026 | PDP1256D | FTEP Intro to Property and Evidence | Passed | 0.0 | 2.50 |
 | 9/9/2026 | PDP3188D | RegJIN RMS MRE | Passed | 0.0 | 14.00 |
 | 9/9/2026 | PDP2863D | 2024 ECIT Dispatch Update Video | Passed | 0.0 | 0.25 |

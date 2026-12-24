@@ -36,6 +36,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/16/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/3/2026
   course: PDP1152E
   title: '2025 Disability Series: I/DD'
@@ -66,6 +72,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 9/25/2026
+  course: PDP0025E
+  title: 2026-3 Range Qual Secondary Firearm (25 Rd)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 7/23/2026
   course: PDP2536E
   title: 2026-1 IS Able

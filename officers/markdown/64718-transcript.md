@@ -42,7 +42,10 @@
 | 12/9/2026 | PDP0124E | 2026-1 IS CIT: Extreme Risk Protection Orders | Passed | 0.0 | 1.00 |
 | 12/9/2026 | PDP3109E | 2026-1 IS Public Order Crowd Theory | Passed | 0.0 | 2.00 |
 | 12/9/2026 | PDP2374E | 2026-1 IS Taser Update | Passed | 0.0 | 2.25 |
+| 12/9/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 12/8/2026 | PDP2268E | CPR/First Aid | Passed | 0.0 | 1.00 |
+| 12/8/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 12/8/2026 | PDP0025E | 2026-3 Range Qual Secondary Firearm (25 Rd) | Passed | 0.0 | 0.50 |
 | 3/14/2026 | PDP4523C | Annual CIU NTR Alarm Response Training - Reed | Passed | 0.0 | 0.25 |
 | 2/27/2026 | PDP3014C | 2026 DIR 0630.05 Vehicle Interventions  Pursuits | Passed | 0.0 | 0.25 |
 | 2/27/2026 | PDP4153C | 2026-2 CAO Analysis of PPB Related Laws, 2025 Leg | Passed | 0.0 | 0.25 |

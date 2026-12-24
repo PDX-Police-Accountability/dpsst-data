@@ -79,6 +79,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.75'
+- date: 9/23/2026
+  course: PDP1644E
+  title: 2026-3 Range Qualification AR-15 Qual (20 Yard)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/23/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 8/12/2026
   course: PDP2130D
   title: 2026 Lead Exposure Screening

@@ -102,6 +102,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.25'
+- date: 11/3/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/29/2026
   course: PDP3259E
   title: 2026-3 Advanced Academy CEW
@@ -198,6 +204,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '9.50'
+- date: 9/1/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 7/23/2026
   course: PDP2130D
   title: 2026 Lead Exposure Screening

@@ -71,8 +71,10 @@
 | 11/12/2026 | PDP3447E | ORS 181A.440 Airways Part 4 | Passed | 0.0 | 0.50 |
 | 11/11/2026 | PDP0375E | Body Worn Camera | Passed | 0.0 | 3.00 |
 | 11/10/2026 | PDP2504E | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
+| 11/10/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 11/9/2026 | PDP1797E | FTEP Post DPSST Control Tactics | Passed | 0.0 | 4.00 |
 | 11/9/2026 | PDP1879E | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
+| 11/9/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/6/2026 | PDP1818E | 2024 DIR 0640.80, Bias Event Response | Passed | 0.0 | 0.50 |
 | 11/5/2026 | PDP0246E | FTEP Report Writing | Passed | 0.0 | 2.00 |
 | 11/5/2026 | PDP4013E | Mobile Identification Device Training | Passed | 0.0 | 2.00 |

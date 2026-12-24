@@ -40,6 +40,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/18/2026 | BVP4319E | 2026 November Night Range - Rifle | Passed | 0.0 | 3.00 |
 | 11/26/2026 | BVP4285E | Child Abuse | Passed | 0.0 | 0.50 |
 | 11/26/2026 | BVP3651E | Mental Health Ernie  Joe - Crisis Cops | Passed | 0.0 | 3.00 |
 | 11/26/2026 | BVP2790E | Missing Persons | Passed | 0.0 | 0.50 |

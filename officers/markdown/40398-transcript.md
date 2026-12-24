@@ -4,7 +4,7 @@
 | name | Gandy, Stephen W. |
 | dpsst_identifier | 40398 |
 | agency | Portland Police Bureau |
-| employment_status | Active |
+| employment_status | Inactive |
 | rank | Detective |
 | level |  |
 | classification |  |
@@ -12,6 +12,7 @@
 ## Employment
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
+| 12/17/2026 | Portland Police Bureau | Retired | Detective |  |  |
 | 2/17/2015 | Portland Police Bureau | Return LOA | Detective |  |  |
 | 11/14/2014 | Portland Police Bureau | LOA | Detective |  |  |
 | 11/10/2011 | Portland Police Bureau | Promotion | Detective |  |  |
@@ -19,9 +20,9 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
-| 12/13/2011 | Police Officer | Advanced | Granted | 12/13/2011 |  |  |
-| 12/13/2011 | Police Officer | Intermediate | Granted | 12/13/2011 |  |  |
-| 8/19/2002 | Police Officer | Basic | Granted | 8/19/2002 |  |  |
+| 12/13/2011 | Police Officer | Advanced | Granted | 12/13/2011 | 3/17/2027 |  |
+| 12/13/2011 | Police Officer | Intermediate | Granted | 12/13/2011 | 3/17/2027 |  |
+| 8/19/2002 | Police Officer | Basic | Granted | 8/19/2002 | 3/17/2027 |  |
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
@@ -39,6 +40,7 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/25/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
 | 11/9/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 10/15/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 10/8/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 8/20/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |
 | 8/20/2026 | PDP1796D | 2026 Lead Screening Consent Form | Passed | 0.0 | 0.25 |

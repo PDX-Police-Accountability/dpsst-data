@@ -45,6 +45,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/14/2026 | PDP1102E | 2026 K-9 (K9) Weekly Training | Passed | 0.0 | 5.00 |
+| 11/24/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/23/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 11/23/2026 | PDP1824E | 2026 Red Dot Sight for Pistol Transition Course | Passed | 0.0 | 5.00 |
 | 11/23/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |

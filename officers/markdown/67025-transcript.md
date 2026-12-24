@@ -30,6 +30,7 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 6/4/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
 | 11/25/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
+| 11/13/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/11/2026 | PDP1068E | 2026-3 Advanced Academy Control Tactics | Passed | 0.0 | 54.50 |
 | 11/11/2026 | PDP2021E | 2026-3 Advanced Academy Wellness | Passed | 0.0 | 8.50 |
 | 11/11/2026 | PDP0696E | 2026-3 Advanced Academy Firearms | Passed | 0.0 | 31.25 |
@@ -40,6 +41,7 @@
 | 11/4/2026 | PDP3010E | 2026-3 Advanced Academy Public Order | Passed | 0.0 | 9.00 |
 | 11/3/2026 | PDP0528E | 2026-3 Advanced Academy Fitness | Passed | 0.0 | 6.50 |
 | 11/3/2026 | PDP2913E | 2026-3 Advanced Academy MDT Operations | Passed | 0.0 | 1.25 |
+| 11/3/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 10/29/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/29/2026 | PDP3259E | 2026-3 Advanced Academy CEW | Passed | 0.0 | 1.25 |
 | 10/28/2026 | PDP3100E | 2026-3 Advanced Academy Able Training | Passed | 0.0 | 9.00 |

@@ -48,11 +48,16 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/2/2026 | PPP0948E | LEDS Recertification | Passed | 0.0 | 1.00 |
+| 9/30/2026 | PPP3187E | Anti-Harassment in the Workplace | Passed | 0.0 | 1.00 |
 | 9/16/2026 | PPP0689D | AB4 | Passed | 0.0 | 1.00 |
 | 8/26/2026 | PPP4495E | Manager as Coach | Passed | 0.0 | 2.00 |
 | 8/11/2026 | PPP2979E | Mass Shooting Response  Investigation | Passed | 0.0 | 2.00 |
+| 6/30/2026 | PPP3625E | De-Escalation Training | Passed | 0.0 | 1.00 |
 | 5/19/2026 | PPP0628E | Swatting and Hoax Bomb Training | Passed | 0.0 | 2.00 |
 | 5/7/2026 | PPP1952E | ALEAN Conference | Passed | 0.0 | 11.00 |
+| 4/30/2026 | PPP0972E | Missing Persons cognitive impairments/disabilities | Passed | 0.0 | 1.00 |
+| 3/31/2026 | PPP2050E | Shaping an Ethical Workplace Culture | Passed | 0.0 | 1.00 |
 | 3/11/2026 | PPP1747C | District Attorney Updates with DA Nathan Vasquez | Passed | 0.0 | 1.00 |
 | 1/27/2026 | PPP4574C | 2026 Annual Qualification Handgun  Rifle | Passed | 0.0 | 4.00 |
 | 1/15/2026 | PPP4139C | Lateral Hire RDS Handgun Training | Passed | 0.0 | 20.00 |

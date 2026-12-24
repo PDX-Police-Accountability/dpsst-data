@@ -90,12 +90,30 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 12/9/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 12/8/2026
   course: PDP2268E
   title: CPR/First Aid
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 12/8/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 12/8/2026
+  course: PDP0025E
+  title: 2026-3 Range Qual Secondary Firearm (25 Rd)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 3/14/2026
   course: PDP4523C
   title: Annual CIU NTR Alarm Response Training - Reed

@@ -36,6 +36,18 @@ certification_records:
   expiration_date: ''
   probation_date: 2/4/2027
 training_records:
+- date: 12/4/2026
+  course: HBS0099E
+  title: 'InService Session #2 Firearms'
+  status: Passed
+  score: '0.0'
+  hours: '4.50'
+- date: 12/4/2026
+  course: HBS0765E
+  title: 'InService Session #2 EVO'
+  status: Passed
+  score: '0.0'
+  hours: '4.50'
 - date: 12/1/2026
   course: HBS4476E
   title: Virtual - Implicit Bias
@@ -72,6 +84,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 12/1/2026
+  course: HBS3863E
+  title: Virtual - Ethics in Law Enforcement
+  status: Passed
+  score: '0.0'
+  hours: '0.05'
 - date: 9/15/2026
   course: E11HBS19
   title: FTM Equivalency (WA County Sheriff)

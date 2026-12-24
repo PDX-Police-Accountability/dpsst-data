@@ -50,8 +50,10 @@
 | 11/10/2026 | PDP2504E | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
 | 11/10/2026 | PDP1152E | 2025 Disability Series: I/DD | Passed | 0.0 | 0.50 |
 | 11/10/2026 | PDP4395E | 2025 Disability Series: Introduction to Disability | Passed | 0.0 | 0.50 |
+| 11/10/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 11/9/2026 | PDP1797E | FTEP Post DPSST Control Tactics | Passed | 0.0 | 4.00 |
 | 11/9/2026 | PDP1879E | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
+| 11/9/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/7/2026 | PDP3332E | 2025-1 Bridging the Language Gap | Passed | 0.0 | 0.25 |
 | 11/7/2026 | PDP2238E | 2025-10 CAO Legal Updates for 03/2025 | Passed | 0.0 | 0.50 |
 | 11/7/2026 | PDP2815E | 2024 ECIT Dispatch Update Video | Passed | 0.0 | 0.25 |

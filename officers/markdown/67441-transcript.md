@@ -64,6 +64,7 @@
 | 10/12/2026 | PDP3281E | 2025-10 National Incident Based Reporting System | Passed | 0.0 | 0.25 |
 | 10/12/2026 | PDP2859E | 2025-10, Legal Updates: Miranda  Right to | Passed | 0.0 | 0.25 |
 | 10/8/2026 | PDP3792D | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
+| 10/8/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 10/7/2026 | PDP2957D | FTEP Post DPSST Control Tactics | Passed | 0.0 | 4.00 |
 | 10/7/2026 | PDP0676E | 2026 Disability Series: d/Deaf and Hard of Hearing | Passed | 0.0 | 0.50 |
 | 10/7/2026 | PDP4557E | 2025-9, Legal Updates: State Crimes | Passed | 0.0 | 0.25 |
@@ -79,6 +80,7 @@
 | 10/7/2026 | PDP3262E | 2026 PPB Lead Exposures Information | Passed | 0.0 | 0.25 |
 | 10/7/2026 | PDP1985E | DIR 0630.05 Vehicle Interventions  Pursuits Upd | Passed | 0.0 | 0.25 |
 | 10/6/2026 | PDP3925D | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
+| 10/6/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 10/5/2026 | PDP0896D | FTEP HazmatWMD Awareness Gas Mask | Passed | 0.0 | 2.00 |
 | 10/5/2026 | PDP0466E | 2026-2 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/5/2026 | PDP0867E | Annual HRAR 2.04 Gender Identity Nondiscrimination | Passed | 0.0 | 0.50 |

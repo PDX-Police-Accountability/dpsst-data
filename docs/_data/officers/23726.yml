@@ -116,12 +116,54 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/16/2026
+  course: PPP3657E
+  title: Airway Circulatory Anatomy and Physiology
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 12/16/2026
+  course: PPP3528E
+  title: Taser 7 Operator Course
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
+- date: 12/15/2026
+  course: PPP3989E
+  title: Red Dot Sight Training  Qual
+  status: Passed
+  score: '0.0'
+  hours: '20.00'
+- date: 12/10/2026
+  course: PPP0296E
+  title: Defensive Tactics
+  status: Passed
+  score: '0.0'
+  hours: '7.00'
+- date: 12/9/2026
+  course: PPP2951E
+  title: Evidence Processing Overview
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 12/9/2026
+  course: PPP3847E
+  title: POP Safety Program Overview
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 11/20/2026
   course: PDP1215E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 11/20/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/16/2026
   course: PDP3117D
   title: '2026 Disability Series: Brain Injury'

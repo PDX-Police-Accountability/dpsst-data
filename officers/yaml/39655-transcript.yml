@@ -50,6 +50,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 11/16/2026
+  course: PDP4481E
+  title: 2026-3 Range Qualification 40mm Less Lethal Qual
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/11/2026
   course: PDP2009E
   title: '2026-1 IS CIT: Extreme Risk Protection Orders'
@@ -86,18 +92,54 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 11/11/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/11/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/5/2026
   course: PDP1893E
   title: 2026 SERT Training - FIREARMS
   status: Passed
   score: '0.0'
   hours: '9.00'
+- date: 11/5/2026
+  course: PDP4481E
+  title: 2026-3 Range Qualification 40mm Less Lethal Qual
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/5/2026
+  course: PDP1644E
+  title: 2026-3 Range Qualification AR-15 Qual (20 Yard)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 11/5/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/30/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 10/29/2026
+  course: PDP4033E
+  title: 2026 SERT Training - SCENARIO
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/21/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met

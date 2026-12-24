@@ -86,9 +86,21 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '5.00'
+- date: 9/30/2026
+  course: PPP3187E
+  title: Anti-Harassment in the Workplace
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 9/16/2026
   course: PPP0689D
   title: AB4
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 6/30/2026
+  course: PPP3625E
+  title: De-Escalation Training
   status: Passed
   score: '0.0'
   hours: '1.00'
@@ -110,6 +122,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
+- date: 4/30/2026
+  course: PPP0972E
+  title: Missing Persons cognitive impairments/disabilities
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 4/6/2026
   course: PPP1137C
   title: RRT April Training
@@ -122,6 +140,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '40.00'
+- date: 3/31/2026
+  course: PPP2050E
+  title: Shaping an Ethical Workplace Culture
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 3/26/2026
   course: PPP1263E
   title: Taser Training
@@ -146,6 +170,12 @@ training_records:
   status: Instructed
   score: '0.0'
   hours: '28.00'
+- date: 1/30/2026
+  course: PPP2834E
+  title: 'Advanced Policing: Emotional Intelligence'
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 1/13/2026
   course: PPP4574C
   title: 2026 Annual Qualification Handgun  Rifle

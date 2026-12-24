@@ -53,6 +53,7 @@
 | 9/29/2026 | PDP2505D | 2025-07 CAO Legal Updates for 07/2024 | Passed | 0.0 | 0.25 |
 | 9/29/2026 | PDP4082D | 2025-07 CAO Legal Updates for 11/2024 | Passed | 0.0 | 0.25 |
 | 9/29/2026 | PDP2176D | ORS 181A.440 Airways Part 1 | Passed | 0.0 | 0.25 |
+| 9/29/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 9/28/2026 | PDP2641D | 2024-3 TT Pursuits | Passed | 0.0 | 0.25 |
 | 9/28/2026 | PDP2571D | 2025-07 CAO Legal Updates for 10/2024 | Passed | 0.0 | 0.25 |
 | 9/28/2026 | PDP3936D | 2025-10 CAO Legal Updates for March 2025 | Passed | 0.0 | 0.50 |
@@ -89,9 +90,11 @@
 | 9/17/2026 | PDP3762D | FTEP Geography | Passed | 0.0 | 3.00 |
 | 9/17/2026 | PDP0476D | DIR 0910.00 Update: De Minimis Force (09/11/2024) | Passed | 0.0 | 0.25 |
 | 9/16/2026 | PDP2404D | FTEP Orientation | Passed | 0.0 | 7.00 |
+| 9/16/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 9/15/2026 | PDP4122D | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
 | 9/14/2026 | PDP0971D | FTEP HAZMAT/WMD APR Gas Mask | Passed | 0.0 | 2.00 |
 | 9/14/2026 | PDP0303D | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
+| 9/14/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 9/10/2026 | PDP1256D | FTEP Intro to Property and Evidence | Passed | 0.0 | 2.50 |
 | 9/9/2026 | PDP3188D | RegJIN RMS MRE | Passed | 0.0 | 14.00 |
 | 9/9/2026 | PDP0533D | 2025 CAO Summaries of New Police Legislation | Passed | 0.0 | 0.25 |

@@ -50,6 +50,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: MISCMAIN
+  title: 2026 LE Annual Maintenance
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
 - date: 12/3/2026
   course: PDP2789E
   title: 2026-1 IS Legal Updates
@@ -104,6 +110,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 12/2/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/30/2026
   course: PDP3276E
   title: '2026-11 CAO Legal Update: Amplified Sound'
@@ -3933,8 +3945,12 @@ attribute_records:
   expiration_date: 12/31/2029
 - topic: Maintenance Requirements
   value: LE Annual
+  effective_date: 1/1/2027
+  expiration_date: 12/31/2027
+- topic: Maintenance Requirements
+  value: LE Annual
   effective_date: 1/1/2026
-  expiration_date: 12/31/2026
+  expiration_date: 1/1/1950
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 4/24/2025

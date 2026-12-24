@@ -107,6 +107,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 11/2/2026
+  course: PPP0948E
+  title: LEDS Recertification
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 9/30/2026
+  course: PPP3187E
+  title: Anti-Harassment in the Workplace
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 9/16/2026
   course: PPP0689D
   title: AB4
@@ -125,6 +137,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 6/30/2026
+  course: PPP3625E
+  title: De-Escalation Training
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 5/19/2026
   course: PPP0628E
   title: Swatting and Hoax Bomb Training
@@ -137,6 +155,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '11.00'
+- date: 4/30/2026
+  course: PPP0972E
+  title: Missing Persons cognitive impairments/disabilities
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 3/31/2026
+  course: PPP2050E
+  title: Shaping an Ethical Workplace Culture
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 3/11/2026
   course: PPP1747C
   title: District Attorney Updates with DA Nathan Vasquez

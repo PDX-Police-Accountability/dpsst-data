@@ -75,6 +75,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/16/2026
+  course: PDP2153E
+  title: 2026 Crisis Negotiation Team (CNT) Annual Training
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 12/9/2026
   course: PDP4047E
   title: Investigative Police Interviews w/limited prof
@@ -99,6 +105,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 10/23/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '1.50'
 - date: 10/21/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met

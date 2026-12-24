@@ -44,6 +44,7 @@
 | 12/1/2026 | 26-0028 | DPSST Middle Management F22 Equivalency | Completed | 0.0 | 0.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/11/2026 | GSP2630E | Roll Call Training - Statement Analysis | Passed | 0.0 | 0.50 |
+| 10/20/2026 | GSP0502E | ICS G0191: Emergency Ops Center/ICS interface | Passed | 0.0 | 8.00 |
 | 9/25/2026 | OAC1070D | Beyond Report Writing: AI for LE | Passed | 0.0 | 2.00 |
 | 9/24/2026 | OAC3499D | From Success to Succession: Part 2 | Passed | 0.0 | 4.00 |
 | 9/24/2026 | OAC0955D | Handing the Baton of Leadership | Passed | 0.0 | 1.00 |

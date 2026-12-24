@@ -68,6 +68,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '36.00'
+- date: 10/29/2026
+  course: PDP4033E
+  title: 2026 SERT Training - SCENARIO
+  status: Instructed
+  score: '0.0'
+  hours: '8.00'
+- date: 10/29/2026
+  course: PDP4033E
+  title: 2026 SERT Training - SCENARIO
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/21/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met

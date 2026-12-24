@@ -34,6 +34,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/16/2026 | SAG2417E | Responding to Tech-Facilitated Training (2 days) | Passed | 0.0 | 11.00 |
 | 12/1/2026 | BVP2790E | Missing Persons | Passed | 0.0 | 0.50 |
 | 11/20/2026 | BVP4285E | Child Abuse | Passed | 0.0 | 0.50 |
 | 11/20/2026 | BVP0968E | Hazardous Materials | Passed | 0.0 | 0.50 |

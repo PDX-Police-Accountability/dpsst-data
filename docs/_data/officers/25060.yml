@@ -76,6 +76,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/16/2026
+  course: WBP2520E
+  title: Q4 Firearms Qualifications
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/24/2026
   course: WBP3421E
   title: Firearms - Night Range

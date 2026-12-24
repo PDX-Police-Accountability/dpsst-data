@@ -80,6 +80,8 @@
 | 10/12/2026 | PDP4434D | FTEP Geography | Passed | 0.0 | 4.00 |
 | 10/12/2026 | PDP3168D | FTEP Post PVO Stop Sticks Box In | Passed | 0.0 | 4.00 |
 | 10/8/2026 | PDP3792D | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
+| 10/8/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 10/8/2026 | PDP0025E | 2026-3 Range Qual Secondary Firearm (25 Rd) | Passed | 0.0 | 0.50 |
 | 10/7/2026 | PDP2957D | FTEP Post DPSST Control Tactics | Passed | 0.0 | 4.00 |
 | 10/7/2026 | PDP0468E | 2025-10 CAO Legal Updates for 03/2025 | Passed | 0.0 | 0.50 |
 | 10/7/2026 | PDP1318E | 2025-07 CAO Legal Updates for 10/2024 | Passed | 0.0 | 0.25 |
@@ -89,6 +91,7 @@
 | 10/7/2026 | PDP0466E | 2026-2 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/7/2026 | PDP0867E | Annual HRAR 2.04 Gender Identity Nondiscrimination | Passed | 0.0 | 0.50 |
 | 10/6/2026 | PDP3925D | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
+| 10/6/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 10/5/2026 | PDP0896D | FTEP HazmatWMD Awareness Gas Mask | Passed | 0.0 | 2.00 |
 | 10/4/2026 | PDP0770D | 2026 Body Worn Camera Training | Passed | 0.0 | 4.00 |
 | 10/1/2026 | PDP2362D | FTEP Introduction to Property and Evidence | Passed | 0.0 | 2.00 |

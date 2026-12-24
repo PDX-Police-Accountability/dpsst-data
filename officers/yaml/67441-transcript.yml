@@ -240,6 +240,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '25.00'
+- date: 10/8/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/7/2026
   course: PDP2957D
   title: FTEP Post DPSST Control Tactics
@@ -330,6 +336,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '9.00'
+- date: 10/6/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/5/2026
   course: PDP0896D
   title: FTEP HazmatWMD Awareness Gas Mask

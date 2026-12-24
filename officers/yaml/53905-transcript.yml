@@ -75,6 +75,18 @@ training_records:
   status: Required
   score: '0.0'
   hours: '0.00'
+- date: 12/22/2026
+  course: MISCMAIN
+  title: 2026 LE Annual Maintenance
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
+- date: 12/9/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 12/2/2026
   course: PDP1109E
   title: 2026 Command Leadership Workshop
@@ -87,6 +99,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 11/20/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/19/2026
   course: PDP1215E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
@@ -99,6 +117,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/12/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/2/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Leadership Maintenance Met
@@ -4942,8 +4966,12 @@ attribute_records:
   expiration_date: 12/31/2029
 - topic: Maintenance Requirements
   value: LE Annual
+  effective_date: 1/1/2027
+  expiration_date: 12/31/2027
+- topic: Maintenance Requirements
+  value: LE Annual
   effective_date: 1/1/2026
-  expiration_date: 12/31/2026
+  expiration_date: 1/1/1950
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 4/29/2025

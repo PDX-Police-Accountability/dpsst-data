@@ -32,6 +32,8 @@
 | 11/26/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |
 | 11/9/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/20/2026 | PDP0019D | 2026 FTEP Control Tactics-Searches | Passed | 0.0 | 3.00 |
+| 10/19/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 10/19/2026 | PDP0025E | 2026-3 Range Qual Secondary Firearm (25 Rd) | Passed | 0.0 | 0.50 |
 | 10/15/2026 | PDP3022D | 2026 RegJIN RMS/MRE Training | Passed | 0.0 | 14.00 |
 | 10/15/2026 | PDP4431E | 2025 Airway Circulatory Anatomy and Physiology | Passed | 0.0 | 2.25 |
 | 10/15/2026 | PDP2968E | 2025 Extreme Risk Protection Orders (ERPOs) | Passed | 0.0 | 0.25 |
@@ -62,6 +64,7 @@
 | 10/12/2026 | PDP4434D | FTEP Geography | Passed | 0.0 | 4.00 |
 | 10/12/2026 | PDP3168D | FTEP Post PVO Stop Sticks Box In | Passed | 0.0 | 4.00 |
 | 10/8/2026 | PDP3792D | FTEP Post DPSST Firearms | Passed | 0.0 | 20.00 |
+| 10/8/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 10/7/2026 | PDP2957D | FTEP Post DPSST Control Tactics | Passed | 0.0 | 4.00 |
 | 10/7/2026 | PDP1934E | 2025-07 CAO Legal Updates for 08-09/2024 | Passed | 0.0 | 0.50 |
 | 10/7/2026 | PDP0728E | 2025-07 CAO Legal Updates for 12/2024 | Passed | 0.0 | 0.50 |
@@ -74,6 +77,7 @@
 | 10/7/2026 | PDP1318E | 2025-07 CAO Legal Updates for 10/2024 | Passed | 0.0 | 0.25 |
 | 10/7/2026 | PDP1076E | 2025-10 CAO Updates: Disorderly Conduct  ORS | Passed | 0.0 | 0.25 |
 | 10/6/2026 | PDP3925D | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
+| 10/6/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 10/5/2026 | PDP0896D | FTEP HazmatWMD Awareness Gas Mask | Passed | 0.0 | 2.00 |
 | 10/5/2026 | PDP1839E | 2024-3 TT Pursuits | Passed | 0.0 | 0.25 |
 | 10/5/2026 | PDP4480E | 2025-2026 Police Interceptor Utility Summary | Passed | 0.0 | 0.25 |

@@ -44,6 +44,7 @@
 | 12/1/2026 | HBS2263E | Virtual - Airborne Bloodborne Pathogens | Passed | 0.0 | 1.00 |
 | 12/1/2026 | HBS2930E | Virtual - Suicide Prevention in Jail | Passed | 0.0 | 1.00 |
 | 12/1/2026 | HBS1845E | Virtual - Opioid Crisis | Passed | 0.0 | 1.00 |
+| 12/1/2026 | HBS2528E | Virtual - Ethics in Law Enforcement | Passed | 0.0 | 0.05 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/30/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/25/2026 | HBS4457E | InService Session #2 Firearms | Passed | 0.0 | 4.50 |

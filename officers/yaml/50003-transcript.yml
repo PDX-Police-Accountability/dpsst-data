@@ -81,6 +81,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 12/9/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 12/1/2026
   course: PDP2419E
   title: 2026 Sergeants Leadership Workshop
@@ -93,6 +99,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 10/13/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 8/26/2026
   course: PDP2130D
   title: 2026 Lead Exposure Screening

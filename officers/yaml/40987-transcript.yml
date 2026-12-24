@@ -62,6 +62,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/16/2026
+  course: PDP1682E
+  title: 2026 Explosive Disposal Unit (MEDU) Weekly Trng
+  status: Passed
+  score: '0.0'
+  hours: '9.00'
 - date: 12/9/2026
   course: PDP0368E
   title: 2026 Explosive Disposal Unit (MEDU) Weekly Trng
@@ -110,6 +116,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '24.00'
+- date: 9/18/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/17/2026
   course: PDP3117D
   title: '2026 Disability Series: Brain Injury'

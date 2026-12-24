@@ -48,6 +48,9 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/8/2026 | OSA0140E | Guide Dogs of the Desert | Passed | 0.0 | 1.75 |
+| 12/8/2026 | OSA0436E | FBI IGG Program Overview Training | Passed | 0.0 | 1.50 |
+| 12/7/2026 | OSA1140E | Self Management and Clear Communication | Passed | 0.0 | 1.00 |
 | 9/18/2026 | STS1031D | FIREARMS | Passed | 0.0 | 4.00 |
 | 9/17/2026 | RSS2573D | 2026 OHIA Major Crimes Conference | Passed | 0.0 | 20.00 |
 | 6/22/2026 | STS4101D | LEDS Inquiry Only-- Recertification | Passed | 0.0 | 1.00 |

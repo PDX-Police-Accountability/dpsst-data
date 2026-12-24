@@ -31,6 +31,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: MISCMAIN
+  title: 2026 LE Annual Maintenance
+  status: Completed
+  score: '0.0'
+  hours: '0.00'
 - date: 12/9/2026
   course: PDP4047E
   title: Investigative Police Interviews w/limited prof
@@ -49,6 +55,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '26.00'
+- date: 9/29/2026
+  course: PDP1644E
+  title: 2026-3 Range Qualification AR-15 Qual (20 Yard)
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 9/29/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 9/15/2026
   course: PDP3117D
   title: '2026 Disability Series: Brain Injury'
@@ -115,6 +133,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 9/2/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 8/10/2026
   course: PDP2130D
   title: 2026 Lead Exposure Screening
@@ -1112,6 +1136,10 @@ training_records:
   score: '0.0'
   hours: '7.00'
 attribute_records:
+- topic: Maintenance Requirements
+  value: LE Annual
+  effective_date: 1/1/2027
+  expiration_date: 12/31/2027
 - topic: Certification Cards
   value: First Aid and CPR
   effective_date: 5/19/2026
@@ -1119,7 +1147,7 @@ attribute_records:
 - topic: Maintenance Requirements
   value: LE Annual
   effective_date: 1/1/2026
-  expiration_date: 12/31/2026
+  expiration_date: 1/1/1950
 - topic: Code of Ethics
   value: Law Enforcement Signed
   effective_date: 1/15/2025

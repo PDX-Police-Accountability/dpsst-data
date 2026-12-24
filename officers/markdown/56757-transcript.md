@@ -42,16 +42,21 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/3/2026 | PPP4497E | MILO | Passed | 0.0 | 5.00 |
+| 9/30/2026 | PPP3187E | Anti-Harassment in the Workplace | Passed | 0.0 | 1.00 |
 | 9/16/2026 | PPP0689D | AB4 | Passed | 0.0 | 1.00 |
+| 6/30/2026 | PPP3625E | De-Escalation Training | Passed | 0.0 | 1.00 |
 | 5/21/2026 | VND4322C | 28 CFR 23 | Passed | 0.0 | 2.00 |
 | 5/21/2026 | PPP3215C | 28 CFR 23 | Passed | 0.0 | 2.00 |
 | 5/1/2026 | PPP2739E | Taser 7 Use of Force Scenarios | Passed | 0.0 | 0.50 |
+| 4/30/2026 | PPP0972E | Missing Persons cognitive impairments/disabilities | Passed | 0.0 | 1.00 |
 | 4/6/2026 | PPP1137C | RRT April Training | Passed | 0.0 | 10.00 |
 | 4/3/2026 | PDS4384C | Basic Detective Academy | Passed | 0.0 | 40.00 |
+| 3/31/2026 | PPP2050E | Shaping an Ethical Workplace Culture | Passed | 0.0 | 1.00 |
 | 3/26/2026 | PPP1263E | Taser Training | Passed | 0.0 | 1.00 |
 | 3/26/2026 | PPP4138E | Annual Taser Training | Passed | 0.0 | 1.00 |
 | 3/10/2026 | LOP1909C | EVOC | Passed | 0.0 | 4.00 |
 | 2/4/2026 | PPP4466C | Active Shooter and Winning Mindset | Instructed | 0.0 | 28.00 |
+| 1/30/2026 | PPP2834E | Advanced Policing: Emotional Intelligence | Passed | 0.0 | 1.00 |
 | 1/13/2026 | PPP4574C | 2026 Annual Qualification Handgun  Rifle | Passed | 0.0 | 4.00 |
 | 1/6/2026 | PPP1757C | First Aid/CPR/AED/Narcan and Skills Practical | Passed | 0.0 | 4.00 |
 | 10/16/2025 | PPP4041C | Mental Health First Aid | Passed | 0.0 | 8.00 |

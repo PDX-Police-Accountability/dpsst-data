@@ -62,6 +62,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 11/2/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 10/22/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
@@ -71,6 +77,24 @@ training_records:
 - date: 10/22/2026
   course: PDP2901E
   title: Cybersecurity Awareness for City Employees
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 10/22/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 10/21/2026
+  course: PDP4481E
+  title: 2026-3 Range Qualification 40mm Less Lethal Qual
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 10/21/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
   status: Passed
   score: '0.0'
   hours: '0.50'

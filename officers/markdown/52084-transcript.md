@@ -108,9 +108,11 @@
 | 9/16/2026 | PDP1411D | 2025-10 CAO Updates: Disorderly Conduct  ORS | Passed | 0.0 | 0.25 |
 | 9/16/2026 | PDP0842D | 2025-7, Legal Updates: Search  Seizure | Passed | 0.0 | 0.25 |
 | 9/16/2026 | PDP0476D | DIR 0910.00 Update: De Minimis Force (09/11/2024) | Passed | 0.0 | 0.25 |
+| 9/16/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 9/15/2026 | PDP4122D | FTEP Post Basic CEW | Passed | 0.0 | 9.00 |
 | 9/14/2026 | PDP0971D | FTEP HAZMAT/WMD APR Gas Mask | Passed | 0.0 | 2.00 |
 | 9/14/2026 | PDP0303D | FTEP Post DPSST Firearms | Passed | 0.0 | 25.00 |
+| 9/14/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 9/10/2026 | PDP1256D | FTEP Intro to Property and Evidence | Passed | 0.0 | 2.50 |
 | 9/9/2026 | PDP3188D | RegJIN RMS MRE | Passed | 0.0 | 14.00 |
 | 9/9/2026 | PDP2596D | 2023 Directive 0650.00 Consent Searches | Passed | 0.0 | 0.25 |

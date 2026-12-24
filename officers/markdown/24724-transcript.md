@@ -50,6 +50,7 @@
 | 12/1/2026 | HBS1846E | Virtual - Suicide Prevention in Jail | Passed | 0.0 | 1.00 |
 | 12/1/2026 | HBS3075E | Virtual - Opioid Crisis | Passed | 0.0 | 1.00 |
 | 12/1/2026 | HBS2964E | Virtual-Officer Wellness  MH Awareness | Passed | 0.0 | 2.00 |
+| 12/1/2026 | HBS3863E | Virtual - Ethics in Law Enforcement | Passed | 0.0 | 0.05 |
 | 10/9/2026 | HBS0230D | InService Session #2 EVO | Passed | 0.0 | 4.50 |
 | 10/9/2026 | HBS1157D | InService Session #2 Firearms | Passed | 0.0 | 4.50 |
 | 10/7/2026 | HBS0734D | Field Training Officer Updates | Passed | 0.0 | 2.00 |

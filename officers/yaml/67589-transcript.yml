@@ -282,6 +282,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '9.00'
+- date: 11/10/2026
+  course: PDP3516E
+  title: 2026-3 Range Qualification CEW
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/9/2026
   course: PDP1797E
   title: FTEP Post DPSST Control Tactics
@@ -294,6 +300,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '25.00'
+- date: 11/9/2026
+  course: PDP4203E
+  title: 2026-3 Range Qualification Primary Firearm
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 11/6/2026
   course: PDP1818E
   title: 2024 DIR 0640.80, Bias Event Response

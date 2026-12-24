@@ -36,6 +36,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/16/2026
+  course: SAG2417E
+  title: Responding to Tech-Facilitated Training (2 days)
+  status: Passed
+  score: '0.0'
+  hours: '11.00'
 - date: 12/1/2026
   course: BVP2790E
   title: Missing Persons

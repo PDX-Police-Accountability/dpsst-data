@@ -40,10 +40,15 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/2/2026 | PDS1642E | Patrol Tactics | Passed | 0.0 | 4.00 |
 | 10/2/2026 | PPP3673E | Rifle Training | Passed | 0.0 | 2.00 |
+| 9/30/2026 | PPP3187E | Anti-Harassment in the Workplace | Passed | 0.0 | 1.00 |
 | 9/16/2026 | PPP0689D | AB4 | Passed | 0.0 | 1.00 |
+| 6/30/2026 | PPP3625E | De-Escalation Training | Passed | 0.0 | 1.00 |
+| 4/30/2026 | PPP0972E | Missing Persons cognitive impairments/disabilities | Passed | 0.0 | 1.00 |
+| 3/31/2026 | PPP2050E | Shaping an Ethical Workplace Culture | Passed | 0.0 | 1.00 |
 | 3/30/2026 | PPP1546C | Safety | Passed | 0.0 | 1.00 |
 | 3/13/2026 | LOP1672C | EVOC | Passed | 0.0 | 4.00 |
 | 2/9/2026 | PPP4466C | Active Shooter and Winning Mindset | Passed | 0.0 | 4.00 |
+| 1/30/2026 | PPP2834E | Advanced Policing: Emotional Intelligence | Passed | 0.0 | 1.00 |
 | 1/20/2026 | PPP0818C | Wellness | Passed | 0.0 | 1.00 |
 | 1/13/2026 | PPP4574C | 2026 Annual Qualification Handgun  Rifle | Passed | 0.0 | 4.00 |
 | 9/27/2025 | PPP1024B | Defensive Tactics | Passed | 0.0 | 4.00 |

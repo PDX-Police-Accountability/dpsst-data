@@ -43,6 +43,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/15/2026 | BVP1357E | 2026 November Night Range - Pistol | Passed | 0.0 | 3.00 |
 | 12/2/2026 | BVP0450E | Missing Persons | Passed | 0.0 | 0.50 |
 | 11/24/2026 | BVP4285E | Child Abuse | Passed | 0.0 | 0.50 |
 | 11/24/2026 | BVP0102E | Evacuation / Fire Extinguisher | Passed | 0.0 | 0.50 |

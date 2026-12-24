@@ -75,6 +75,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/16/2026
+  course: OSH0994E
+  title: Central Region Leadership Summit
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 12/4/2026
   course: ALP4249E
   title: FBI LEEDA Executive Leadership Institute
