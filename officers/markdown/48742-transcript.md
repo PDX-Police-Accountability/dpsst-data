@@ -19,6 +19,7 @@
 ## Certification
 | status_date | certificate | level | status | certificate_date | expiration_date | probation_date |
 | ----------- | ----------- | ----- | ------ | ---------------- | --------------- | -------------- |
+| 12/22/2026 | Police Officer | Management | App Recd |  |  |  |
 | 4/13/2017 | Police Officer | Advanced | Granted | 4/13/2017 |  |  |
 | 4/13/2017 | Police Officer | Intermediate | Granted | 4/13/2017 |  |  |
 | 4/13/2017 | Police Officer | Supervisory | Granted | 4/13/2017 |  |  |
@@ -28,7 +29,6 @@
 | ----- | ----- | -------------- | --------------- |
 | Maintenance Requirements | LE Leadership 3 Year | 1/1/2027 | 12/31/2029 |
 | Maintenance Requirements | LE Annual | 1/1/2027 | 12/31/2027 |
-| Maintenance Requirements | LE Annual | 1/1/2026 | 1/1/1950 |
 | Certification Cards | First Aid and CPR | 5/6/2025 | 5/6/2027 |
 | Code of Ethics | Signed | 1/10/2008 |  |
 ## Education

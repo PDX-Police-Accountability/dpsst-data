@@ -12,6 +12,7 @@
 ## Employment
 | date | agency | action | rank | classification | assignment |
 | ---- | ------ | ------ | ---- | -------------- | ---------- |
+| 12/21/2026 | Talent Police Department | Hired | Corporal |  |  |
 | 12/14/2026 | Portland Police Bureau | Resigned | Police Off |  |  |
 | 3/26/2026 | Portland Police Bureau | Hired | Police Off |  |  |
 | 3/23/2026 | Talent Police Department | Resigned | Police Off |  |  |
@@ -41,6 +42,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/21/2027 | REQSUPV | REQUIRED TRAINING:  Supervision | Required | 0.0 | 0.00 |
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/11/2026 | PDP1068E | 2026-3 Advanced Academy Control Tactics | Passed | 0.0 | 54.50 |

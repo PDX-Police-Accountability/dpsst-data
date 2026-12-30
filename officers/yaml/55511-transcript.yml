@@ -2232,10 +2232,6 @@ attribute_records:
   value: Law Enforcement Signed
   effective_date: 4/3/2024
   expiration_date: ''
-- topic: Maintenance Requirements
-  value: LE Basic 3 Year
-  effective_date: 1/1/2024
-  expiration_date: 1/1/1950
 - topic: Code of Ethics
   value: Law Enforcement Signed
   effective_date: 3/4/2023
