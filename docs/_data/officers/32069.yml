@@ -75,6 +75,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 12/7/2026
+  course: REG0578E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/18/2026
   course: SDP0052E
   title: Ethics and Ethical use of AI in law enforcement
@@ -87,12 +93,36 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '6.00'
+- date: 11/16/2026
+  course: REG4350E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/9/2026
+  course: REG1048E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/4/2026
   course: SDP0581E
   title: Handgun Range Day
   status: Instructed
   score: '0.0'
   hours: '4.00'
+- date: 11/2/2026
+  course: REG3171E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 10/26/2026
+  course: REG3517E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 10/19/2026
   course: REG1562D
   title: Ground Control

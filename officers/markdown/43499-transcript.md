@@ -49,6 +49,7 @@
 | 11/29/2026 | OSH1540E | OSP Ethics 2026 | Passed | 0.0 | 1.00 |
 | 11/8/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 11/4/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 10/28/2026 | PDP1470E | OSP Crime lab: Aggressive handling DNA collection | Passed | 0.0 | 2.00 |
 | 9/20/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 8/21/2026 | PDP2586D | 2026 IAI Educational Conference | Passed | 0.0 | 40.00 |
 | 8/3/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |

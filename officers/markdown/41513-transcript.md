@@ -48,6 +48,7 @@
 | 11/19/2026 | PDP2905E | 2026 Crisis Negotiation Team (CNT) Annual Training | Passed | 0.0 | 8.00 |
 | 11/18/2026 | PDP2905E | 2026 Crisis Negotiation Team (CNT) Annual Training | Passed | 0.0 | 8.00 |
 | 10/28/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 10/28/2026 | PDP1470E | OSP Crime lab: Aggressive handling DNA collection | Passed | 0.0 | 2.00 |
 | 10/27/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/27/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 10/14/2026 | PDP2905E | 2026 Crisis Negotiation Team (CNT) Annual Training | Passed | 0.0 | 8.00 |

@@ -53,6 +53,7 @@
 | 8/27/2026 | OCP2870D | Defensive Tactics | Passed | 0.0 | 0.75 |
 | 8/27/2026 | OCP2692D | Taser Re-Certification | Passed | 0.0 | 0.75 |
 | 8/27/2026 | OCP0302D | Use of Force Policy Review | Passed | 0.0 | 0.15 |
+| 8/19/2026 | LOP1353E | West Metro - Monthly Motor Training August 2026 | Passed | 0.0 | 8.00 |
 | 8/7/2026 | OCP2936D | Pursuit Management | Passed | 0.0 | 1.00 |
 | 8/1/2026 | OCP1842D | Policy 419 ALPR | Passed | 0.0 | 0.25 |
 | 7/23/2026 | OCP3024D | Firearms/Use of Force | Passed | 0.0 | 4.00 |
@@ -89,6 +90,8 @@
 | 1/29/2026 | OCP3005C | Night Range | Passed | 0.0 | 2.00 |
 | 1/28/2026 | OCS3048C | Annual truck inspector LE refresher | Passed | 0.0 | 3.00 |
 | 1/21/2026 | OCP3095C | Animal Crimes Investigations | Passed | 0.0 | 1.00 |
+| 1/21/2026 | LOP0769E | West Metro - Monthly Motor Training June 2026 | Passed | 0.0 | 8.00 |
+| 1/21/2026 | LOP0734E | West Metro - Monthly Motor Training July 2026 | Passed | 0.0 | 8.00 |
 | 1/14/2026 | OCP1082C | Emotional Activation | Passed | 0.0 | 0.25 |
 | 1/13/2026 | OCP4260C | SFST Refresher | Instructed | 0.0 | 4.00 |
 | 12/17/2025 | OCP4263C | Clarvida Community Crisis Center | Passed | 0.0 | 0.50 |

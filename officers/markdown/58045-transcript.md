@@ -37,6 +37,7 @@
 | 12/22/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/17/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 11/13/2026 | PDP2133E | 2026 Rapid Response team (RRT) Monthly Training | Passed | 0.0 | 9.00 |
+| 10/21/2026 | PDP0639E | OSP Crime lab: Aggressive handling DNA collection | Passed | 0.0 | 2.00 |
 | 9/30/2026 | PDP3117D | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/25/2026 | PDP1644E | 2026-3 Range Qualification AR-15 Qual (20 Yard) | Passed | 0.0 | 0.50 |
 | 9/25/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |

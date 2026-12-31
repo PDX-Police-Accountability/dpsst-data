@@ -98,6 +98,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 10/28/2026
+  course: PDP1470E
+  title: 'OSP Crime lab: Aggressive handling DNA collection'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 10/27/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025

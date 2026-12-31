@@ -98,6 +98,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 7/3/2026
+  course: PDS3963E
+  title: Emergency Management
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 6/16/2026
   course: PDS1974D
   title: Firearms

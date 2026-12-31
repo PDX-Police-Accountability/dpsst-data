@@ -43,6 +43,7 @@
 | 11/12/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |
 | 11/5/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |
 | 11/2/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance Met | Completed | 0.0 | 0.00 |
+| 10/28/2026 | PDP1470E | OSP Crime lab: Aggressive handling DNA collection | Passed | 0.0 | 2.00 |
 | 10/27/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/15/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 1.00 |
 | 10/14/2026 | PDP2905E | 2026 Crisis Negotiation Team (CNT) Annual Training | Passed | 0.0 | 8.00 |

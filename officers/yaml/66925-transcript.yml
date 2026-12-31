@@ -30,6 +30,12 @@ training_records:
   status: Required
   score: '0.0'
   hours: '50.00'
+- date: 12/22/2026
+  course: PDP1295E
+  title: Radar Lidar Operator Course
+  status: Passed
+  score: '0.0'
+  hours: '12.00'
 - date: 11/11/2026
   course: PDP1068E
   title: 2026-3 Advanced Academy Control Tactics

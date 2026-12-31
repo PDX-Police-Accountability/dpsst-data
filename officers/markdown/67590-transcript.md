@@ -62,9 +62,9 @@
 | 11/23/2026 | PDP3245E | DIR 0630.05 Vehicle Interventions  Pursuits | Passed | 0.0 | 0.25 |
 | 11/23/2026 | PDP0982E | DIR 0910.00 Update: De Minimis Force | Passed | 0.0 | 0.25 |
 | 11/23/2026 | PDP1208E | ORS 181A.440 Airways Part 1 | Passed | 0.0 | 0.25 |
+| 11/20/2026 | M10-23A | DPSST Basic Police Course | Passed | 0.0 | 640.00 |
 | 10/23/2026 | REG4543E | SFST-DID (Hours included in Basic) | Passed | 0.0 | 0.00 |
 | 10/8/2026 | REG0355D | INTOX 8000 (Hours included in Basic) | Passed | 0.0 | 0.00 |
-| 8/3/2026 | M10-23A | DPSST Basic Police Course | Registered | 0.0 | 0.00 |
 | 7/30/2026 | PDP3873D | FTEP New Hire Firearms | Passed | 0.0 | 25.00 |
 | 7/29/2026 | PDP2980D | LEDS Certification | Passed | 0.0 | 3.00 |
 | 7/29/2026 | PDP1148D | CPR/First Aid | Passed | 0.0 | 4.00 |

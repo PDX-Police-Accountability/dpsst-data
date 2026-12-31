@@ -88,6 +88,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 12/18/2026
+  course: PDP4207E
+  title: NTOA Public Order Basic Command Certification
+  status: Passed
+  score: '0.0'
+  hours: '35.00'
 - date: 12/8/2026
   course: PDP2950E
   title: 2026 Crowd Management Incident Commander (CMIC)
@@ -265,6 +271,12 @@ training_records:
 - date: 4/17/2026
   course: VND2676C
   title: Collective Bargaining For Public Safety Employees
+  status: Passed
+  score: '0.0'
+  hours: '15.00'
+- date: 4/17/2026
+  course: PDP4204E
+  title: LRIS Collective Bargaining For Public Safety Emp
   status: Passed
   score: '0.0'
   hours: '15.00'

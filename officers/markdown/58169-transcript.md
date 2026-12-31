@@ -35,6 +35,7 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/22/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/17/2026 | PDP3548E | 2026 Moral Injury-Recognizing It | Passed | 0.0 | 8.00 |
+| 10/28/2026 | PDP1470E | OSP Crime lab: Aggressive handling DNA collection | Passed | 0.0 | 2.00 |
 | 10/19/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/14/2026 | PDP0825D | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
 | 9/10/2026 | PDP2597D | 2026 Field Training Officer (FTO) In-Service | Passed | 0.0 | 9.00 |

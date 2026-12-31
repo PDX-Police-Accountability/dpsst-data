@@ -56,6 +56,7 @@
 | 8/13/2026 | PDS3493D | Summer 2026 Sgt. Training | Passed | 0.0 | 4.00 |
 | 7/28/2026 | PDS4128D | July 2026 Crisis Negotiations Team Training | Passed | 0.0 | 16.00 |
 | 7/24/2026 | PDS4213D | Fire Safety Training | Passed | 0.0 | 0.75 |
+| 7/22/2026 | PDS2688E | Cultural Awareness and Diversity Overview | Passed | 0.0 | 1.00 |
 | 6/2/2026 | PDS0931D | ConSim | Passed | 0.0 | 4.00 |
 | 6/2/2026 | PDS1362D | Use of Force Reports | Passed | 0.0 | 4.00 |
 | 6/1/2026 | PDS3728D | Medications for Addiction Treatment | Passed | 0.0 | 0.50 |

@@ -74,6 +74,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/16/2026
+  course: LOP0793E
+  title: West Metro - Monthly Motor Training December 2026
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 12/5/2026
   course: HBS0349E
   title: 'InService Session #2 Firearms'
@@ -140,6 +146,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/18/2026
+  course: LOP1956E
+  title: West Metro - Monthly Motor Training November 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 11/2/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance Met
@@ -176,6 +188,18 @@ training_records:
   status: Instructed
   score: '0.0'
   hours: '40.00'
+- date: 9/16/2026
+  course: LOP1178E
+  title: West Metro - Monthly Motor Training September 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
+- date: 8/19/2026
+  course: LOP1353E
+  title: West Metro - Monthly Motor Training August 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 7/31/2026
   course: HBS2399D
   title: LEDs Recertification
@@ -188,6 +212,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '6.00'
+- date: 7/15/2026
+  course: LOP0734E
+  title: West Metro - Monthly Motor Training July 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 7/14/2026
   course: PDP2294D
   title: 2026 Traffic Portland International Raceway Track
@@ -254,6 +284,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '6.50'
+- date: 6/17/2026
+  course: LOP0769E
+  title: West Metro - Monthly Motor Training June 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 5/19/2026
   course: LOP3035E
   title: West Metro, NAMOA Training Conf. (3 days, 24hrs)
@@ -329,6 +365,12 @@ training_records:
 - date: 1/21/2026
   course: LOP4386E
   title: West Metro - Monthly Motor Training April 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
+- date: 1/21/2026
+  course: LOP0209E
+  title: West Metro - Monthly Motor Training October 2026
   status: Passed
   score: '0.0'
   hours: '8.00'

@@ -94,6 +94,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 12/18/2026
+  course: PDP0808E
+  title: NTOA Public Order Basic Command Certification
+  status: Passed
+  score: '0.0'
+  hours: '35.00'
 - date: 12/10/2026
   course: PDP4407E
   title: 2026-1 IS ABLE

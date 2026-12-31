@@ -86,6 +86,12 @@ training_records:
   status: Required
   score: '0.0'
   hours: '0.00'
+- date: 12/22/2026
+  course: TAP0649E
+  title: Firerarms Qualification
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 11/25/2026
   course: MISCMAIN
   title: 2026 LE Basic 3 Year Maintenance

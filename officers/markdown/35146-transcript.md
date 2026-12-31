@@ -40,19 +40,29 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/15/2026 | GPN2936E | Firearms/Use of Force | Passed | 0.0 | 4.00 |
+| 12/11/2026 | GPN2789E | Firearms/Use of Force | Passed | 0.0 | 4.00 |
+| 12/9/2026 | GPN1037E | Taser 10 | Instructed | 0.0 | 4.00 |
+| 12/9/2026 | GPN3701E | Taser 10 | Instructed | 0.0 | 0.50 |
+| 12/8/2026 | GPN0683E | Taser 10 | Instructed | 0.0 | 4.00 |
+| 12/8/2026 | GPN2984E | Taser 10 | Instructed | 0.0 | 0.50 |
 | 12/3/2026 | GPN2776E | ALERRT Room Entry | Passed | 0.0 | 1.00 |
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | ENT1372E | Active Assailant - Region 5 - Monk  Krantz | Passed | 0.0 | 4.00 |
 | 11/9/2026 | GPN2790E | LSCMI Refresher | Passed | 0.0 | 3.00 |
+| 11/4/2026 | GPN1161E | Firearms/Use of Force | Passed | 0.0 | 4.00 |
+| 11/4/2026 | GPN0411E | Firearms/Use of Force | Instructed | 0.0 | 4.00 |
 | 11/2/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/27/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/22/2026 | GPN4300D | Case Management Trainning Dashboard OSP 2 | Passed | 0.0 | 2.00 |
+| 10/20/2026 | GPN2438E | Defensive Tactics | Instructed | 0.0 | 5.00 |
 | 9/28/2026 | GPN3531D | Tactical First Aid | Passed | 0.0 | 1.00 |
 | 9/28/2026 | GPN2407D | Rifle IDC | Passed | 0.0 | 3.50 |
 | 9/1/2026 | CPP3172D | Glock Armorer | Passed | 0.0 | 8.00 |
 | 8/20/2026 | GPN0475D | Firearms/Use of Force | Instructed | 0.0 | 8.00 |
 | 8/6/2026 | GPN2794D | Alison Ethics in Law Enforcement | Passed | 0.0 | 1.00 |
+| 8/6/2026 | GPN2198E | Alison Ethics in Law Enforcement | Passed | 0.0 | 1.00 |
 | 7/29/2026 | TRN2687D | Dashboards  Reports Training | Passed | 0.0 | 1.00 |
 | 7/28/2026 | GPN2995D | Secondary Trauma  Resiliency | Passed | 0.0 | 2.00 |
 | 6/3/2026 | GPN3733D | Con Sims | Passed | 0.0 | 3.00 |

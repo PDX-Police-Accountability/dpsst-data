@@ -63,6 +63,42 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/11/2026
+  course: GSP0732E
+  title: SWAT Sniper Range
+  status: Passed
+  score: '0.0'
+  hours: '10.00'
+- date: 12/10/2026
+  course: GSP0941E
+  title: SWAT Training
+  status: Passed
+  score: '0.0'
+  hours: '10.00'
+- date: 12/9/2026
+  course: GSP3381E
+  title: SWAT Training
+  status: ''
+  score: '0.0'
+  hours: '10.00'
+- date: 11/13/2026
+  course: GSP0019E
+  title: SWAT Sniper Range
+  status: Passed
+  score: '0.0'
+  hours: '10.00'
+- date: 11/12/2026
+  course: GSP3770E
+  title: '0'
+  status: ''
+  score: '0.0'
+  hours: '10.00'
+- date: 11/11/2026
+  course: GSP0804E
+  title: Recoil Management and Transitions
+  status: Passed
+  score: '0.0'
+  hours: '10.00'
 - date: 11/10/2026
   course: PDS2177E
   title: Quartermaster Training
@@ -285,6 +321,12 @@ training_records:
   status: Instructed
   score: '0.0'
   hours: '3.00'
+- date: 7/5/2026
+  course: PDS3963E
+  title: Emergency Management
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 6/11/2026
   course: GSP0474D
   title: Ballistic Shield Training

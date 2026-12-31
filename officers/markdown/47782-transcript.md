@@ -47,6 +47,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/18/2026 | PDP4207E | NTOA Public Order Basic Command Certification | Passed | 0.0 | 40.00 |
 | 12/8/2026 | PDP2950E | 2026 Crowd Management Incident Commander (CMIC) | Passed | 0.0 | 9.00 |
 | 12/2/2026 | PDP1109E | 2026 Command Leadership Workshop | Passed | 0.0 | 4.00 |
 | 12/1/2026 | PDP3276E | 2026-11 CAO Legal Update: Amplified Sound | Passed | 0.0 | 0.25 |

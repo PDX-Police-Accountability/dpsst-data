@@ -39,6 +39,7 @@
 | 11/11/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 11/11/2026 | PDP3053E | 2026-3 Range Qual Secondary Firearm (50 Rd) | Passed | 0.0 | 0.50 |
 | 11/8/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 10/28/2026 | PDP1470E | OSP Crime lab: Aggressive handling DNA collection | Passed | 0.0 | 2.00 |
 | 10/11/2026 | PDP1640E | 2026 Axon Taser 7 Operator Certification Course | Passed | 0.0 | 1.00 |
 | 10/11/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 10/8/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |

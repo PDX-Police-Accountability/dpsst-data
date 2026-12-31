@@ -40,6 +40,7 @@
 | 11/12/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 36.00 |
 | 11/5/2026 | PDP0953E | 2026 PPB Detective Academy | Passed | 0.0 | 9.00 |
 | 10/21/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
+| 10/21/2026 | PDP0639E | OSP Crime lab: Aggressive handling DNA collection | Passed | 0.0 | 2.00 |
 | 10/18/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 9/25/2026 | PDP4481E | 2026-3 Range Qualification 40mm Less Lethal Qual | Passed | 0.0 | 0.50 |
 | 9/25/2026 | PDP1644E | 2026-3 Range Qualification AR-15 Qual (20 Yard) | Passed | 0.0 | 0.50 |

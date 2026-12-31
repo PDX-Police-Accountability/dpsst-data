@@ -38,6 +38,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: PDP1295E
+  title: Radar Lidar Operator Course
+  status: Instructed
+  score: '0.0'
+  hours: '12.00'
 - date: 12/11/2026
   course: VND4494E
   title: North American Standard Part A Truck Inspection

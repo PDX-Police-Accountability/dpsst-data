@@ -29,6 +29,7 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 6/4/2027 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
+| 12/22/2026 | PDP1295E | Radar Lidar Operator Course | Passed | 0.0 | 12.00 |
 | 11/15/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 11/11/2026 | PDP1068E | 2026-3 Advanced Academy Control Tactics | Passed | 0.0 | 54.50 |
 | 11/11/2026 | PDP2021E | 2026-3 Advanced Academy Wellness | Passed | 0.0 | 8.50 |

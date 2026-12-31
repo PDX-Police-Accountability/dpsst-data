@@ -40,6 +40,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/16/2026 | LOP0793E | West Metro - Monthly Motor Training December 2026 | Passed | 0.0 | 3.00 |
 | 12/5/2026 | HBS0349E | InService Session #2 Firearms | Passed | 0.0 | 4.50 |
 | 12/5/2026 | HBS3859E | InService Session #2 EVO | Passed | 0.0 | 4.50 |
 | 12/1/2026 | HBS4476E | Virtual - Implicit Bias | Passed | 0.0 | 1.00 |
@@ -51,14 +52,18 @@
 | 12/1/2026 | HBS2528E | Virtual - Ethics in Law Enforcement | Passed | 0.0 | 0.05 |
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 11/18/2026 | LOP1956E | West Metro - Monthly Motor Training November 2026 | Passed | 0.0 | 8.00 |
 | 11/2/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/30/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/20/2026 | HBS0341D | IMT Training - Tactical Combat Casualty Care | Passed | 0.0 | 5.00 |
 | 10/7/2026 | HBS1219E | SFST Refresher | Passed | 0.0 | 3.50 |
 | 10/7/2026 | HBS2716E | Sharp Performance Champion Info Session | Passed | 0.0 | 1.00 |
 | 9/21/2026 | LOP0802E | West Metro-Fall 2026 Motor School 09/21-10/02 | Instructed | 0.0 | 40.00 |
+| 9/16/2026 | LOP1178E | West Metro - Monthly Motor Training September 2026 | Passed | 0.0 | 8.00 |
+| 8/19/2026 | LOP1353E | West Metro - Monthly Motor Training August 2026 | Passed | 0.0 | 8.00 |
 | 7/31/2026 | HBS2399D | LEDs Recertification | Passed | 0.0 | 2.00 |
 | 7/28/2026 | EGP0601D | Police Motorcade Training | Passed | 0.0 | 6.00 |
+| 7/15/2026 | LOP0734E | West Metro - Monthly Motor Training July 2026 | Passed | 0.0 | 8.00 |
 | 7/14/2026 | PDP2294D | 2026 Traffic Portland International Raceway Track | Passed | 0.0 | 7.00 |
 | 7/1/2026 | HBS2880D | Virtual - ACAP | Passed | 0.0 | 2.00 |
 | 7/1/2026 | HBS1116D | Virtual - A Blueprint for Financial Well | Passed | 0.0 | 0.50 |
@@ -70,6 +75,7 @@
 | 7/1/2026 | HBS1627D | Virtual Cultural Awareness Diversity | Passed | 0.0 | 1.00 |
 | 7/1/2026 | HBS4439D | Virtual - CIT - Crisis Response | Passed | 0.0 | 1.00 |
 | 6/30/2026 | HBS3752E | IMT Training | Passed | 0.0 | 6.50 |
+| 6/17/2026 | LOP0769E | West Metro - Monthly Motor Training June 2026 | Passed | 0.0 | 8.00 |
 | 5/19/2026 | LOP3035E | West Metro, NAMOA Training Conf. (3 days, 24hrs) | Passed | 0.0 | 24.00 |
 | 4/30/2026 | HBS0920C | IMT - Tactical Operations Center Level I | Passed | 0.0 | 2.00 |
 | 4/30/2026 | HBS3555C | IMT Training | Passed | 0.0 | 5.00 |
@@ -83,6 +89,7 @@
 | 2/1/2026 | HBS3954C | Rifle Updates | Passed | 0.0 | 10.00 |
 | 1/22/2026 | VND4455C | NW Peer Support Conference - Responder Life | Passed | 0.0 | 16.00 |
 | 1/21/2026 | LOP4386E | West Metro - Monthly Motor Training April 2026 | Passed | 0.0 | 8.00 |
+| 1/21/2026 | LOP0209E | West Metro - Monthly Motor Training October 2026 | Passed | 0.0 | 8.00 |
 | 12/18/2025 | HBS0506C | Virtual - WCSO Deflection Training | Passed | 0.0 | 1.50 |
 | 12/18/2025 | HBS1609C | Virtual - Suicide Prevention in Jails | Passed | 0.0 | 1.00 |
 | 12/18/2025 | HBS4389C | Virtual - Anti Bias Training for LE | Passed | 0.0 | 2.00 |

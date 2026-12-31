@@ -67,6 +67,7 @@
 | 8/17/2026 | PDS2822E | Firearms | Instructed | 0.0 | 4.00 |
 | 8/12/2026 | PDS2822E | Firearms | Instructed | 0.0 | 4.00 |
 | 8/11/2026 | PDS3431E | Implicit Bias | Passed | 0.0 | 2.00 |
+| 8/11/2026 | PDS3963E | Emergency Management | Passed | 0.0 | 0.50 |
 | 8/5/2026 | PDS2774E | Springfield Saint Armorer Course | Passed | 0.0 | 8.00 |
 | 8/4/2026 | PDS3692E | Taser 7 | Passed | 0.0 | 2.00 |
 | 8/3/2026 | PDS2822E | Firearms | Instructed | 0.0 | 4.00 |

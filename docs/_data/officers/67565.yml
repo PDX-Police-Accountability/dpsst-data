@@ -456,16 +456,16 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
+- date: 10/23/2026
+  course: M10-23A
+  title: DPSST Basic Police Course
+  status: Passed
+  score: '0.0'
+  hours: '640.00'
 - date: 9/10/2026
   course: REG0582D
   title: INTOX 8000 (Hours included in Basic)
   status: Passed
-  score: '0.0'
-  hours: '0.00'
-- date: 7/6/2026
-  course: M10-23A
-  title: DPSST Basic Police Course
-  status: Registered
   score: '0.0'
   hours: '0.00'
 - date: 6/25/2026

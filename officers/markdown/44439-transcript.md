@@ -38,6 +38,8 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 8/13/2027 | REQMGMT | REQUIRED TRAINING:  Management | Required | 0.0 | 0.00 |
 | 1/25/2027 | 27-0026 | DPSST Middle Management | Registered | 0.0 | 0.00 |
+| 12/18/2026 | PDP4207E | NTOA Public Order Basic Command Certification | Passed | 0.0 | 40.00 |
+| 12/18/2026 | PDP0409E | OEDI High Performance Leadership Academy | Passed | 0.0 | 54.00 |
 | 12/8/2026 | PDP2950E | 2026 Crowd Management Incident Commander (CMIC) | Passed | 0.0 | 9.00 |
 | 12/7/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 12/2/2026 | PDP1109E | 2026 Command Leadership Workshop | Passed | 0.0 | 4.00 |

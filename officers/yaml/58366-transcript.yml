@@ -75,6 +75,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/21/2026
+  course: OSH4341E
+  title: OSP - Use of Force Decision Making and Tactics
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 12/16/2026
   course: OSH0994E
   title: Central Region Leadership Summit

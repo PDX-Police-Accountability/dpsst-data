@@ -43,9 +43,13 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/15/2026 | SVP1789E | Firearms IST - Night Range | Passed | 0.0 | 4.00 |
 | 12/9/2026 | AVP2633E | Monthly Leadership Meeting | Passed | 0.0 | 1.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | SVP2231E | Search  Seizure SCOTUS Update | Passed | 0.0 | 1.00 |
+| 11/18/2026 | SVP2345E | Policy Review and Update | Passed | 0.0 | 2.00 |
+| 11/18/2026 | SVP2402E | Dam Safety, maintenance,  Emergency Response | Passed | 0.0 | 1.00 |
+| 11/18/2026 | SVP0818E | Tactical Med Training  Updates | Passed | 0.0 | 1.00 |
 | 10/30/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/28/2026 | SVP3561E | Oregon Government Ethics Law | Passed | 0.0 | 2.50 |
 | 10/21/2026 | SVP4411E | Defensive Tactics Refresher | Passed | 0.0 | 2.50 |

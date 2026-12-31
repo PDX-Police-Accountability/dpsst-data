@@ -41,6 +41,7 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/25/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/8/2026 | TDP4224E | Fall Low Light Firearms Qual and Training | Passed | 0.0 | 4.00 |
+| 10/31/2026 | TDP3868E | Yearly use of force policy review | Passed | 0.0 | 0.50 |
 | 10/22/2026 | TDP0142D | Pro Poenix CAD RMS LE Technology | Passed | 0.0 | 8.00 |
 | 10/22/2026 | TDP1202E | Pro Phoenix RMS/CAD end user training | Passed | 0.0 | 8.00 |
 | 9/17/2026 | RSS2573D | 2026 OHIA Major Crimes Conference | Passed | 0.0 | 20.00 |

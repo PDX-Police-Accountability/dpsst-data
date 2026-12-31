@@ -40,14 +40,17 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/22/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
+| 12/16/2026 | LOP0793E | West Metro - Monthly Motor Training December 2026 | Passed | 0.0 | 3.00 |
 | 12/7/2026 | GSP1384E | Airway Circulatory Training And Response | Passed | 0.0 | 2.00 |
 | 12/7/2026 | GSP4007E | Inclusion and Belonging | Passed | 0.0 | 3.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 11/18/2026 | LOP1956E | West Metro - Monthly Motor Training November 2026 | Passed | 0.0 | 8.00 |
 | 10/27/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/23/2026 | GSP1357E | SFST Refresher with Wet Lab | Instructed | 0.0 | 10.00 |
 | 10/23/2026 | GSP0693E | SFST Refresher with Wet Lab | Instructed | 0.0 | 10.00 |
 | 9/2/2026 | GSP1714D | Handgun In-service | Passed | 0.0 | 10.00 |
 | 8/31/2026 | GSP3564D | 2026 Ethics Training | Passed | 0.0 | 1.00 |
+| 8/19/2026 | LOP1353E | West Metro - Monthly Motor Training August 2026 | Passed | 0.0 | 8.00 |
 | 8/7/2026 | GSP4304D | Adult and Child CPR First Aid | Passed | 0.0 | 4.00 |
 | 7/20/2026 | GSP0602D | PVO In-service 2026 | Passed | 0.0 | 10.00 |
 | 7/14/2026 | PDP2294D | 2026 Traffic Portland International Raceway Track | Passed | 0.0 | 7.00 |
@@ -58,6 +61,7 @@
 | 5/21/2026 | REG0822D | Radar/Lidar Agency Practical | Instructed | 0.0 | 16.00 |
 | 5/11/2026 | GSP3788D | 2026 Deflection Center Updates | Passed | 0.0 | 0.25 |
 | 5/11/2026 | GSP3763D | HB 1516 and HB 4138 Training | Passed | 0.0 | 0.25 |
+| 4/15/2026 | LOP0209E | West Metro - Monthly Motor Training October 2026 | Passed | 0.0 | 8.00 |
 | 4/3/2026 | OSH3543C | 2026 OREGON DUII TASK FORCE TRAINING CONF. (DAY 2) | Passed | 0.0 | 7.00 |
 | 2/17/2026 | GSP0794C | 2026 Defensive Tactics In-service | Passed | 0.0 | 4.00 |
 | 1/31/2026 | GSP1974C | IBIS Fingerprint Scanner | Passed | 0.0 | 0.50 |

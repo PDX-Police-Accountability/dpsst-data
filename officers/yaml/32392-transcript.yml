@@ -62,6 +62,30 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/31/2026
+  course: TGP0878E
+  title: Blood Borne Pathogens
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 12/31/2026
+  course: TGP3396E
+  title: 'EOC: Continuity of Operations'
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 12/21/2026
+  course: TGP4370E
+  title: 2026 Mandatory Reporting Training
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
+- date: 12/17/2026
+  course: TGP3230E
+  title: Force on Force
+  status: Instructed
+  score: '0.0'
+  hours: '22.00'
 - date: 9/30/2026
   course: TGP1704D
   title: ORORCA ORC Conference
@@ -86,6 +110,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '8.00'
+- date: 8/1/2026
+  course: TGP4609E
+  title: 2026 Wildfire Smoke Safety
+  status: Passed
+  score: '0.0'
+  hours: '0.25'
+- date: 6/30/2026
+  course: TGP2409E
+  title: 2026 Force Response Legal Update
+  status: Passed
+  score: '0.0'
+  hours: '1.50'
 - date: 6/17/2026
   course: TGP0565E
   title: Axon Investigate Metrologist Certification
@@ -128,6 +164,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '6.00'
+- date: 4/13/2026
+  course: TGP3737E
+  title: 2026 Respectful Workplace
+  status: Passed
+  score: '0.0'
+  hours: '0.75'
 - date: 2/28/2026
   course: TGP1891C
   title: Axon Assistant Introduction

@@ -52,6 +52,7 @@
 | 10/28/2026 | PDP1917E | 2026-1 Taser Update | Passed | 0.0 | 2.25 |
 | 10/28/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 10/25/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 10/23/2026 | PDS2688E | Cultural Awareness and Diversity Overview | Passed | 0.0 | 1.00 |
 | 10/5/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 10/5/2026 | PDP2901E | Cybersecurity Awareness for City Employees | Passed | 0.0 | 0.50 |
 | 8/18/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |

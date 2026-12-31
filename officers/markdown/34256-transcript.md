@@ -66,6 +66,10 @@
 | 4/16/2026 | BVP1991C | April 2026 Control Tactics IST 041626 PM | Passed | 0.0 | 3.00 |
 | 3/17/2026 | BVP0380C | EVOC 031726PM | Passed | 0.0 | 3.00 |
 | 2/4/2026 | BVP2532C | Threat Discretion/UTM Range 020426AM | Passed | 0.0 | 3.00 |
+| 1/21/2026 | LOP0769E | West Metro - Monthly Motor Training June 2026 | Passed | 0.0 | 8.00 |
+| 1/21/2026 | LOP1178E | West Metro - Monthly Motor Training September 2026 | Passed | 0.0 | 8.00 |
+| 1/21/2026 | LOP0734E | West Metro - Monthly Motor Training July 2026 | Passed | 0.0 | 8.00 |
+| 1/21/2026 | LOP1353E | West Metro - Monthly Motor Training August 2026 | Passed | 0.0 | 8.00 |
 | 1/16/2026 | BVP2660C | Bloodborne Pathogens | Passed | 0.0 | 1.00 |
 | 1/5/2026 | BVP0853C | First Aid/CPR 010526 PM | Passed | 0.0 | 3.00 |
 | 12/31/2025 | BVP1982C | Bloodborne Pathogens | Passed | 0.0 | 1.00 |

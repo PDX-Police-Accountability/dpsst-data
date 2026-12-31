@@ -45,6 +45,7 @@
 | 10/19/2026 | PDS3443E | Less Lethal | Passed | 0.0 | 2.00 |
 | 10/15/2026 | PDS3958E | Leadership | Passed | 0.0 | 0.50 |
 | 9/3/2026 | PDS2099D | Glock Armorer Course | Passed | 0.0 | 8.00 |
+| 7/23/2026 | PDS2688E | Cultural Awareness and Diversity Overview | Passed | 0.0 | 1.00 |
 | 5/7/2026 | PDS0392E | Active Threat | Passed | 0.0 | 1.00 |
 | 4/28/2026 | PDS3030D | Spring Range AIT | Passed | 0.0 | 8.00 |
 | 4/9/2026 | PDS0931D | ConSim | Passed | 0.0 | 4.00 |

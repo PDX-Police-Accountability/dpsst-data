@@ -48,6 +48,10 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/28/2026 | STS0956E | Foundations in Ethics for Law Enforcement | Passed | 0.0 | 1.00 |
+| 12/22/2026 | STS0110E | Firearms Tactics | Passed | 0.0 | 1.00 |
+| 12/22/2026 | STS1104E | Use of Force | Passed | 0.0 | 2.00 |
+| 12/9/2026 | OSA2868E | Police Resiliency  Critical Incident Mindset | Passed | 0.0 | 3.50 |
 | 12/8/2026 | OSA0140E | Guide Dogs of the Desert | Passed | 0.0 | 1.75 |
 | 12/8/2026 | OSA0436E | FBI IGG Program Overview Training | Passed | 0.0 | 1.50 |
 | 12/7/2026 | OSA1140E | Self Management and Clear Communication | Passed | 0.0 | 1.00 |

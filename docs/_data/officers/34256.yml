@@ -239,6 +239,30 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '3.00'
+- date: 1/21/2026
+  course: LOP0769E
+  title: West Metro - Monthly Motor Training June 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
+- date: 1/21/2026
+  course: LOP1178E
+  title: West Metro - Monthly Motor Training September 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
+- date: 1/21/2026
+  course: LOP0734E
+  title: West Metro - Monthly Motor Training July 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
+- date: 1/21/2026
+  course: LOP1353E
+  title: West Metro - Monthly Motor Training August 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 1/16/2026
   course: BVP2660C
   title: Bloodborne Pathogens

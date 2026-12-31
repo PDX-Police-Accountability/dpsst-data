@@ -98,6 +98,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 9/18/2026
+  course: PDS2688E
+  title: Cultural Awareness and Diversity Overview
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 5/9/2026
   course: PDS4443D
   title: Emergency Fire and Life Safety Drill

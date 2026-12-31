@@ -45,6 +45,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/17/2026 | GLP1474E | Q4 - Low Light Range | Passed | 0.0 | 3.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/14/2026 | GLP2923E | Bagpiping - Pipe Band Fundamentals | Instructed | 0.0 | 8.00 |
 | 10/27/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
@@ -52,9 +53,11 @@
 | 8/29/2026 | GLP2868D | Airway Circulatory Anatomy and Physiology | Passed | 0.0 | 2.00 |
 | 6/29/2026 | GLP0414D | Basic Patrol Rifle Course and Qual | Passed | 0.0 | 5.00 |
 | 6/25/2026 | GLP1023D | Q2 Firearms Training | Passed | 0.0 | 3.00 |
+| 6/25/2026 | GLP2621E | Q2 - Active Shooter | Passed | 0.0 | 3.00 |
 | 6/1/2026 | GLP1378D | Implicit Bias | Passed | 0.0 | 1.00 |
 | 6/1/2026 | GLP2911D | Implicit Bias | Passed | 0.0 | 1.00 |
 | 4/9/2026 | GLP0297D | First Aid/ Adult and Child CPR | Passed | 0.0 | 3.00 |
+| 3/24/2026 | GLP3537E | Q1 2026 - Reactive Fire | Passed | 0.0 | 4.00 |
 | 3/10/2026 | GLP1097D | Ethics | Passed | 0.0 | 1.00 |
 | 3/9/2026 | LOP0761C | EVOC with Use of Force Scenarios | Passed | 0.0 | 9.00 |
 | 12/3/2025 | GLP0613C | Defensive Tactics Winter 2025 | Passed | 0.0 | 2.00 |

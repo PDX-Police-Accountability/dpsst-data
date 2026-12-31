@@ -153,6 +153,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.15'
+- date: 8/19/2026
+  course: LOP1353E
+  title: West Metro - Monthly Motor Training August 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 8/7/2026
   course: OCP2936D
   title: Pursuit Management
@@ -369,6 +375,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 1/21/2026
+  course: LOP0769E
+  title: West Metro - Monthly Motor Training June 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
+- date: 1/21/2026
+  course: LOP0734E
+  title: West Metro - Monthly Motor Training July 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 1/14/2026
   course: OCP1082C
   title: Emotional Activation

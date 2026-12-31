@@ -68,6 +68,12 @@ training_records:
   status: Instructed
   score: '0.0'
   hours: '4.00'
+- date: 12/15/2026
+  course: REG4301E
+  title: Active Threat
+  status: Instructed
+  score: '0.0'
+  hours: '8.00'
 - date: 12/10/2026
   course: OSH2222E
   title: DT2/ TASER

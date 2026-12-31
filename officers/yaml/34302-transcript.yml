@@ -75,6 +75,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 12/16/2026
+  course: LOP0793E
+  title: West Metro - Monthly Motor Training December 2026
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 12/7/2026
   course: GSP1384E
   title: Airway Circulatory Training And Response
@@ -93,6 +99,12 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/18/2026
+  course: LOP1956E
+  title: West Metro - Monthly Motor Training November 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 10/27/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met
@@ -123,6 +135,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 8/19/2026
+  course: LOP1353E
+  title: West Metro - Monthly Motor Training August 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 8/7/2026
   course: GSP4304D
   title: Adult and Child CPR First Aid
@@ -183,6 +201,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 4/15/2026
+  course: LOP0209E
+  title: West Metro - Monthly Motor Training October 2026
+  status: Passed
+  score: '0.0'
+  hours: '8.00'
 - date: 4/3/2026
   course: OSH3543C
   title: 2026 OREGON DUII TASK FORCE TRAINING CONF. (DAY 2)

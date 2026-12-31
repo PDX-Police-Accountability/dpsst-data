@@ -96,6 +96,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/15/2026
+  course: SVP1789E
+  title: Firearms IST - Night Range
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 12/9/2026
   course: AVP2633E
   title: Monthly Leadership Meeting
@@ -111,6 +117,24 @@ training_records:
 - date: 11/18/2026
   course: SVP2231E
   title: Search  Seizure SCOTUS Update
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/18/2026
+  course: SVP2345E
+  title: Policy Review and Update
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 11/18/2026
+  course: SVP2402E
+  title: Dam Safety, maintenance,  Emergency Response
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/18/2026
+  course: SVP0818E
+  title: Tactical Med Training  Updates
   status: Passed
   score: '0.0'
   hours: '1.00'

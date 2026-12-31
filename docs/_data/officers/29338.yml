@@ -92,12 +92,24 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 7/2/2026
+  course: PDS3963E
+  title: Emergency Management
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 7/1/2026
   course: PDS2063E
   title: ACAP Training
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 7/1/2026
+  course: PDS2399E
+  title: Bloodborne Pathogens
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 6/17/2026
   course: PDS1974D
   title: Firearms

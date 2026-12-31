@@ -40,6 +40,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/18/2026 | LOP3961E | Conflict Simulation Training | Passed | 0.0 | 1.50 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/4/2026 | LOP4059E | First Aid | Passed | 0.0 | 2.00 |
 | 10/7/2026 | LOP2378D | Taser 10 Recertification Training | Passed | 0.0 | 4.00 |

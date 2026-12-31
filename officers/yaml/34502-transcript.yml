@@ -86,6 +86,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 10/28/2026
+  course: PDP1470E
+  title: 'OSP Crime lab: Aggressive handling DNA collection'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 10/16/2026
   course: PDP4203E
   title: 2026-3 Range Qualification Primary Firearm

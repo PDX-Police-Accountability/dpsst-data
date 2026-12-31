@@ -17716,6 +17716,7 @@ dpsst_identifier	date	course	title	status	score	hours
 22140	6/29/1989	899231	OREGON'S CRIMINAL JUSTICE INFO. SYSTEM	Passed	0.0	8.00
 22140	5/25/1989	899164	LEDS WORKSHOP	Passed	0.0	16.00
 22140	12/31/1988	889056	LEDS MANUAL - GENERAL LEVEL	Passed	0.0	36.00
+22178	12/17/2026	GLP1474E	Q4 - Low Light Range	Passed	0.0	3.00
 22178	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 22178	11/14/2026	GLP2923E	Bagpiping - Pipe Band Fundamentals	Instructed	0.0	8.00
 22178	10/27/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
@@ -17723,9 +17724,11 @@ dpsst_identifier	date	course	title	status	score	hours
 22178	8/29/2026	GLP2868D	Airway Circulatory Anatomy and Physiology	Passed	0.0	2.00
 22178	6/29/2026	GLP0414D	Basic Patrol Rifle Course and Qual	Passed	0.0	5.00
 22178	6/25/2026	GLP1023D	Q2 Firearms Training	Passed	0.0	3.00
+22178	6/25/2026	GLP2621E	Q2 - Active Shooter	Passed	0.0	3.00
 22178	6/1/2026	GLP1378D	Implicit Bias	Passed	0.0	1.00
 22178	6/1/2026	GLP2911D	Implicit Bias	Passed	0.0	1.00
 22178	4/9/2026	GLP0297D	First Aid/ Adult and Child CPR	Passed	0.0	3.00
+22178	3/24/2026	GLP3537E	Q1 2026 - Reactive Fire	Passed	0.0	4.00
 22178	3/10/2026	GLP1097D	Ethics	Passed	0.0	1.00
 22178	3/9/2026	LOP0761C	EVOC with Use of Force Scenarios	Passed	0.0	9.00
 22178	12/3/2025	GLP0613C	Defensive Tactics Winter 2025	Passed	0.0	2.00
@@ -28829,6 +28832,7 @@ dpsst_identifier	date	course	title	status	score	hours
 23726	12/9/2026	PPP3847E	POP Safety Program Overview	Passed	0.0	2.00
 23726	11/20/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 23726	11/20/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+23726	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 23726	9/16/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 23726	8/5/2026	PDP2130D	2026 Lead Exposure Screening	Passed	0.0	1.00
 23726	8/5/2026	PDP1796D	2026 Lead Screening Consent Form	Passed	0.0	0.25
@@ -42038,6 +42042,7 @@ dpsst_identifier	date	course	title	status	score	hours
 25264	8/17/2026	PDS2822E	Firearms	Instructed	0.0	4.00
 25264	8/12/2026	PDS2822E	Firearms	Instructed	0.0	4.00
 25264	8/11/2026	PDS3431E	Implicit Bias	Passed	0.0	2.00
+25264	8/11/2026	PDS3963E	Emergency Management	Passed	0.0	0.50
 25264	8/5/2026	PDS2774E	Springfield Saint Armorer Course	Passed	0.0	8.00
 25264	8/4/2026	PDS3692E	Taser 7	Passed	0.0	2.00
 25264	8/3/2026	PDS2822E	Firearms	Instructed	0.0	4.00
@@ -58294,6 +58299,7 @@ dpsst_identifier	date	course	title	status	score	hours
 27292	8/13/2026	PDS3493D	Summer 2026 Sgt. Training	Passed	0.0	4.00
 27292	7/28/2026	PDS4128D	July 2026 Crisis Negotiations Team Training	Passed	0.0	16.00
 27292	7/24/2026	PDS4213D	Fire Safety Training	Passed	0.0	0.75
+27292	7/22/2026	PDS2688E	Cultural Awareness and Diversity Overview	Passed	0.0	1.00
 27292	6/2/2026	PDS0931D	ConSim	Passed	0.0	4.00
 27292	6/2/2026	PDS1362D	Use of Force Reports	Passed	0.0	4.00
 27292	6/1/2026	PDS3728D	Medications for Addiction Treatment	Passed	0.0	0.50
@@ -65916,6 +65922,7 @@ dpsst_identifier	date	course	title	status	score	hours
 28038	11/17/2026	PDS3431E	Implicit Bias	Passed	0.0	2.00
 28038	11/4/2026	PDS1642E	Patrol Tactics	Passed	0.0	4.00
 28038	10/13/2026	PDS2886E	Range	Passed	0.0	2.00
+28038	9/4/2026	PDS3963E	Emergency Management	Passed	0.0	0.50
 28038	8/7/2026	PDS2822E	Firearms	Passed	0.0	4.00
 28038	7/27/2026	PDS1195E	Less Lethal	Passed	0.0	1.00
 28038	6/11/2026	PDS1974D	Firearms	Passed	0.0	4.00
@@ -94048,7 +94055,9 @@ dpsst_identifier	date	course	title	status	score	hours
 29332	5/9/1994	94K168	LEDS GENERAL TRAINING GUIDE	Passed	0.0	36.00
 29338	11/2/2026	PDS1642E	Patrol Tactics	Passed	0.0	4.00
 29338	7/31/2026	PDS1195E	Less Lethal	Passed	0.0	1.00
+29338	7/2/2026	PDS3963E	Emergency Management	Passed	0.0	0.50
 29338	7/1/2026	PDS2063E	ACAP Training	Passed	0.0	2.00
+29338	7/1/2026	PDS2399E	Bloodborne Pathogens	Passed	0.0	1.00
 29338	6/17/2026	PDS1974D	Firearms	Passed	0.0	4.00
 29338	5/17/2026	GSP0362C	UAS Ground School	Passed	0.0	30.00
 29338	4/14/2026	PDS4219D	Range	Passed	0.0	2.00
@@ -110826,9 +110835,13 @@ dpsst_identifier	date	course	title	status	score	hours
 29981	12/12/1994	94U001	Approved In-State Training	Passed	0.0	8.00
 29981	12/9/1994	94G189	BASIC POLICE CLASS #189	Passed	0.0	320.00
 29981	11/21/1994	94U001	Approved In-State Training	Passed	0.0	12.00
+29982	12/15/2026	SVP1789E	Firearms IST - Night Range	Passed	0.0	4.00
 29982	12/9/2026	AVP2633E	Monthly Leadership Meeting	Passed	0.0	1.00
 29982	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 29982	11/18/2026	SVP2231E	Search  Seizure SCOTUS Update	Passed	0.0	1.00
+29982	11/18/2026	SVP2345E	Policy Review and Update	Passed	0.0	2.00
+29982	11/18/2026	SVP2402E	Dam Safety, maintenance,  Emergency Response	Passed	0.0	1.00
+29982	11/18/2026	SVP0818E	Tactical Med Training  Updates	Passed	0.0	1.00
 29982	10/30/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 29982	10/28/2026	SVP3561E	Oregon Government Ethics Law	Passed	0.0	2.50
 29982	10/21/2026	SVP4411E	Defensive Tactics Refresher	Passed	0.0	2.50
@@ -120710,6 +120723,7 @@ dpsst_identifier	date	course	title	status	score	hours
 30659	10/29/2026	PDS1425E	OC Training	Passed	0.0	1.00
 30659	10/29/2026	PDS4374E	Taser	Passed	0.0	1.00
 30659	10/28/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
+30659	9/18/2026	PDS2688E	Cultural Awareness and Diversity Overview	Passed	0.0	1.00
 30659	5/9/2026	PDS4443D	Emergency Fire and Life Safety Drill	Passed	0.0	0.50
 30659	5/9/2026	PDS2153E	Emergency Drill	Passed	0.0	0.50
 30659	4/10/2026	PDS0931D	ConSim	Passed	0.0	4.00
@@ -135827,6 +135841,8 @@ dpsst_identifier	date	course	title	status	score	hours
 31943	5/17/1996	95U001	Approved In-State Training	Passed	0.0	24.00
 31943	5/6/1996	96U001	Approved In-State Training	Passed	0.0	6.00
 31951	11/4/2026	VND3214E	Case Study of Chris Lovrien Murders	Instructed	0.0	4.00
+31951	10/29/2026	SAG0121E	5th Annual OCCIA Conference	Passed	0.0	4.00
+31951	10/28/2026	SAG0355E	5th Annual OCCIA Conference	Passed	0.0	8.00
 31951	10/20/2026	SAG2819E	Firearms - Night Range	Passed	0.0	0.00
 31951	9/17/2026	RSS2573D	2026 OHIA Major Crimes Conference	Passed	0.0	12.00
 31951	2/5/2026	SAG0567E	Oregon TITAN Fusion Center ACISS	Passed	0.0	2.00
@@ -137280,6 +137296,7 @@ dpsst_identifier	date	course	title	status	score	hours
 32024	11/10/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
 32024	11/10/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.50
 32024	11/3/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+32024	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 32024	10/7/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 32024	9/10/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 32024	9/10/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
@@ -139421,9 +139438,14 @@ dpsst_identifier	date	course	title	status	score	hours
 32026	3/7/1996	96X030	IMPLIED CONSENT/INTOX. 5000	Passed	0.0	4.00
 32026	12/31/1995	95U001	Approved In-State Training	Passed	0.0	2.00
 32069	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
+32069	12/7/2026	REG0578E	Ground Control	Passed	0.0	1.00
 32069	11/18/2026	SDP0052E	Ethics and Ethical use of AI in law enforcement	Passed	0.0	1.00
 32069	11/18/2026	SDP2458E	Adult and Pediatric First Aid/CPR/AED	Passed	0.0	6.00
+32069	11/16/2026	REG4350E	Ground Control	Passed	0.0	1.00
+32069	11/9/2026	REG1048E	Ground Control	Passed	0.0	1.00
 32069	11/4/2026	SDP0581E	Handgun Range Day	Instructed	0.0	4.00
+32069	11/2/2026	REG3171E	Ground Control	Passed	0.0	1.00
+32069	10/26/2026	REG3517E	Ground Control	Passed	0.0	1.00
 32069	10/19/2026	REG1562D	Ground Control	Passed	0.0	1.00
 32069	9/23/2026	KCP0936D	Pistol Mounted Optics Instructor Course	Passed	0.0	16.00
 32069	9/14/2026	REG4184D	Ground Control	Passed	0.0	1.00
@@ -147010,8 +147032,14 @@ dpsst_identifier	date	course	title	status	score	hours
 32387	1/27/1998	97P318	OHSA RECERTIFICATION	Passed	0.0	4.00
 32387	12/9/1996	96U001	Approved In-State Training	Passed	0.0	4.00
 32387	5/30/1996	96P163	1996 RESERVE OFFICERS ACADEMY	Passed	0.0	345.00
+32388	12/11/2026	GSP0732E	SWAT Sniper Range	Instructed	0.0	10.00
+32388	12/10/2026	GSP0941E	SWAT Training	""	0.0	10.00
+32388	12/9/2026	GSP3381E	SWAT Training	Passed	0.0	10.00
 32388	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 32388	11/18/2026	GSP2182E	When a Structure Catches Fire Webinar	Passed	0.0	1.00
+32388	11/13/2026	GSP0019E	SWAT Sniper Range	Instructed	0.0	10.00
+32388	11/12/2026	GSP3770E	0	Passed	0.0	10.00
+32388	11/11/2026	GSP0804E	Recoil Management and Transitions	Passed	0.0	10.00
 32388	10/27/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 32388	10/16/2026	GSP3053E	Sniper Training	Passed	0.0	10.00
 32388	10/15/2026	GSP1379E	SWAT Training - Warrant Contingencies	Passed	0.0	10.00
@@ -148744,10 +148772,16 @@ dpsst_identifier	date	course	title	status	score	hours
 32391	12/9/1996	96U001	Approved In-State Training	Passed	0.0	6.00
 32391	8/26/1996	96U001	Approved In-State Training	Passed	0.0	1.00
 32391	5/30/1996	96P163	1996 RESERVE OFFICERS ACADEMY	Passed	0.0	345.00
+32392	12/31/2026	TGP0878E	Blood Borne Pathogens	Passed	0.0	1.00
+32392	12/31/2026	TGP3396E	EOC: Continuity of Operations	Passed	0.0	0.25
+32392	12/21/2026	TGP4370E	2026 Mandatory Reporting Training	Passed	0.0	0.75
+32392	12/17/2026	TGP3230E	Force on Force	Instructed	0.0	22.00
 32392	9/30/2026	TGP1704D	ORORCA ORC Conference	Passed	0.0	12.00
 32392	8/21/2026	TGP0746D	National LE  Corporate Crimes Convention	Passed	0.0	28.00
 32392	8/21/2026	TGP3835D	Covert Surveillance Training	Passed	0.0	18.00
 32392	8/12/2026	TGP4151E	Hidden Homicide: Staged Crime Scenes	Passed	0.0	8.00
+32392	8/1/2026	TGP4609E	2026 Wildfire Smoke Safety	Passed	0.0	0.25
+32392	6/30/2026	TGP2409E	2026 Force Response Legal Update	Passed	0.0	1.50
 32392	6/17/2026	TGP0565E	Axon Investigate Metrologist Certification	Passed	0.0	8.00
 32392	5/31/2026	TGP4328D	2026 EOC/COOP Training	Passed	0.0	0.25
 32392	5/29/2026	TGP2515D	Handgun	Passed	0.0	4.00
@@ -148755,6 +148789,7 @@ dpsst_identifier	date	course	title	status	score	hours
 32392	5/15/2026	TGP1041C	Motor Training	Instructed	0.0	40.00
 32392	4/30/2026	VND4605D	Oregon Child Abuse and Human Trafficking Summit	Passed	0.0	6.00
 32392	4/29/2026	VND4605D	Oregon Child Abuse and Human Trafficking Summit	Passed	0.0	6.00
+32392	4/13/2026	TGP3737E	2026 Respectful Workplace	Passed	0.0	0.75
 32392	2/28/2026	TGP1891C	Axon Assistant Introduction	Passed	0.0	0.50
 32392	2/26/2026	TGP1124C	Axon Investigate Operator and Examiner Training	Passed	0.0	16.00
 32392	2/16/2026	TGP3339C	First Aid and CPR	Passed	0.0	0.50
@@ -158584,6 +158619,7 @@ dpsst_identifier	date	course	title	status	score	hours
 32940	12/6/1996	96G206	BASIC POLICE CLASS NO. 206	Passed	0.0	320.00
 32940	12/3/1996	96X061	MEDIC FIRST AID	Passed	0.0	8.00
 32940	11/14/1996	96X030	IMPLIED CONSENT/INTOX. 5000	Passed	0.0	4.00
+32992	12/16/2026	BBP1698E	Tactical training/Pistol and Rifle qualification	Passed	0.0	6.00
 32992	12/12/2026	BBP2941E	Taser 10 Emergy Weapon	Passed	0.0	8.00
 32992	10/28/2026	BBP3877E	Tactical training/Pistol and Rifle qualification	Passed	0.0	6.00
 32992	10/23/2026	REG3899E	RADAR-LIDAR Agency Practical	Passed	0.0	16.00
@@ -169080,6 +169116,10 @@ dpsst_identifier	date	course	title	status	score	hours
 34256	4/16/2026	BVP1991C	April 2026 Control Tactics IST 041626 PM	Passed	0.0	3.00
 34256	3/17/2026	BVP0380C	EVOC 031726PM	Passed	0.0	3.00
 34256	2/4/2026	BVP2532C	Threat Discretion/UTM Range 020426AM	Passed	0.0	3.00
+34256	1/21/2026	LOP0769E	West Metro - Monthly Motor Training June 2026	Passed	0.0	8.00
+34256	1/21/2026	LOP1178E	West Metro - Monthly Motor Training September 2026	Passed	0.0	8.00
+34256	1/21/2026	LOP0734E	West Metro - Monthly Motor Training July 2026	Passed	0.0	8.00
+34256	1/21/2026	LOP1353E	West Metro - Monthly Motor Training August 2026	Passed	0.0	8.00
 34256	1/16/2026	BVP2660C	Bloodborne Pathogens	Passed	0.0	1.00
 34256	1/5/2026	BVP0853C	First Aid/CPR 010526 PM	Passed	0.0	3.00
 34256	12/31/2025	BVP1982C	Bloodborne Pathogens	Passed	0.0	1.00
@@ -170130,14 +170170,17 @@ dpsst_identifier	date	course	title	status	score	hours
 34301	5/5/2000	00B002	DPSST Basic Corrections	Passed	0.0	200.00
 34301	4/6/2000	99P294	FATS TRAINING	Passed	0.0	1.00
 34302	12/22/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
+34302	12/16/2026	LOP0793E	West Metro - Monthly Motor Training December 2026	Passed	0.0	3.00
 34302	12/7/2026	GSP1384E	Airway Circulatory Training And Response	Passed	0.0	2.00
 34302	12/7/2026	GSP4007E	Inclusion and Belonging	Passed	0.0	3.00
 34302	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
+34302	11/18/2026	LOP1956E	West Metro - Monthly Motor Training November 2026	Passed	0.0	8.00
 34302	10/27/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 34302	10/23/2026	GSP1357E	SFST Refresher with Wet Lab	Instructed	0.0	10.00
 34302	10/23/2026	GSP0693E	SFST Refresher with Wet Lab	Instructed	0.0	10.00
 34302	9/2/2026	GSP1714D	Handgun In-service	Passed	0.0	10.00
 34302	8/31/2026	GSP3564D	2026 Ethics Training	Passed	0.0	1.00
+34302	8/19/2026	LOP1353E	West Metro - Monthly Motor Training August 2026	Passed	0.0	8.00
 34302	8/7/2026	GSP4304D	Adult and Child CPR First Aid	Passed	0.0	4.00
 34302	7/20/2026	GSP0602D	PVO In-service 2026	Passed	0.0	10.00
 34302	7/14/2026	PDP2294D	2026 Traffic Portland International Raceway Track	Passed	0.0	7.00
@@ -170148,6 +170191,7 @@ dpsst_identifier	date	course	title	status	score	hours
 34302	5/21/2026	REG0822D	Radar/Lidar Agency Practical	Instructed	0.0	16.00
 34302	5/11/2026	GSP3788D	2026 Deflection Center Updates	Passed	0.0	0.25
 34302	5/11/2026	GSP3763D	HB 1516 and HB 4138 Training	Passed	0.0	0.25
+34302	4/15/2026	LOP0209E	West Metro - Monthly Motor Training October 2026	Passed	0.0	8.00
 34302	4/3/2026	OSH3543C	2026 OREGON DUII TASK FORCE TRAINING CONF. (DAY 2)	Passed	0.0	7.00
 34302	2/17/2026	GSP0794C	2026 Defensive Tactics In-service	Passed	0.0	4.00
 34302	1/31/2026	GSP1974C	IBIS Fingerprint Scanner	Passed	0.0	0.50
@@ -174167,6 +174211,10 @@ dpsst_identifier	date	course	title	status	score	hours
 34368	6/3/1999	99P294	FATS TRAINING	Passed	0.0	1.00
 34368	6/1/1999	99P294	FATS TRAINING	Passed	0.0	1.00
 34368	4/28/1999	99P352	CHILD ABUSE TRAINING	Passed	0.0	7.00
+34375	12/28/2026	STS0956E	Foundations in Ethics for Law Enforcement	Passed	0.0	1.00
+34375	12/22/2026	STS0110E	Firearms Tactics	Passed	0.0	1.00
+34375	12/22/2026	STS1104E	Use of Force	Passed	0.0	2.00
+34375	12/9/2026	OSA2868E	Police Resiliency  Critical Incident Mindset	Passed	0.0	3.50
 34375	12/8/2026	OSA0140E	Guide Dogs of the Desert	Passed	0.0	1.75
 34375	12/8/2026	OSA0436E	FBI IGG Program Overview Training	Passed	0.0	1.50
 34375	12/7/2026	OSA1140E	Self Management and Clear Communication	Passed	0.0	1.00
@@ -179271,6 +179319,7 @@ dpsst_identifier	date	course	title	status	score	hours
 34502	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 34502	12/1/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 34502	10/28/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+34502	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 34502	10/16/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 34502	9/15/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 34502	9/10/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
@@ -182830,6 +182879,7 @@ dpsst_identifier	date	course	title	status	score	hours
 34586	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 34586	11/10/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 34586	11/4/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+34586	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 34586	9/15/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 34586	9/3/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 34586	9/3/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
@@ -189608,6 +189658,7 @@ dpsst_identifier	date	course	title	status	score	hours
 34790	12/18/1997	97U001	Approved In-State Training	Passed	0.0	6.00
 34790	10/18/1997	97U001	Approved In-State Training	Passed	0.0	8.00
 34792	12/21/2027	REQSUPV	REQUIRED TRAINING:  Supervision	Required	0.0	0.00
+34792	12/22/2026	TAP0649E	Firerarms Qualification	Passed	0.0	2.00
 34792	11/25/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 34792	11/18/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 34792	11/11/2026	PDP1068E	2026-3 Advanced Academy Control Tactics	Passed	0.0	54.50
@@ -193549,19 +193600,29 @@ dpsst_identifier	date	course	title	status	score	hours
 35127	3/25/1998	98U001	Approved In-State Training	Passed	0.0	18.00
 35127	3/20/1998	98B001	DPSST Basic Police	Passed	0.0	320.00
 35127	2/26/1998	98P082	IMPLIED CONSENT/INTOXILYZER 5000	Passed	0.0	4.00
+35146	12/15/2026	GPN2936E	Firearms/Use of Force	Passed	0.0	4.00
+35146	12/11/2026	GPN2789E	Firearms/Use of Force	Passed	0.0	4.00
+35146	12/9/2026	GPN1037E	Taser 10	Instructed	0.0	4.00
+35146	12/9/2026	GPN3701E	Taser 10	Instructed	0.0	0.50
+35146	12/8/2026	GPN0683E	Taser 10	Instructed	0.0	4.00
+35146	12/8/2026	GPN2984E	Taser 10	Instructed	0.0	0.50
 35146	12/3/2026	GPN2776E	ALERRT Room Entry	Passed	0.0	1.00
 35146	11/25/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 35146	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 35146	11/18/2026	ENT1372E	Active Assailant - Region 5 - Monk  Krantz	Passed	0.0	4.00
 35146	11/9/2026	GPN2790E	LSCMI Refresher	Passed	0.0	3.00
+35146	11/4/2026	GPN1161E	Firearms/Use of Force	Passed	0.0	4.00
+35146	11/4/2026	GPN0411E	Firearms/Use of Force	Instructed	0.0	4.00
 35146	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
 35146	10/27/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 35146	10/22/2026	GPN4300D	Case Management Trainning Dashboard OSP 2	Passed	0.0	2.00
+35146	10/20/2026	GPN2438E	Defensive Tactics	Instructed	0.0	5.00
 35146	9/28/2026	GPN3531D	Tactical First Aid	Passed	0.0	1.00
 35146	9/28/2026	GPN2407D	Rifle IDC	Passed	0.0	3.50
 35146	9/1/2026	CPP3172D	Glock Armorer	Passed	0.0	8.00
 35146	8/20/2026	GPN0475D	Firearms/Use of Force	Instructed	0.0	8.00
 35146	8/6/2026	GPN2794D	Alison Ethics in Law Enforcement	Passed	0.0	1.00
+35146	8/6/2026	GPN2198E	Alison Ethics in Law Enforcement	Passed	0.0	1.00
 35146	7/29/2026	TRN2687D	Dashboards  Reports Training	Passed	0.0	1.00
 35146	7/28/2026	GPN2995D	Secondary Trauma  Resiliency	Passed	0.0	2.00
 35146	6/3/2026	GPN3733D	Con Sims	Passed	0.0	3.00
@@ -202122,6 +202183,7 @@ dpsst_identifier	date	course	title	status	score	hours
 35816	9/11/1998	98U001	Approved In-State Training	Passed	0.0	24.00
 35816	9/3/1998	98B012	BP-SFST  DRUGS THAT IMPAIR DRIVING	Passed	0.0	24.00
 35816	8/31/1998	98P082	IMPLIED CONSENT/INTOXILYZER 5000	Passed	0.0	4.00
+35818	12/10/2026	GLP1474E	Q4 - Low Light Range	Passed	0.0	3.00
 35818	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 35818	10/27/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 35818	8/29/2026	GLP2868D	Airway Circulatory Anatomy and Physiology	Passed	0.0	2.00
@@ -202129,9 +202191,11 @@ dpsst_identifier	date	course	title	status	score	hours
 35818	7/9/2026	GLP2888D	Firearms Qualification - Glock 47	Passed	0.0	1.00
 35818	6/29/2026	GLP0414D	Basic Patrol Rifle Course and Qual	Passed	0.0	5.00
 35818	6/25/2026	GLP2184D	Q2 Firearms Training	Passed	0.0	3.00
+35818	6/25/2026	GLP2621E	Q2 - Active Shooter	Passed	0.0	3.00
 35818	6/1/2026	GLP1378D	Implicit Bias	Passed	0.0	1.00
 35818	6/1/2026	GLP2911D	Implicit Bias	Passed	0.0	1.00
 35818	4/9/2026	GLP0297D	First Aid/ Adult and Child CPR	Passed	0.0	3.00
+35818	3/13/2026	GLP3537E	Q1 2026 - Reactive Fire	Passed	0.0	4.00
 35818	3/10/2026	GLP1097D	Ethics	Passed	0.0	1.00
 35818	3/9/2026	LOP0761C	EVOC with Use of Force Scenarios	Passed	0.0	9.00
 35818	2/4/2026	36279C	Oregon Sanctuary Promise	Passed	0.0	0.50
@@ -211352,6 +211416,7 @@ dpsst_identifier	date	course	title	status	score	hours
 36242	11/13/1998	98B014	DPSST Basic Police	Passed	0.0	376.00
 36242	10/19/1998	98P082	IMPLIED CONSENT/INTOXILYZER 5000	Passed	0.0	4.00
 36242	10/15/1998	98B012	BP-SFST  DRUGS THAT IMPAIR DRIVING	Passed	0.0	24.00
+36243	12/16/2026	LOP0793E	West Metro - Monthly Motor Training December 2026	Passed	0.0	3.00
 36243	12/5/2026	HBS0349E	InService Session #2 Firearms	Passed	0.0	4.50
 36243	12/5/2026	HBS3859E	InService Session #2 EVO	Passed	0.0	4.50
 36243	12/1/2026	HBS4476E	Virtual - Implicit Bias	Passed	0.0	1.00
@@ -211363,14 +211428,18 @@ dpsst_identifier	date	course	title	status	score	hours
 36243	12/1/2026	HBS2528E	Virtual - Ethics in Law Enforcement	Passed	0.0	0.05
 36243	11/25/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 36243	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
+36243	11/18/2026	LOP1956E	West Metro - Monthly Motor Training November 2026	Passed	0.0	8.00
 36243	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
 36243	10/30/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 36243	10/20/2026	HBS0341D	IMT Training - Tactical Combat Casualty Care	Passed	0.0	5.00
 36243	10/7/2026	HBS1219E	SFST Refresher	Passed	0.0	3.50
 36243	10/7/2026	HBS2716E	Sharp Performance Champion Info Session	Passed	0.0	1.00
 36243	9/21/2026	LOP0802E	West Metro-Fall 2026 Motor School 09/21-10/02	Instructed	0.0	40.00
+36243	9/16/2026	LOP1178E	West Metro - Monthly Motor Training September 2026	Passed	0.0	8.00
+36243	8/19/2026	LOP1353E	West Metro - Monthly Motor Training August 2026	Passed	0.0	8.00
 36243	7/31/2026	HBS2399D	LEDs Recertification	Passed	0.0	2.00
 36243	7/28/2026	EGP0601D	Police Motorcade Training	Passed	0.0	6.00
+36243	7/15/2026	LOP0734E	West Metro - Monthly Motor Training July 2026	Passed	0.0	8.00
 36243	7/14/2026	PDP2294D	2026 Traffic Portland International Raceway Track	Passed	0.0	7.00
 36243	7/1/2026	HBS2880D	Virtual - ACAP	Passed	0.0	2.00
 36243	7/1/2026	HBS1116D	Virtual - A Blueprint for Financial Well	Passed	0.0	0.50
@@ -211382,6 +211451,7 @@ dpsst_identifier	date	course	title	status	score	hours
 36243	7/1/2026	HBS1627D	Virtual Cultural Awareness Diversity	Passed	0.0	1.00
 36243	7/1/2026	HBS4439D	Virtual - CIT - Crisis Response	Passed	0.0	1.00
 36243	6/30/2026	HBS3752E	IMT Training	Passed	0.0	6.50
+36243	6/17/2026	LOP0769E	West Metro - Monthly Motor Training June 2026	Passed	0.0	8.00
 36243	5/19/2026	LOP3035E	West Metro, NAMOA Training Conf. (3 days, 24hrs)	Passed	0.0	24.00
 36243	4/30/2026	HBS0920C	IMT - Tactical Operations Center Level I	Passed	0.0	2.00
 36243	4/30/2026	HBS3555C	IMT Training	Passed	0.0	5.00
@@ -211395,6 +211465,7 @@ dpsst_identifier	date	course	title	status	score	hours
 36243	2/1/2026	HBS3954C	Rifle Updates	Passed	0.0	10.00
 36243	1/22/2026	VND4455C	NW Peer Support Conference - Responder Life	Passed	0.0	16.00
 36243	1/21/2026	LOP4386E	West Metro - Monthly Motor Training April 2026	Passed	0.0	8.00
+36243	1/21/2026	LOP0209E	West Metro - Monthly Motor Training October 2026	Passed	0.0	8.00
 36243	12/18/2025	HBS0506C	Virtual - WCSO Deflection Training	Passed	0.0	1.50
 36243	12/18/2025	HBS1609C	Virtual - Suicide Prevention in Jails	Passed	0.0	1.00
 36243	12/18/2025	HBS4389C	Virtual - Anti Bias Training for LE	Passed	0.0	2.00
@@ -220825,6 +220896,7 @@ dpsst_identifier	date	course	title	status	score	hours
 36818	7/14/1999	99P162	ADVANCED POLICE CURRICULUM	Passed	0.0	360.00
 36818	6/27/1999	99B010	BP/SFST  DRUGS THAT IMPAIR DRIVING	Passed	0.0	24.00
 36818	4/23/1999	99P115	INTOXYLIZER 5000 CERTIFICATION	Passed	0.0	4.00
+36819	12/18/2026	LOP3961E	Conflict Simulation Training	Passed	0.0	1.50
 36819	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 36819	11/4/2026	LOP4059E	First Aid	Passed	0.0	2.00
 36819	10/7/2026	LOP2378D	Taser 10 Recertification Training	Passed	0.0	4.00
@@ -244685,6 +244757,7 @@ dpsst_identifier	date	course	title	status	score	hours
 37413	9/1/1999	99P536	SFST WET LAB WORKSHOP	Passed	0.0	3.00
 37413	8/12/1999	99B010	BP/SFST  DRUGS THAT IMPAIR DRIVING	Passed	0.0	24.00
 37413	7/23/1999	99P115	INTOXYLIZER 5000 CERTIFICATION	Passed	0.0	4.00
+37557	12/18/2026	LOP3961E	Conflict Simulation Training	Passed	0.0	1.50
 37557	12/9/2026	LOP2540E	School of Leadership	Passed	0.0	4.00
 37557	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 37557	11/18/2026	LOP0513E	School of Leadership	Passed	0.0	4.00
@@ -246877,6 +246950,7 @@ dpsst_identifier	date	course	title	status	score	hours
 37608	10/23/2026	PDS2886E	Range	Passed	0.0	2.00
 37608	10/8/2026	PDS3431E	Implicit Bias	Passed	0.0	2.00
 37608	8/12/2026	PDS2822E	Firearms	Passed	0.0	4.00
+37608	7/15/2026	PDS3963E	Emergency Management	Passed	0.0	0.50
 37608	6/21/2026	PDS0644E	ICS-100	Passed	0.0	2.00
 37608	6/21/2026	PDS0394E	ICS-700	Passed	0.0	4.00
 37608	6/18/2026	PDS3384D	Airway and Circulatory Training	Passed	0.0	2.00
@@ -250198,6 +250272,7 @@ dpsst_identifier	date	course	title	status	score	hours
 37631	7/1/1999	99P115	INTOXYLIZER 5000 CERTIFICATION	Passed	0.0	4.00
 37631	8/7/1998	98P534	Police Corps Academy Class 5-Phase 1	Passed	0.0	555.00
 37632	11/30/2026	PDS3431E	Implicit Bias	Passed	0.0	2.00
+37632	7/1/2026	PDS3963E	Emergency Management	Passed	0.0	0.50
 37632	5/29/2026	PDS3438E	Patrol Rifle	Passed	0.0	30.00
 37632	5/12/2026	PDS1222E	Red Dot Range	Passed	0.0	20.00
 37632	5/6/2026	PDS3946E	Defensive Tactics	Passed	0.0	4.00
@@ -267238,6 +267313,7 @@ dpsst_identifier	date	course	title	status	score	hours
 38202	8/14/2026	PDS2822E	Firearms	Passed	0.0	4.00
 38202	7/17/2026	PDS1195E	Less Lethal	Passed	0.0	1.00
 38202	7/13/2026	PDS3431E	Implicit Bias	Passed	0.0	2.00
+38202	7/13/2026	PDS3963E	Emergency Management	Passed	0.0	0.50
 38202	7/8/2026	HDA4309D	Leadership in Investigations	Passed	0.0	4.00
 38202	7/8/2026	HDA1808D	Synthetic Opioids	Passed	0.0	4.00
 38202	7/7/2026	HDA4087D	Jeremy Brown Shooting	Passed	0.0	2.00
@@ -270514,6 +270590,7 @@ dpsst_identifier	date	course	title	status	score	hours
 38791	11/18/2026	PDP1917E	2026-1 Taser Update	Passed	0.0	2.25
 38791	11/18/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
 38791	11/5/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+38791	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 38791	10/22/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 38791	10/12/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 38791	9/9/2026	PDP0825D	Cybersecurity Awareness for City Employees	Passed	0.0	0.50
@@ -279780,6 +279857,7 @@ dpsst_identifier	date	course	title	status	score	hours
 39011	8/15/2000	00P042	INTOXILYZER 5000	Passed	0.0	4.00
 39064	11/25/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 39064	11/8/2026	TDP4224E	Fall Low Light Firearms Qual and Training	Passed	0.0	4.00
+39064	10/31/2026	TDP3868E	Yearly use of force policy review	Passed	0.0	0.50
 39064	10/22/2026	TDP0142D	Pro Poenix CAD RMS LE Technology	Passed	0.0	8.00
 39064	10/22/2026	TDP1202E	Pro Phoenix RMS/CAD end user training	Passed	0.0	8.00
 39064	9/17/2026	RSS2573D	2026 OHIA Major Crimes Conference	Passed	0.0	20.00
@@ -288589,6 +288667,7 @@ dpsst_identifier	date	course	title	status	score	hours
 39642	7/7/2000	00P078	SFST/DRUGS THAT IMPAIR DRIVING	Passed	0.0	24.00
 39643	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 39643	11/18/2026	SDP0052E	Ethics and Ethical use of AI in law enforcement	Passed	0.0	1.00
+39643	9/24/2026	REG4130E	Ground Control	Passed	0.0	1.00
 39643	9/23/2026	SDP1092D	HB2513 - ACAP Training Video	Passed	0.0	2.00
 39643	8/30/2026	SDP0093D	Crisis Intervention Response for Youth	Passed	0.0	1.00
 39643	8/30/2026	SDP3789D	Serving Behavioral and Cognitive Disabilities	Passed	0.0	1.00
@@ -290398,6 +290477,7 @@ dpsst_identifier	date	course	title	status	score	hours
 39646	12/2/2026	PDP3109E	2026-1 IS Public Order Crowd Theory	Passed	0.0	2.00
 39646	12/2/2026	PDP3508E	2026-1 IS Patrol Tactics: Intent, Means  Opp	Passed	0.0	1.50
 39646	12/2/2026	PDP2374E	2026-1 IS Taser Update	Passed	0.0	2.25
+39646	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 39646	10/22/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 39646	10/22/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 39646	10/22/2026	PDP3053E	2026-3 Range Qual Secondary Firearm (50 Rd)	Passed	0.0	0.50
@@ -321432,6 +321512,7 @@ dpsst_identifier	date	course	title	status	score	hours
 40931	9/22/2001	01U001	Approved In-State Training	Passed	0.0	8.00
 40932	12/9/2029	PDP3508E	2026-1 IS Patrol Tactics: Intent, Means  Opp	Passed	0.0	1.50
 40932	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
+40932	12/18/2026	PDP0808E	NTOA Public Order Basic Command Certification	Passed	0.0	35.00
 40932	12/10/2026	PDP4407E	2026-1 IS ABLE	Passed	0.0	2.25
 40932	12/10/2026	PDP2254E	2026-1 IS Control Tactics	Passed	0.0	2.25
 40932	12/10/2026	PDP2789E	2026-1 IS Legal Updates	Passed	0.0	2.25
@@ -325562,6 +325643,7 @@ dpsst_identifier	date	course	title	status	score	hours
 41051	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 41051	12/1/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 41051	11/24/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+41051	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 41051	10/14/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 41051	10/14/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.50
 41051	9/16/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
@@ -335345,6 +335427,7 @@ dpsst_identifier	date	course	title	status	score	hours
 41513	11/19/2026	PDP2905E	2026 Crisis Negotiation Team (CNT) Annual Training	Passed	0.0	8.00
 41513	11/18/2026	PDP2905E	2026 Crisis Negotiation Team (CNT) Annual Training	Passed	0.0	8.00
 41513	10/28/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+41513	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 41513	10/27/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 41513	10/27/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 41513	10/14/2026	PDP2905E	2026 Crisis Negotiation Team (CNT) Annual Training	Passed	0.0	8.00
@@ -352546,6 +352629,7 @@ dpsst_identifier	date	course	title	status	score	hours
 42427	11/25/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 42427	11/23/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 42427	11/18/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
+42427	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 42427	10/19/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 42427	9/22/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 42427	9/22/2026	PDP0025E	2026-3 Range Qual Secondary Firearm (25 Rd)	Passed	0.0	0.50
@@ -372755,6 +372839,7 @@ dpsst_identifier	date	course	title	status	score	hours
 43489	11/18/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
 43489	11/6/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 43489	11/5/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+43489	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 43489	9/17/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 43489	8/20/2026	PDP2130D	2026 Lead Exposure Screening	Passed	0.0	1.00
 43489	8/20/2026	PDP1796D	2026 Lead Screening Consent Form	Passed	0.0	0.25
@@ -378058,6 +378143,7 @@ dpsst_identifier	date	course	title	status	score	hours
 43499	11/29/2026	OSH1540E	OSP Ethics 2026	Passed	0.0	1.00
 43499	11/8/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 43499	11/4/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+43499	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 43499	9/20/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 43499	8/21/2026	PDP2586D	2026 IAI Educational Conference	Passed	0.0	40.00
 43499	8/3/2026	PDP2130D	2026 Lead Exposure Screening	Passed	0.0	1.00
@@ -384983,6 +385069,7 @@ dpsst_identifier	date	course	title	status	score	hours
 43778	11/28/2006	06-0052	Emotional Survival	Passed	0.0	8.00
 43778	7/1/2005	05-0590	LEDS Recertification	Passed	0.0	2.00
 43860	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
+43860	12/18/2026	PDP4207E	NTOA Public Order Basic Command Certification	Passed	0.0	35.00
 43860	12/8/2026	PDP2950E	2026 Crowd Management Incident Commander (CMIC)	Passed	0.0	9.00
 43860	12/2/2026	PDP1109E	2026 Command Leadership Workshop	Passed	0.0	4.00
 43860	12/1/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
@@ -385013,6 +385100,7 @@ dpsst_identifier	date	course	title	status	score	hours
 43860	6/15/2026	PDP1781D	2026-2 Range Qualification Primary Firearm	Passed	0.0	0.50
 43860	4/20/2026	PDP2782D	2026 Disability Series: d/Deaf  Hard of Hearing	Passed	0.0	0.50
 43860	4/17/2026	VND2676C	Collective Bargaining For Public Safety Employees	Passed	0.0	15.00
+43860	4/17/2026	PDP4204E	LRIS Collective Bargaining For Public Safety Emp	Passed	0.0	15.00
 43860	3/3/2026	PDP4523C	Annual CIU NTR Alarm Response Training - Reed	Passed	0.0	0.25
 43860	2/16/2026	PDP3014C	2026 DIR 0630.05 Vehicle Interventions  Pursuits	Passed	0.0	0.25
 43860	2/16/2026	PDP3624C	DIR 0630.05 Vehicle Interventions  Pursuits	Passed	0.0	0.25
@@ -393774,6 +393862,7 @@ dpsst_identifier	date	course	title	status	score	hours
 44162	11/12/2026	PDP0953E	2026 PPB Detective Academy	Passed	0.0	36.00
 44162	11/5/2026	PDP0953E	2026 PPB Detective Academy	Passed	0.0	36.00
 44162	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
+44162	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 44162	10/27/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 44162	10/15/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 44162	10/14/2026	PDP2905E	2026 Crisis Negotiation Team (CNT) Annual Training	Passed	0.0	8.00
@@ -398870,6 +398959,8 @@ dpsst_identifier	date	course	title	status	score	hours
 44437	8/9/2004	04-0215	Intoxilyzer 5000	Passed	0.0	0.00
 44439	8/13/2027	REQMGMT	REQUIRED TRAINING:  Management	Required	0.0	0.00
 44439	1/25/2027	27-0026	DPSST Middle Management	Registered	0.0	0.00
+44439	12/18/2026	PDP4207E	NTOA Public Order Basic Command Certification	Passed	0.0	40.00
+44439	12/18/2026	PDP0409E	OEDI High Performance Leadership Academy	Passed	0.0	54.00
 44439	12/8/2026	PDP2950E	2026 Crowd Management Incident Commander (CMIC)	Passed	0.0	9.00
 44439	12/7/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 44439	12/2/2026	PDP1109E	2026 Command Leadership Workshop	Passed	0.0	4.00
@@ -401517,6 +401608,7 @@ dpsst_identifier	date	course	title	status	score	hours
 44568	7/1/2009	09-0716	LEDS Recertification	Passed	0.0	1.00
 44568	7/1/2007	07-0716	LEDS Recertification	Passed	0.0	2.00
 44622	12/18/2026	OSH2846E	DT2/TASER	Instructed	0.0	4.00
+44622	12/15/2026	REG4301E	Active Threat	Instructed	0.0	8.00
 44622	12/10/2026	OSH2222E	DT2/ TASER	Instructed	0.0	4.00
 44622	12/8/2026	OSH1173E	OSP - Use of Force Decision Making and Tactics	Passed	0.0	3.00
 44622	12/4/2026	OSH1585E	DT2/ TASER	Instructed	0.0	4.00
@@ -405434,6 +405526,7 @@ dpsst_identifier	date	course	title	status	score	hours
 44738	11/10/2004	04-0142	Lidar Operators Course	Passed	0.0	4.00
 44738	11/4/2004	04-0216	Radar Operators Course	Passed	0.0	4.00
 44738	11/1/2004	04-0215	Intoxilyzer 5000	Passed	0.0	0.00
+44841	12/18/2026	LOP3961E	Conflict Simulation Training	Passed	0.0	1.50
 44841	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 44841	11/4/2026	LOP4059E	First Aid	Passed	0.0	2.00
 44841	10/7/2026	LOP2378D	Taser 10 Recertification Training	Passed	0.0	4.00
@@ -426137,6 +426230,7 @@ dpsst_identifier	date	course	title	status	score	hours
 46067	11/11/2026	PDP3053E	2026-3 Range Qual Secondary Firearm (50 Rd)	Passed	0.0	0.50
 46067	11/6/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 46067	11/5/2026	PDP1893E	2026 SERT Training - FIREARMS	Passed	0.0	9.00
+46067	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 46067	10/15/2026	PDP0352D	2026 SERT Training - SCENARIO	Passed	0.0	9.00
 46067	10/14/2026	PDP1202D	2026 SERT Training - ITERATION	Passed	0.0	9.00
 46067	10/8/2026	PDP2075D	2026 SERT Training - SCENARIO	Passed	0.0	9.00
@@ -429952,7 +430046,9 @@ dpsst_identifier	date	course	title	status	score	hours
 46311	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 46311	11/20/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.50
 46311	11/3/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+46311	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 46311	10/22/2026	PDP1640E	2026 Axon Taser 7 Operator Certification Course	Passed	0.0	1.00
+46311	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 46311	10/15/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 46311	10/15/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
 46311	10/15/2026	PDP3751E	2026-1 IS Legal Updates	Passed	0.0	2.25
@@ -448888,6 +448984,7 @@ dpsst_identifier	date	course	title	status	score	hours
 47224	11/25/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 47224	11/19/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 47224	10/28/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+47224	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 47224	9/17/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 47224	9/3/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 47224	9/3/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
@@ -459859,6 +459956,7 @@ dpsst_identifier	date	course	title	status	score	hours
 47781	12/31/2006	06U002	Approved Out-of-State Training	Passed	0.0	1210.00
 47781	11/3/2006	06-0675	IS 100 Introduction to Incident Command System	Passed	0.0	3.00
 47781	8/2/2006	06-2307	IS 700 NIMS, An Introduction	Passed	0.0	3.00
+47782	12/18/2026	PDP4207E	NTOA Public Order Basic Command Certification	Passed	0.0	40.00
 47782	12/8/2026	PDP2950E	2026 Crowd Management Incident Commander (CMIC)	Passed	0.0	9.00
 47782	12/2/2026	PDP1109E	2026 Command Leadership Workshop	Passed	0.0	4.00
 47782	12/1/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
@@ -476625,6 +476723,7 @@ dpsst_identifier	date	course	title	status	score	hours
 48728	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
 48728	10/27/2026	PDP1640E	2026 Axon Taser 7 Operator Certification Course	Passed	0.0	1.00
 48728	10/27/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+48728	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 48728	10/15/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 48728	10/15/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
 48728	10/15/2026	PDP3751E	2026-1 IS Legal Updates	Passed	0.0	2.25
@@ -477416,6 +477515,8 @@ dpsst_identifier	date	course	title	status	score	hours
 48742	11/19/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 48742	11/18/2026	MISCMAIN	2026 LE Leadership 3 Year Maintenance	Completed	0.0	0.00
 48742	11/17/2026	PDP3548E	2026 Moral Injury-Recognizing It	Passed	0.0	8.00
+48742	10/29/2026	SAG0121E	5th Annual OCCIA Conference	Passed	0.0	4.00
+48742	10/28/2026	SAG0355E	5th Annual OCCIA Conference	Passed	0.0	8.00
 48742	10/21/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 48742	10/21/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 48742	10/15/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
@@ -483130,6 +483231,7 @@ dpsst_identifier	date	course	title	status	score	hours
 49395	5/16/2008	08-0920	New Hire Orientation	Passed	0.0	3.00
 49504	11/27/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 49504	11/12/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+49504	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 49504	10/27/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 49504	10/20/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 49504	9/29/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
@@ -489546,6 +489648,7 @@ dpsst_identifier	date	course	title	status	score	hours
 49837	11/5/2026	PDP0953E	2026 PPB Detective Academy	Passed	0.0	36.00
 49837	10/29/2026	PDP4033E	2026 SERT Training - SCENARIO	Instructed	0.0	8.00
 49837	10/29/2026	PDP4033E	2026 SERT Training - SCENARIO	Passed	0.0	8.00
+49837	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 49837	10/15/2026	PDP0352D	2026 SERT Training - SCENARIO	Passed	0.0	9.00
 49837	9/29/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 49837	9/24/2026	PDP0741D	2026 SERT Training - SCENARIO	Passed	0.0	9.00
@@ -490798,6 +490901,7 @@ dpsst_identifier	date	course	title	status	score	hours
 49841	11/16/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 49841	11/5/2026	PDP1893E	2026 SERT Training - FIREARMS	Passed	0.0	9.00
 49841	10/29/2026	PDP4033E	2026 SERT Training - SCENARIO	Passed	0.0	8.00
+49841	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 49841	10/27/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 49841	10/15/2026	PDP0352D	2026 SERT Training - SCENARIO	Passed	0.0	9.00
 49841	9/25/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
@@ -499279,6 +499383,7 @@ dpsst_identifier	date	course	title	status	score	hours
 50089	12/2/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
 50089	11/20/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 50089	11/3/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+50089	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 50089	10/15/2026	PDP0352D	2026 SERT Training - SCENARIO	Passed	0.0	9.00
 50089	10/8/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 50089	8/20/2026	PDP1508D	Enhanced Tactical Medicine	Passed	0.0	16.00
@@ -501115,6 +501220,7 @@ dpsst_identifier	date	course	title	status	score	hours
 50157	11/27/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 50157	11/13/2026	PDP2133E	2026 Rapid Response team (RRT) Monthly Training	Passed	0.0	9.00
 50157	11/9/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+50157	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 50157	10/21/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 50157	10/17/2026	PDP3747E	2026 RRT Grenadier Fall In-Service Training	Passed	0.0	14.00
 50157	10/9/2026	PDP4314D	2026 Rapid Response team (RRT) Monthly Training	Passed	0.0	9.00
@@ -506664,6 +506770,7 @@ dpsst_identifier	date	course	title	status	score	hours
 50499	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 50499	11/10/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 50499	11/3/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+50499	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 50499	10/23/2026	PDP1640E	2026 Axon Taser 7 Operator Certification Course	Passed	0.0	1.00
 50499	10/22/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 50499	10/22/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
@@ -512261,6 +512368,7 @@ dpsst_identifier	date	course	title	status	score	hours
 50622	4/23/2009	09-0964	Bloodborne Pathogens	Passed	0.0	1.50
 50622	4/17/2009	09-0920	New Hire Orientation	Passed	0.0	3.00
 50623	11/4/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+50623	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 50623	10/23/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 50623	10/21/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 50623	9/29/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
@@ -514030,6 +514138,7 @@ dpsst_identifier	date	course	title	status	score	hours
 50652	12/2/2026	PDP3109E	2026-1 IS Public Order Crowd Theory	Passed	0.0	2.00
 50652	12/2/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
 50652	11/4/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+50652	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 50652	10/26/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 50652	9/21/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 50652	8/20/2026	PDP2130D	2026 Lead Exposure Screening	Passed	0.0	1.00
@@ -526858,6 +526967,7 @@ dpsst_identifier	date	course	title	status	score	hours
 50974	8/27/2026	OCP2870D	Defensive Tactics	Passed	0.0	0.75
 50974	8/27/2026	OCP2692D	Taser Re-Certification	Passed	0.0	0.75
 50974	8/27/2026	OCP0302D	Use of Force Policy Review	Passed	0.0	0.15
+50974	8/19/2026	LOP1353E	West Metro - Monthly Motor Training August 2026	Passed	0.0	8.00
 50974	8/7/2026	OCP2936D	Pursuit Management	Passed	0.0	1.00
 50974	8/1/2026	OCP1842D	Policy 419 ALPR	Passed	0.0	0.25
 50974	7/23/2026	OCP3024D	Firearms/Use of Force	Passed	0.0	4.00
@@ -526894,6 +527004,8 @@ dpsst_identifier	date	course	title	status	score	hours
 50974	1/29/2026	OCP3005C	Night Range	Passed	0.0	2.00
 50974	1/28/2026	OCS3048C	Annual truck inspector LE refresher	Passed	0.0	3.00
 50974	1/21/2026	OCP3095C	Animal Crimes Investigations	Passed	0.0	1.00
+50974	1/21/2026	LOP0769E	West Metro - Monthly Motor Training June 2026	Passed	0.0	8.00
+50974	1/21/2026	LOP0734E	West Metro - Monthly Motor Training July 2026	Passed	0.0	8.00
 50974	1/14/2026	OCP1082C	Emotional Activation	Passed	0.0	0.25
 50974	1/13/2026	OCP4260C	SFST Refresher	Instructed	0.0	4.00
 50974	12/17/2025	OCP4263C	Clarvida Community Crisis Center	Passed	0.0	0.50
@@ -529025,6 +529137,7 @@ dpsst_identifier	date	course	title	status	score	hours
 51049	11/4/2026	PDP1917E	2026-1 Taser Update	Passed	0.0	2.25
 51049	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
 51049	10/27/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+51049	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 51049	10/20/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 51049	10/9/2026	PDP4314D	2026 Rapid Response team (RRT) Monthly Training	Passed	0.0	9.00
 51049	9/16/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
@@ -537339,6 +537452,7 @@ dpsst_identifier	date	course	title	status	score	hours
 51250	11/20/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 51250	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 51250	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
+51250	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 51250	10/23/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
 51250	10/23/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 51250	10/23/2026	PDP0025E	2026-3 Range Qual Secondary Firearm (25 Rd)	Passed	0.0	0.50
@@ -544979,6 +545093,7 @@ dpsst_identifier	date	course	title	status	score	hours
 51791	3/17/2001	11-0126	Firearms Basic	Passed	0.0	1.00
 51792	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 51792	10/28/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+51792	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 51792	10/23/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 51792	10/23/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
 51792	10/23/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
@@ -548392,6 +548507,7 @@ dpsst_identifier	date	course	title	status	score	hours
 51830	11/11/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 51830	11/11/2026	PDP3053E	2026-3 Range Qual Secondary Firearm (50 Rd)	Passed	0.0	0.50
 51830	11/8/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+51830	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 51830	10/11/2026	PDP1640E	2026 Axon Taser 7 Operator Certification Course	Passed	0.0	1.00
 51830	10/11/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 51830	10/8/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
@@ -550299,6 +550415,7 @@ dpsst_identifier	date	course	title	status	score	hours
 51964	11/18/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
 51964	11/18/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 51964	11/10/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+51964	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 51964	9/24/2026	PDP4169D	2026 Axon Taser 7 Operator Certification Course	Passed	0.0	1.00
 51964	9/18/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 51964	9/16/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
@@ -554876,6 +554993,7 @@ dpsst_identifier	date	course	title	status	score	hours
 52113	10/6/2011	11-0126	Firearms Basic	Passed	0.0	30.00
 52117	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 52117	11/6/2026	PDP3053E	2026-3 Range Qual Secondary Firearm (50 Rd)	Passed	0.0	0.50
+52117	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 52117	10/27/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 52117	10/23/2026	PDP1640E	2026 Axon Taser 7 Operator Certification Course	Passed	0.0	1.00
 52117	10/22/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
@@ -559253,6 +559371,7 @@ dpsst_identifier	date	course	title	status	score	hours
 52250	11/18/2026	PDP1917E	2026-1 Taser Update	Passed	0.0	2.25
 52250	11/18/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
 52250	11/1/2026	MNP1004E	SFST Refresher w/ Wet Lab	Instructed	0.0	6.00
+52250	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 52250	10/23/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 52250	10/23/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 52250	9/17/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
@@ -562303,6 +562422,7 @@ dpsst_identifier	date	course	title	status	score	hours
 52338	11/23/2011	11-0105	OC	Passed	0.0	4.00
 52342	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 52342	11/11/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+52342	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 52342	10/26/2026	PDP1640E	2026 Axon Taser 7 Operator Certification Course	Passed	0.0	1.00
 52342	10/22/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 52342	10/22/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
@@ -573152,6 +573272,7 @@ dpsst_identifier	date	course	title	status	score	hours
 52689	11/4/2026	PDP2510E	2026-1 IS Public Order: Crowd Theory	Passed	0.0	2.00
 52689	11/4/2026	PDP1917E	2026-1 Taser Update	Passed	0.0	2.25
 52689	11/4/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
+52689	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 52689	9/17/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 52689	8/4/2026	PDP1781D	2026-2 Range Qualification Primary Firearm	Passed	0.0	1.00
 52689	7/25/2026	PDP2130D	2026 Lead Exposure Screening	Passed	0.0	1.00
@@ -576581,6 +576702,7 @@ dpsst_identifier	date	course	title	status	score	hours
 52761	12/1/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 52761	11/17/2026	PDP3548E	2026 Moral Injury-Recognizing It	Passed	0.0	8.00
 52761	11/6/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
+52761	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 52761	10/27/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 52761	10/20/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 52761	9/18/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
@@ -580303,6 +580425,7 @@ dpsst_identifier	date	course	title	status	score	hours
 52780	10/9/2012	12-0964	Bloodborne Pathogens	Passed	0.0	1.00
 52786	10/30/2026	PDS2886E	Range	Passed	0.0	2.00
 52786	7/3/2026	PDS3431E	Implicit Bias	Passed	0.0	2.00
+52786	7/3/2026	PDS3963E	Emergency Management	Passed	0.0	0.50
 52786	6/16/2026	PDS1974D	Firearms	Passed	0.0	4.00
 52786	5/28/2026	PDS3946E	Defensive Tactics	Instructed	0.0	4.00
 52786	5/13/2026	PDS0565E	Red Dot Range	Passed	0.0	20.00
@@ -583810,6 +583933,12 @@ dpsst_identifier	date	course	title	status	score	hours
 52803	5/8/2013	13-0906	Ethics  Bias Based Profiling	Passed	0.0	3.00
 52803	2/9/2013	13-0562	Reserve Academy	Passed	0.0	280.00
 52803	1/31/2013	13-0141	Handgun Qualification	Passed	0.0	0.50
+52811	12/11/2026	GSP0732E	SWAT Sniper Range	Passed	0.0	10.00
+52811	12/10/2026	GSP0941E	SWAT Training	Passed	0.0	10.00
+52811	12/9/2026	GSP3381E	SWAT Training	""	0.0	10.00
+52811	11/13/2026	GSP0019E	SWAT Sniper Range	Passed	0.0	10.00
+52811	11/12/2026	GSP3770E	0	""	0.0	10.00
+52811	11/11/2026	GSP0804E	Recoil Management and Transitions	Passed	0.0	10.00
 52811	11/10/2026	PDS2177E	Quartermaster Training	Passed	0.0	2.00
 52811	11/6/2026	PDS1642E	Patrol Tactics	Instructed	0.0	8.00
 52811	11/4/2026	PDS1642E	Patrol Tactics	Instructed	0.0	8.00
@@ -583847,6 +583976,7 @@ dpsst_identifier	date	course	title	status	score	hours
 52811	7/17/2026	PDS3172E	PIT Instructor Course	Passed	0.0	24.00
 52811	7/17/2026	PDS2297E	Range IDC	Passed	0.0	6.00
 52811	7/6/2026	PDS2737E	Range	Instructed	0.0	3.00
+52811	7/5/2026	PDS3963E	Emergency Management	Passed	0.0	0.50
 52811	6/11/2026	GSP0474D	Ballistic Shield Training	Passed	0.0	5.00
 52811	6/10/2026	GSP0414D	Ballistic Shield Training	Passed	0.0	10.00
 52811	6/4/2026	PDS1974D	Firearms	Instructed	0.0	4.00
@@ -585808,6 +585938,7 @@ dpsst_identifier	date	course	title	status	score	hours
 52831	10/9/2012	12-1269	Field Training  Evaluation Program	Passed	0.0	6.50
 52831	10/9/2012	12-0715	LEDS Inquiry Level	Passed	0.0	4.00
 52831	10/9/2012	12-0964	Bloodborne Pathogens	Passed	0.0	1.00
+52833	12/22/2026	PDP1295E	Radar Lidar Operator Course	Instructed	0.0	12.00
 52833	12/11/2026	VND4494E	North American Standard Part A Truck Inspection	Passed	0.0	40.00
 52833	11/28/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 52833	10/30/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
@@ -592351,6 +592482,7 @@ dpsst_identifier	date	course	title	status	score	hours
 53470	11/5/2026	PDP0953E	2026 PPB Detective Academy	Passed	0.0	36.00
 53470	10/29/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 53470	10/29/2026	PDP3053E	2026-3 Range Qual Secondary Firearm (50 Rd)	Passed	0.0	0.50
+53470	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 53470	10/8/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 53470	9/24/2026	PDP4169D	2026 Axon Taser 7 Operator Certification Course	Passed	0.0	1.00
 53470	9/16/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
@@ -594046,6 +594178,7 @@ dpsst_identifier	date	course	title	status	score	hours
 53614	12/11/2026	PDP1052E	2026 Rapid Response team (RRT) Monthly Training	Passed	0.0	9.00
 53614	11/13/2026	PDP2133E	2026 Rapid Response team (RRT) Monthly Training	Passed	0.0	9.00
 53614	10/23/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+53614	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 53614	10/17/2026	PDP3747E	2026 RRT Grenadier Fall In-Service Training	Passed	0.0	14.00
 53614	10/16/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 53614	9/25/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
@@ -604567,6 +604700,7 @@ dpsst_identifier	date	course	title	status	score	hours
 54999	10/2/2026	PDS3431E	Implicit Bias	Passed	0.0	2.00
 54999	9/16/2026	PDS3411E	ConSim	Passed	0.0	6.00
 54999	9/16/2026	PDS1605E	Less Lethal	Passed	0.0	2.00
+54999	9/7/2026	PDS3963E	Emergency Management	Passed	0.0	0.50
 54999	3/12/2026	PDS3774D	Missing/Vulnerable Persons	Passed	0.0	0.50
 54999	3/12/2026	PDS3384D	Airway and Circulatory Training	Passed	0.0	2.00
 54999	3/12/2026	PDS1365D	PREA	Passed	0.0	0.00
@@ -609558,6 +609692,7 @@ dpsst_identifier	date	course	title	status	score	hours
 55316	12/1/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 55316	11/17/2026	PDP4621E	Cellebrite C2C Live User Forum	Passed	0.0	6.00
 55316	11/4/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+55316	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 55316	10/15/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 55316	10/15/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
 55316	10/15/2026	PDP3751E	2026-1 IS Legal Updates	Passed	0.0	2.25
@@ -611469,6 +611604,7 @@ dpsst_identifier	date	course	title	status	score	hours
 55393	11/12/2026	PDP0953E	2026 PPB Detective Academy	Passed	0.0	36.00
 55393	11/5/2026	PDP0953E	2026 PPB Detective Academy	Passed	0.0	9.00
 55393	10/21/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
+55393	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 55393	10/18/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 55393	9/25/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 55393	9/25/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
@@ -614311,6 +614447,7 @@ dpsst_identifier	date	course	title	status	score	hours
 55562	10/19/2026	PDS3443E	Less Lethal	Passed	0.0	2.00
 55562	10/15/2026	PDS3958E	Leadership	Passed	0.0	0.50
 55562	9/3/2026	PDS2099D	Glock Armorer Course	Passed	0.0	8.00
+55562	7/23/2026	PDS2688E	Cultural Awareness and Diversity Overview	Passed	0.0	1.00
 55562	5/7/2026	PDS0392E	Active Threat	Passed	0.0	1.00
 55562	4/28/2026	PDS3030D	Spring Range AIT	Passed	0.0	8.00
 55562	4/9/2026	PDS0931D	ConSim	Passed	0.0	4.00
@@ -619105,6 +619242,7 @@ dpsst_identifier	date	course	title	status	score	hours
 56159	12/2/2026	PDP2374E	2026-1 IS Taser Update	Passed	0.0	2.25
 56159	12/2/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
 56159	11/9/2026	PDP1437E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
+56159	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 56159	9/21/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 56159	9/21/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 56159	9/16/2026	PDP2130D	2026 Lead Exposure Screening	Passed	0.0	1.00
@@ -619701,6 +619839,7 @@ dpsst_identifier	date	course	title	status	score	hours
 56217	11/25/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 56217	11/18/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 56217	11/9/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+56217	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 56217	10/21/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 56217	10/15/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 56217	10/12/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
@@ -628482,6 +628621,7 @@ dpsst_identifier	date	course	title	status	score	hours
 56711	11/13/2026	PDP2133E	2026 Rapid Response team (RRT) Monthly Training	Passed	0.0	9.00
 56711	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
 56711	10/25/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+56711	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 56711	10/11/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 56711	10/9/2026	PDP4314D	2026 Rapid Response team (RRT) Monthly Training	Passed	0.0	9.00
 56711	9/25/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
@@ -635136,6 +635276,7 @@ dpsst_identifier	date	course	title	status	score	hours
 56974	11/18/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 56974	11/11/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 56974	11/11/2026	PDP3053E	2026-3 Range Qual Secondary Firearm (50 Rd)	Passed	0.0	0.50
+56974	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 56974	10/20/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 56974	9/4/2026	PDP0825D	Cybersecurity Awareness for City Employees	Passed	0.0	0.50
 56974	8/21/2026	PDP2130D	2026 Lead Exposure Screening	Passed	0.0	1.00
@@ -638461,6 +638602,7 @@ dpsst_identifier	date	course	title	status	score	hours
 57091	3/6/2006	PPB24564	IS-00700 NIMS-National Incident Management	Passed	0.0	3.00
 57092	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 57092	10/24/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+57092	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 57092	10/8/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 57092	9/25/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 57092	9/25/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
@@ -645633,6 +645775,7 @@ dpsst_identifier	date	course	title	status	score	hours
 57430	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
 57430	10/28/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 57430	10/28/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+57430	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 57430	9/21/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 57430	8/13/2026	PDP2130D	2026 Lead Exposure Screening	Passed	0.0	1.00
 57430	8/13/2026	PDP1796D	2026 Lead Screening Consent Form	Passed	0.0	0.25
@@ -652370,6 +652513,7 @@ dpsst_identifier	date	course	title	status	score	hours
 57579	8/2/2017	PPB24663	DOJ/VOYA - New Hires	Passed	0.0	3.00
 57587	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 57587	11/16/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+57587	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 57587	9/28/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 57587	9/28/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 57587	9/28/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
@@ -661821,6 +661965,7 @@ dpsst_identifier	date	course	title	status	score	hours
 58045	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 58045	11/17/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 58045	11/13/2026	PDP2133E	2026 Rapid Response team (RRT) Monthly Training	Passed	0.0	9.00
+58045	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 58045	9/30/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 58045	9/25/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
 58045	9/25/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
@@ -665276,6 +665421,7 @@ dpsst_identifier	date	course	title	status	score	hours
 58168	1/16/2018	PDP28147	Bloodbourne Pathogens	Passed	0.0	1.00
 58169	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 58169	11/17/2026	PDP3548E	2026 Moral Injury-Recognizing It	Passed	0.0	8.00
+58169	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 58169	10/19/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 58169	9/14/2026	PDP0825D	Cybersecurity Awareness for City Employees	Passed	0.0	0.50
 58169	9/10/2026	PDP2597D	2026 Field Training Officer (FTO) In-Service	Passed	0.0	9.00
@@ -669296,6 +669442,7 @@ dpsst_identifier	date	course	title	status	score	hours
 58362	2/12/2018	PDP28147	Bloodbourne Pathogens	Passed	0.0	1.00
 58362	2/12/2018	PDP28692	2.02 Training	Passed	0.0	2.00
 58362	2/6/2018	PDP35550	Policy and Procedure	Passed	0.0	6.50
+58366	12/21/2026	OSH4341E	OSP - Use of Force Decision Making and Tactics	Passed	0.0	3.00
 58366	12/16/2026	OSH0994E	Central Region Leadership Summit	Passed	0.0	4.00
 58366	12/4/2026	ALP4249E	FBI LEEDA Executive Leadership Institute	Passed	0.0	28.00
 58366	11/18/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
@@ -670819,6 +670966,7 @@ dpsst_identifier	date	course	title	status	score	hours
 58506	11/5/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
 58506	11/5/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 58506	10/29/2026	PDP4033E	2026 SERT Training - SCENARIO	Passed	0.0	8.00
+58506	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 58506	10/15/2026	PDP0352D	2026 SERT Training - SCENARIO	Passed	0.0	9.00
 58506	10/10/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 58506	10/8/2026	PDP2075D	2026 SERT Training - SCENARIO	Passed	0.0	9.00
@@ -671546,6 +671694,7 @@ dpsst_identifier	date	course	title	status	score	hours
 58680	10/29/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 58680	10/29/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
 58680	10/29/2026	PDP3751E	2026-1 IS Legal Updates	Passed	0.0	2.25
+58680	10/29/2026	PDP0081E	2026-1 All Sworn IS Patrol Vehicle Operations	Passed	0.0	2.25
 58680	10/28/2026	PDP2009E	2026-1 IS CIT: Extreme Risk Protection Orders	Passed	0.0	1.00
 58680	10/28/2026	PDP1671E	2026-1 IS Firearms Range	Passed	0.0	2.25
 58680	10/28/2026	PDP4400E	2026-1 IS PT: Intent, Means,  Opportunity	Passed	0.0	1.50
@@ -673003,6 +673152,7 @@ dpsst_identifier	date	course	title	status	score	hours
 58857	11/11/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 58857	11/5/2026	PDP0953E	2026 PPB Detective Academy	Passed	0.0	36.00
 58857	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
+58857	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 58857	10/23/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 58857	10/20/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 58857	10/15/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
@@ -678096,6 +678246,7 @@ dpsst_identifier	date	course	title	status	score	hours
 59125	10/28/2026	PDP1917E	2026-1 Taser Update	Passed	0.0	2.25
 59125	10/28/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
 59125	10/25/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+59125	10/23/2026	PDS2688E	Cultural Awareness and Diversity Overview	Passed	0.0	1.00
 59125	10/5/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 59125	10/5/2026	PDP2901E	Cybersecurity Awareness for City Employees	Passed	0.0	0.50
 59125	8/18/2026	PDP2130D	2026 Lead Exposure Screening	Passed	0.0	1.00
@@ -679138,7 +679289,7 @@ dpsst_identifier	date	course	title	status	score	hours
 59199	10/15/2026	EGP2832D	EVOC Skills Training	Passed	0.0	3.00
 59199	10/15/2026	EGP3568D	Firearm Qualification	Passed	0.0	3.00
 59199	10/13/2026	OSH1987E	October 2026 OSP Ropes Team Training	Passed	0.0	20.00
-59199	8/28/2026	JCP1579D	Gracie Survival Tactics Level 1	Passed	0.0	40.00
+59199	8/28/2026	JCP1579D	Gracie Survival Tactics Level 2	Passed	0.0	40.00
 59199	8/21/2026	JCP0820D	Gracie Survival Tactics Level 1	Passed	0.0	40.00
 59199	6/30/2026	EGP2210D	SWAT Search Skills	Instructed	0.0	4.00
 59199	6/24/2026	EGP0810D	AVI Management/ AVI Debrief	Passed	0.0	3.00
@@ -680181,6 +680332,7 @@ dpsst_identifier	date	course	title	status	score	hours
 59309	1/7/2019	HBS08656	Facility Tour	Passed	0.0	0.50
 59317	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 59317	11/19/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+59317	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 59317	9/16/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 59317	9/16/2026	PDP0825D	Cybersecurity Awareness for City Employees	Passed	0.0	0.50
 59317	9/10/2026	PDP2597D	2026 Field Training Officer (FTO) In-Service	Passed	0.0	9.00
@@ -683979,6 +684131,7 @@ dpsst_identifier	date	course	title	status	score	hours
 59627	11/11/2026	PDP1917E	2026-1 Taser Update	Passed	0.0	2.25
 59627	11/11/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
 59627	11/4/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+59627	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 59627	10/1/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 59627	9/16/2026	PDP2597D	2026 Field Training Officer (FTO) In-Service	Passed	0.0	9.00
 59627	9/11/2026	PDP3585D	2026 Rapid Response team (RRT) Monthly Training	Passed	0.0	9.00
@@ -687268,6 +687421,7 @@ dpsst_identifier	date	course	title	status	score	hours
 59830	11/25/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 59830	11/18/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 59830	10/29/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+59830	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 59830	10/15/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 59830	10/15/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
 59830	10/15/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
@@ -689776,6 +689930,7 @@ dpsst_identifier	date	course	title	status	score	hours
 60118	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
 60118	10/28/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 60118	10/17/2026	PDS3431E	Implicit Bias	Passed	0.0	2.00
+60118	10/17/2026	PDS3963E	Emergency Management	Passed	0.0	0.50
 60118	10/13/2026	PDS2886E	Range	Passed	0.0	2.00
 60118	7/27/2026	PDS1195E	Less Lethal	Passed	0.0	1.00
 60118	6/25/2026	PDS1974D	Firearms	Passed	0.0	4.00
@@ -693921,6 +694076,7 @@ dpsst_identifier	date	course	title	status	score	hours
 60189	11/24/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 60189	11/18/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 60189	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
+60189	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 60189	10/26/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 60189	10/21/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	1.00
 60189	9/28/2026	PDP4169D	2026 Axon Taser 7 Operator Certification Course	Passed	0.0	1.00
@@ -699120,6 +699276,7 @@ dpsst_identifier	date	course	title	status	score	hours
 60436	11/5/2026	PDP1893E	2026 SERT Training - FIREARMS	Passed	0.0	9.00
 60436	10/29/2026	PDP4033E	2026 SERT Training - SCENARIO	Passed	0.0	8.00
 60436	10/22/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+60436	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 60436	10/15/2026	PDP0352D	2026 SERT Training - SCENARIO	Passed	0.0	9.00
 60436	10/15/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 60436	10/15/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
@@ -699953,6 +700110,7 @@ dpsst_identifier	date	course	title	status	score	hours
 60455	11/11/2026	PDP1917E	2026-1 Taser Update	Passed	0.0	2.25
 60455	11/3/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 60455	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
+60455	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 60455	10/15/2026	PDP0352D	2026 SERT Training - SCENARIO	Passed	0.0	9.00
 60455	9/29/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 60455	9/8/2026	PDP0825D	Cybersecurity Awareness for City Employees	Passed	0.0	0.50
@@ -703604,6 +703762,7 @@ dpsst_identifier	date	course	title	status	score	hours
 60604	1/4/2021	HBS35351	Sheriff's Welcome	Passed	0.0	3.25
 60604	3/16/2020	M10-19A	DPSST Basic Police Course	Cancelled	0.0	0.00
 60616	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
+60616	12/22/2026	PDP1295E	Radar Lidar Operator Course	Instructed	0.0	12.00
 60616	11/28/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 60616	10/29/2026	PDP1644E	2026-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
 60616	10/29/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
@@ -704087,6 +704246,496 @@ dpsst_identifier	date	course	title	status	score	hours
 60616	2/7/2020	PDP19329	DOJ Settlement Agreement	Passed	0.0	1.00
 60616	2/5/2020	PDP17581	2020 City of Portland FTEP Bloodborne Pathogens	Passed	0.0	2.00
 60616	2/4/2020	PDP03927	2020 FTEP Policy and Procedure	Passed	0.0	8.00
+60628	10/14/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
+60628	7/29/2026	PDP1351D	Annual OSHA Heat Illness Prevention (CityLearner)	Passed	0.0	0.50
+60628	7/29/2026	PDP0825D	Cybersecurity Awareness for City Employees	Passed	0.0	0.50
+60628	7/12/2026	PDP0533D	2025 CAO Summaries of New Police Legislation	Passed	0.0	0.25
+60628	3/17/2026	PDP3014C	2026 DIR 0630.05 Vehicle Interventions  Pursuits	Passed	0.0	0.25
+60628	3/17/2026	PDP4153C	2026-2 CAO Analysis of PPB Related Laws, 2025 Leg	Passed	0.0	0.25
+60628	3/17/2026	PDP3624C	DIR 0630.05 Vehicle Interventions  Pursuits	Passed	0.0	0.25
+60628	3/12/2026	PDP3951C	2026 SERT Training - ITERATION	Passed	0.0	9.00
+60628	3/5/2026	PDP4517C	2026 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	2/26/2026	PDP1750C	2026 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	2/20/2026	PDP1727C	2025 AR In-Service Wrap Up	Passed	0.0	0.25
+60628	2/20/2026	PDP1573C	2026 Recognizing  Preventing Positional Asphyxia	Passed	0.0	0.50
+60628	2/19/2026	PDP2207C	2026 SERT Training - ITERATION	Passed	0.0	9.00
+60628	2/12/2026	PDP3076C	2026 SERT Training - FIREARMS	Passed	0.0	4.00
+60628	2/12/2026	PDP2132C	2026 SERT Training - ITERATION	Passed	0.0	4.00
+60628	2/4/2026	PDP2854C	2025 Federal Interaction Reporting	Passed	0.0	0.25
+60628	2/4/2026	PDP1059C	2025-12 Federal Interaction Reporting	Passed	0.0	0.25
+60628	2/4/2026	PDP0228C	After Action Reports PowerPoint (2020)	Passed	0.0	0.50
+60628	2/3/2026	PDP2225C	2025-12 CAO Legal Updates Inventory Searches	Passed	0.0	0.25
+60628	1/30/2026	OCS0553C	Basic Narcotics Investigations	Passed	0.0	80.00
+60628	1/30/2026	PDP2786D	HIDTA Basic Narcotics Investigation Course	Passed	0.0	80.00
+60628	1/22/2026	PDP4425C	2026 SERT Training - FIREARMS	Passed	0.0	9.00
+60628	1/15/2026	PDP1381C	2026 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	1/8/2026	PDP0675C	2026 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	12/30/2025	PDP2960C	Annual Bloodborne Pathogens (CityLearner)	Passed	0.0	1.00
+60628	12/24/2025	PDP1941C	SERT Firearms Training	Passed	0.0	9.00
+60628	12/18/2025	PDP1105C	SERT Scenario Training	Passed	0.0	9.00
+60628	12/11/2025	PDP0824C	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	12/8/2025	PDP0519C	2025-10 CAO Updates Disorderly Conduct  ORS	Passed	0.0	0.25
+60628	12/8/2025	PDP0762C	Emergency Operations Plan (EOP)	Passed	0.0	0.25
+60628	12/5/2025	MISCMAIN	2025 LE Annual Maintenance	Completed	0.0	0.00
+60628	12/4/2025	PDP4169C	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	12/2/2025	PDP0302C	2025-10 CAO Legal Updates for 03/2025	Passed	0.0	0.50
+60628	12/2/2025	PDP3336C	2025-10 National Incident Based Reporting System	Passed	0.0	0.25
+60628	11/26/2025	PDP2603C	2025 SERT Training - FIREARMS	Passed	0.0	9.00
+60628	11/23/2025	PDP3719C	2025-10 CHO Executive Order, DIR 0625.00 Auto	Passed	0.0	0.25
+60628	11/20/2025	PDP3257C	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	11/13/2025	PDP2968C	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	10/25/2025	PDP3698B	2025 Lead Exposure Training	Passed	0.0	1.00
+60628	10/25/2025	PDP4526B	2025 Lead Screening Consent Form	Passed	0.0	0.25
+60628	10/25/2025	PDP1232B	2025 Oregon State Lead Quick Facts	Passed	0.0	0.25
+60628	10/25/2025	PDP4544B	2025 OSHA Lead Exposure Quick Card	Passed	0.0	0.25
+60628	10/25/2025	PDP2961B	2025 PPB Lead Exposures Information	Passed	0.0	0.25
+60628	10/25/2025	PDP1044B	2025-09 CAO Legal Updates for 2/2025	Passed	0.0	0.25
+60628	10/25/2025	PDP2719B	2025-10, Legal Updates: Miranda  Right to Counsel	Passed	0.0	0.25
+60628	10/25/2025	PDP1050B	Annual OSHA Heat Illness Prevention (CityLearner)	Passed	0.0	1.00
+60628	10/24/2025	PDP0507B	2025-9, Legal Updates: State Crimes	Passed	0.0	0.25
+60628	10/24/2025	PDP2620B	Annual CIU NTR Alarm Response Training - Reed	Passed	0.0	0.25
+60628	10/16/2025	PDP4502B	2025 SERT Training - SCENARIO	Passed	0.0	5.00
+60628	10/9/2025	PDP3110B	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	9/19/2025	PDP1077B	2025 SERT Camp Rilea Training	Passed	0.0	50.00
+60628	9/12/2025	PDP1832B	2025-7, Legal Updates: Search  Seizure	Passed	0.0	0.25
+60628	9/5/2025	PDP1568C	2025-3 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
+60628	9/5/2025	PDP2365C	2025-3 Range Qualification Primary Firearm	Passed	0.0	1.00
+60628	8/22/2025	PDP2558C	2025-1 All Sworn In-Service Active Threat, LRE	Passed	0.0	4.50
+60628	8/22/2025	PDP0918C	2025-1 All Sworn In-Service CT Refresher (CIT/MH)	Passed	0.0	0.50
+60628	8/22/2025	PDP1668C	2025-1 All Sworn In-Service CT Refresher	Passed	0.0	1.75
+60628	8/22/2025	PDP2121C	2025-1 All Sworn In-Service PVO	Passed	0.0	2.25
+60628	8/21/2025	PDP4384C	2025-1 All Sworn In-Service ABLE Refresher	Passed	0.0	2.25
+60628	8/21/2025	PDP0017C	2025-1 All Sworn In-Service Firearms Range	Passed	0.0	2.25
+60628	8/21/2025	PDP0355C	2025-1 All Sworn In-Service Intro to Public Order	Passed	0.0	2.25
+60628	8/21/2025	PDP1443C	2025-1 All Sworn In-Service Taser Update	Passed	0.0	2.25
+60628	8/18/2025	PDP0762B	2025 Disability Series Intellectual  Develop	Passed	0.0	0.50
+60628	8/7/2025	PDP3590B	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	7/26/2025	PDP0676B	2025 Advanced Shotgun Operator In-Service	Passed	0.0	5.00
+60628	7/26/2025	PDP0524B	2025-2 Range Qualification Shotgun	Passed	0.0	0.25
+60628	7/26/2025	PDP3288B	2025-2 Range Qualification Shotgun Function Check	Passed	0.0	0.25
+60628	7/25/2025	PDP3488B	2025 SERT Training - FIREARMS	Passed	0.0	18.00
+60628	7/19/2025	PDP1802B	2025 Disability Series: Introduction to Disability	Passed	0.0	0.50
+60628	7/17/2025	PDP1138B	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	7/10/2025	PDP2112B	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	7/3/2025	PDP0568A	2025 SERT Training - FIREARMS	Passed	0.0	9.00
+60628	6/25/2025	PDP2988B	2025 SERT Training - ITERATION	Passed	0.0	9.00
+60628	6/19/2025	PDP1064A	2025 SERT Training - FIREARMS	Passed	0.0	5.00
+60628	6/7/2025	PDP1738B	ORS 181A.440 Airways Part 4	Passed	0.0	0.50
+60628	6/7/2025	PDP1481B	ORS 181A.440 Airways Part 5	Passed	0.0	0.50
+60628	6/6/2025	PDP4532A	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	5/29/2025	PDP3760A	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	5/15/2025	PDP3399A	2025 SERT Training - Scenario	Passed	0.0	9.00
+60628	5/10/2025	PDP2059B	ORS 181A.440 Airways Part 3	Passed	0.0	0.50
+60628	5/9/2025	PDP3305A	CPR/First Aid	Passed	0.0	1.00
+60628	5/9/2025	PDP3090B	2024-5 Naloxone (Narcan) Admin Guidelines	Passed	0.0	0.25
+60628	5/9/2025	PDP2347B	2025-2 CAO Legal Updates for 12/2023-02/2024	Passed	0.0	0.50
+60628	5/9/2025	PDP3882B	2025-3 CAO Legal Updates for 03/2024-06/2024	Passed	0.0	0.75
+60628	5/9/2025	PDP2267B	ORS 181A.440 Airways Part 1	Passed	0.0	0.25
+60628	5/9/2025	PDP0359B	ORS 181A.440 Airways Part 2	Passed	0.0	0.50
+60628	5/8/2025	PDP2846A	2025 SERT Training - FIREARMS	Passed	0.0	9.00
+60628	5/8/2025	PDP0812B	2025-2 Range Qualification AR-15 Qual (20 Yard)	Passed	0.0	0.50
+60628	5/8/2025	PDP3360B	2025-2 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
+60628	5/8/2025	PDP0908B	2025-2 Range Qual Secondary Firearm (50 Round)	Passed	0.0	0.50
+60628	5/8/2025	PDP0468B	2025-2 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	5/1/2025	PDP4079B	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	4/25/2025	PDP3436A	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	4/25/2025	PDP0637A	2025 PPB Honor Guard In-Service	Passed	0.0	10.00
+60628	4/17/2025	PDP1871A	2025 SERT Training - Firearms	Passed	0.0	9.00
+60628	4/10/2025	PDP0391B	2025 SERT Training - FIREARMS	Passed	0.0	9.00
+60628	4/6/2025	PDP4404B	2025 Extreme Risk Protection Orders (ERPOs)	Passed	0.0	0.25
+60628	4/3/2025	PDP3196B	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	3/27/2025	PDP1069A	2025 SERT Training - Iteration	Passed	0.0	8.00
+60628	3/20/2025	PDP1499A	SERT CNT Hostage Scenario Training	Passed	0.0	9.00
+60628	3/13/2025	PDP1867A	2025 SERT Breacher In-Service	Passed	0.0	18.00
+60628	3/8/2025	PDP0221A	2025 Sworn In-Service PVO Stop Stick Intro Video	Passed	0.0	0.25
+60628	3/8/2025	PDP2978A	HR 2.04 Gender Identity Nondiscrimination	Passed	0.0	0.50
+60628	3/6/2025	PDP2870A	2025 SERT Training - Firearms	Passed	0.0	9.00
+60628	2/27/2025	PDP2743A	2025-1 Range Qual 40mm Less Lethal	Passed	0.0	0.50
+60628	2/26/2025	PDP2743A	2025-1 Range Qual 40mm Less Lethal	Passed	0.0	0.50
+60628	2/26/2025	PDP2224A	2025-1 Range Qual AR-15 (20 Yard)	Passed	0.0	1.00
+60628	2/26/2025	PDP1656A	2025-1 Range Qualification Shotgun Function Check	Passed	0.0	0.25
+60628	2/26/2025	PDP3257A	2025-1 Range Qualification Primary Firearm	Passed	0.0	1.50
+60628	2/26/2025	PDP3392A	2025-1 Range Qualification Shotgun	Passed	0.0	0.25
+60628	2/23/2025	PDP3367A	2025 Bridging the Language Gap	Passed	0.0	0.50
+60628	2/23/2025	PDP1564A	2025-1 Bridging the Language Gap	Passed	0.0	0.25
+60628	2/23/2025	PDP1398A	2025-1 City Att Legal Updates for Sep  Oct 2023	Passed	0.0	0.25
+60628	2/23/2025	PDP3324A	2025-1 City Attorney Legal Updates for Nov 2023	Passed	0.0	0.75
+60628	2/23/2025	PDP2899A	Dir 0640.37 Comm with Persons Limited English	Passed	0.0	0.25
+60628	2/23/2025	PDP2157B	2025-1 Revisiting Directive 0850.10: Custody	Passed	0.0	0.25
+60628	2/20/2025	PDP0113A	2025 SERT Training - Scenario	Passed	0.0	9.00
+60628	2/14/2025	PDP0574A	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	2/6/2025	PDP0112A	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	1/30/2025	PDP0926A	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	1/23/2025	PDP3657A	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	1/17/2025	PDP0222A	2024 Deflection Center Video for Law Enforcement	Passed	0.0	0.25
+60628	1/16/2025	PDP0182A	2025 SERT Training - FIREARMS	Passed	0.0	9.00
+60628	1/9/2025	MISCMAIN	2024 LE Annual Maintenance	Completed	0.0	0.00
+60628	1/9/2025	PDP1868A	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	1/2/2025	PDP2785A	2025 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	12/21/2024	PDP1444A	2024 ECIT Dispatch Update Video	Passed	0.0	0.25
+60628	12/21/2024	PDP0578A	Emergency Operations Plan (EOP) VLP	Passed	0.0	0.25
+60628	12/10/2024	PDP1039A	2024-3 All Sworn In-Service CAO Legal Updates	Passed	0.0	2.50
+60628	12/10/2024	PDP1764A	2024-3 All Sworn In-Service MFF: APR	Passed	0.0	1.00
+60628	12/10/2024	PDP0414A	2024-3 All Sworn In-Service MFF: Formations	Passed	0.0	1.00
+60628	12/10/2024	PDP3474A	2024-3 All Sworn In-Service MFF PO Events	Passed	0.0	1.50
+60628	12/10/2024	PDP0800A	2024-3 All Sworn In-Service MFF: Scenarios	Passed	0.0	2.00
+60628	12/10/2024	PDP0945A	2024-3 All Sworn In-Service MFF: Use of Force TT	Passed	0.0	1.00
+60628	12/9/2024	PDP3186A	2024-3 All Sworn In-Service ABLE (CIT)	Passed	0.0	1.00
+60628	12/9/2024	PDP1550A	2024-3 All Sworn In-Service ABLE (Ethics)	Passed	0.0	1.00
+60628	12/9/2024	PDP1123A	2024-3 All Sworn In-Service Control Tactics	Passed	0.0	2.25
+60628	12/9/2024	PDP3558A	2024-3 All Sworn In-Service Patrol Procedures	Passed	0.0	2.50
+60628	12/9/2024	PDP0972A	2024-3 All Sworn In-Service Wellness Elective	Passed	0.0	2.25
+60628	11/27/2024	PDP4007A	2024 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	11/15/2024	PDP2376A	2024 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	11/1/2024	PDP3200A	2024-3 IS CAO Legal Updates Supplemental Training	Passed	0.0	0.25
+60628	10/31/2024	PDP1705A	2024 SERT Training - ITERATION	Passed	0.0	9.00
+60628	10/24/2024	PDP3632A	2024 SERT Training - FIREARMS	Passed	0.0	5.00
+60628	10/7/2024	PDP3714A	2024-3 Range Qualification CEW	Passed	0.0	0.50
+60628	10/6/2024	PDP3457A	2024 40mm Less Lethal New Operator	Passed	0.0	18.00
+60628	10/6/2024	PDP3839A	2024-3 Range Qualification 40mm Less Lethal	Passed	0.0	0.50
+60628	10/3/2024	PDP2855A	2024-3 Range Qualification AR-15 (20 Yard)	Passed	0.0	0.50
+60628	10/3/2024	PDP2841A	2024-3 Range Qualification AR-15 (100 Yard)	Passed	0.0	0.50
+60628	10/3/2024	PDP4038A	2024-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	10/1/2024	PDP0899A	Red Dot Optic Transition Course	Passed	0.0	17.00
+60628	10/1/2024	PDP4038A	2024-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	9/30/2024	PDP3890A	2023-4 CAO Legal Updates for 04/2023	Passed	0.0	0.25
+60628	9/30/2024	PDP1954A	2024 Lead Exposure Training	Passed	0.0	0.75
+60628	9/30/2024	PDP0311A	2024 Oregon State Lead Quick Facts	Passed	0.0	0.25
+60628	9/30/2024	PDP0737A	2024 OSHA Heat Illness Prevention with CityLearner	Passed	0.0	1.00
+60628	9/30/2024	PDP3193A	2024 OSHA Lead Exposure Quick Card	Passed	0.0	0.25
+60628	9/30/2024	PDP2119A	2024 PPB Lead Exposures Information	Passed	0.0	0.25
+60628	9/30/2024	PDP3146A	2024-4 CAO Legal Updates for 04/2024	Passed	0.0	0.25
+60628	9/30/2024	PDP4454A	2024-7 CAO Legal Updates for 07/2024	Passed	0.0	0.25
+60628	9/30/2024	PDP0370A	2024-9 CAO Legal Updates for 09/2024	Passed	0.0	0.50
+60628	9/30/2024	PDP0918A	City of Portland Bloodborne Pathogens	Passed	0.0	1.00
+60628	9/30/2024	PDP1283A	Directive 0910.00 Update: De Minimis Force	Passed	0.0	0.25
+60628	9/30/2024	PDP1882A	School Emergency Actions	Passed	0.0	0.25
+60628	9/19/2024	PDP1929A	2024 SERT Training (RILEA) - SCENARIO	Passed	0.0	36.00
+60628	9/12/2024	PDP2855A	2024-3 Range Qualification AR-15 (20 Yard)	Passed	0.0	0.50
+60628	9/12/2024	PDP4038A	2024-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	8/29/2024	PDP2600A	2024 Body Worn Camera Investigator Course	Passed	0.0	2.50
+60628	7/12/2024	SMP3051A	2024 OTOA Basic SWAT STUDENT	Passed	0.0	40.00
+60628	6/27/2024	MISCMAIN	2024 LE Basic 3 Year Maintenance	Completed	0.0	0.00
+60628	5/2/2024	PDP1247A	2024 SERT Training - CLASSROOM	Passed	0.0	9.00
+60628	4/25/2024	PDP4113A	2024 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	4/12/2024	PDP0779A	2023 PPB Honor Guard In Service Training	Passed	0.0	9.00
+60628	3/28/2024	PDP2670A	2024 SERT Training - FIREARMS	Passed	0.0	9.00
+60628	3/28/2024	PDP1617A	2024-1 Range Qualification AR-15 Qualification (20	Passed	0.0	1.00
+60628	3/28/2024	PDP3609A	2024-1 Range Qualification Primary Firearm	Passed	0.0	1.00
+60628	3/21/2024	PDP2707A	2024 SERT Training - SCENARIO	Passed	0.0	9.00
+60628	3/14/2024	PDP2935A	2024 SERT Training - ITERATION	Passed	0.0	9.00
+60628	2/29/2024	PDP0535A	2024 SERT Training - ITERATION	Passed	0.0	9.00
+60628	2/27/2024	PDP1287A	2024-1 All Sworn In-Service PVO High Speed Lapping	Passed	0.0	2.50
+60628	2/27/2024	PDP2537A	2024-1 All Sworn In-Service PVO Pursuit Policy	Passed	0.0	1.50
+60628	2/15/2024	PDP3566A	2023 Active Stolen Vehicles Hotsheet	Passed	0.0	0.25
+60628	2/15/2024	PDP2811A	2023 Behavioral Health Unit Referrals	Passed	0.0	0.25
+60628	2/14/2024	PDP2239A	2024-1 Range Qualification Shotgun	Passed	0.0	0.25
+60628	2/14/2024	PDP3618A	2024-1 Range Qual Secondary Firearm (50 Rd)	Passed	0.0	0.50
+60628	2/14/2024	PDP0088A	2024-1 Range Qualification Shotgun Function Check	Passed	0.0	0.25
+60628	2/5/2024	VND3218A	28 CFR 23 and WSIN Resources	Passed	0.0	2.00
+60628	1/18/2024	PDP1335A	2024 PVO Inservice Instructor Orientation	Passed	0.0	5.00
+60628	1/18/2024	PDP2389A	2024 PVO Inservice Instructor Orientation	Passed	0.0	4.00
+60628	1/6/2024	PDP1518A	2023 DIR 0630.05 Vehicle Interventions and Pursuit	Passed	0.0	0.25
+60628	11/14/2023	PDP1456A	2023 PPB Honor Guard 21 Gun/Rifle IS	Passed	0.0	10.00
+60628	10/28/2023	PDP1738A	2022-10 CAO Legal Updates	Passed	0.0	0.25
+60628	10/28/2023	PDP2137A	2023 DIR 0620.00 BWC Use and Management	Passed	0.0	0.25
+60628	10/28/2023	PDP0087A	2022-9 CAO Legal Updates	Passed	0.0	0.25
+60628	10/28/2023	PDP3941A	2023 PCJP and Restorative Justice Referrals	Passed	0.0	0.50
+60628	10/28/2023	PDP1018A	2023-2 Tips  Techniques BWC Pilot Policy and FAQ	Passed	0.0	0.25
+60628	10/24/2023	PDP0725A	2023-2 All Sworn In-Service ABLE Scenario	Passed	0.0	1.00
+60628	10/24/2023	PDP4482A	2023-2 All Sworn In-Service BWC Policy	Passed	0.0	2.00
+60628	10/24/2023	PDP2093A	2023-2 All Sworn In-Service BWC Test	Passed	0.0	0.50
+60628	10/24/2023	PDP2405A	2023-2 All Sworn In-Service Firearms 2	Passed	0.0	2.50
+60628	10/24/2023	PDP3828A	2023-2 All Sworn In-Service Legal Updates	Passed	0.0	1.50
+60628	10/24/2023	PDP0670A	2023-2 All Sworn In-Service PP Scenarios	Passed	0.0	1.50
+60628	10/23/2023	PDP3984A	2023-2 All Sworn In-Service Firearms 1	Passed	0.0	2.50
+60628	10/23/2023	PDP2793A	2023-2 All Sworn In-Service Crime Scene Mgmt	Passed	0.0	1.50
+60628	10/23/2023	PDP0120A	2023-2 All Sworn In-Service PP Mental Health 1	Passed	0.0	1.00
+60628	10/23/2023	PDP4523A	2023-2 All Sworn In-Service PP Mental Health 2	Passed	0.0	1.50
+60628	10/23/2023	PDP1908A	2023-2 All Sworn In-Service TII Equity 1	Passed	0.0	1.00
+60628	10/23/2023	PDP1415A	2023-2 All Sworn In-Service TII Equity 2	Passed	0.0	1.50
+60628	10/8/2023	PDP2166A	2023-3 AR-15 Patrol Rifle Operators Course	Passed	0.0	60.00
+60628	10/6/2023	PDP4431A	2023-3 Range Qual AR-15 Qualification (20 Yard)	Passed	0.0	0.50
+60628	8/21/2023	MISCMAIN	2023 LE Annual Maintenance	Completed	0.0	0.00
+60628	8/3/2023	PDP0196A	2023 Axon CEW Annual Update	Passed	0.0	0.50
+60628	7/22/2023	PDP0931A	City of Portland Bloodborne Pathogens	Passed	0.0	1.00
+60628	7/14/2023	PDP4002A	2023 Field Drug Test Kits	Passed	0.0	0.25
+60628	7/14/2023	PDP4288A	2023 Lead Exposure Training	Passed	0.0	1.25
+60628	7/14/2023	PDP1721A	2021 Training Emergency Entry Recap Video	Passed	0.0	0.25
+60628	6/29/2023	PDP1420A	2023-1 Shotgun Operators In-Service Training	Passed	0.0	10.00
+60628	6/29/2023	PDP3364A	2023-2 Range Qualification Shotgun	Passed	0.0	0.50
+60628	6/29/2023	PDP3316A	2023-2 Range Qualification Shotgun Function Check	Passed	0.0	0.25
+60628	6/25/2023	PDP1996A	2023 PVO Satellite Instructor School - pt 2	Passed	0.0	20.00
+60628	6/23/2023	PDP1390A	2021-9 TT  Protecting Workers from the Dangers	Passed	0.0	0.25
+60628	6/23/2023	PDP2848A	2022-6 CAO Legal Updates for 06/2022	Passed	0.0	0.25
+60628	6/23/2023	PDP2465A	2022-7 CAO Legal Updates for 07/2022	Passed	0.0	0.25
+60628	6/23/2023	PDP4227A	2023 OSHA Heat Illness Prevention with CityLearner	Passed	0.0	1.00
+60628	6/16/2023	PDP0226A	2023 Directive 650.00 Consent Searches	Passed	0.0	0.25
+60628	6/15/2023	PDP0519A	2023-2 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	6/15/2023	PDP0401A	2023-2 Range Qual Secondary Firearm (25 rd)	Passed	0.0	0.50
+60628	5/25/2023	PDP1329A	CPR/First Aid	Passed	0.0	1.75
+60628	5/21/2023	PDP4467A	2023 PVO Satellite Instructor School - pt 1	Passed	0.0	20.00
+60628	5/11/2023	PDP3382A	2023 PVO Satellite Instructor School	Passed	0.0	40.00
+60628	4/28/2023	PDP1487A	2023 New Patrol Vehicles	Passed	0.0	0.25
+60628	4/14/2023	PDP4344A	2023 PPB Honor Guard In Service Training	Passed	0.0	10.00
+60628	4/13/2023	PDP4280A	2023 City of Portland Police SharePoint Policy	Passed	0.0	0.50
+60628	4/13/2023	PDP3730A	2023 Microsoft Office Teams Usage Policy	Passed	0.0	0.25
+60628	4/13/2023	PDP1104A	2023 Microsoft OneDrive Usage Policy	Passed	0.0	0.25
+60628	4/13/2023	PDP2994A	2023 Microsoft PowerPoint Online Recorded Training	Passed	0.0	1.00
+60628	4/13/2023	PDP0062A	2023 Microsoft_Cloud Storage with OD and SP	Passed	0.0	1.00
+60628	4/13/2023	PDP1023A	2023 Microsoft_Teams Recorded Training	Passed	0.0	1.00
+60628	4/13/2023	PDP0862A	2023 Police SharePoint Governance	Passed	0.0	0.25
+60628	4/6/2023	PDP0010A	2023 Microsoft_Outlook Online Recording	Passed	0.0	1.00
+60628	4/6/2023	PDP3866A	2023 Microsoft_Excel Online Recording	Passed	0.0	1.00
+60628	4/5/2023	PDP1556A	2023 Microsoft_Word Online Recording	Passed	0.0	1.00
+60628	3/9/2023	PDP06854	2023 Karly's Law - Oregon Child Abuse Solutions	Passed	0.0	0.50
+60628	3/9/2023	PDP09073	2023 Terminator Tire Deflation Device	Passed	0.0	0.25
+60628	3/7/2023	PDP35372	2022 Naxolone Administration	Passed	0.0	0.25
+60628	3/7/2023	PDP42753	2022 Respiratory Protection: Yearly Screening	Passed	0.0	0.25
+60628	3/7/2023	PDP27304	2023 Naxolone Narcan Distribution	Passed	0.0	0.25
+60628	3/7/2023	PDP30154	Annual CIU NTR Alarm Response Trng Reed Research	Passed	0.0	0.25
+60628	2/19/2023	PDP36377	2023-1 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	2/19/2023	PDP15461	2023-1 Range Qualification Shotgun Function Check	Passed	0.0	0.25
+60628	2/19/2023	PDP23052	2023-1 Range Qualification Shotgun	Passed	0.0	0.25
+60628	2/14/2023	PDP2387A	2023-1 All Sworn In-Service Field Arrest	Passed	0.0	0.50
+60628	2/14/2023	PDP1421A	2023-1 All Sworn In-Service Internal Affairs	Passed	0.0	1.00
+60628	2/14/2023	PDP2123A	2023-1 All Sworn In-Service Scenarios	Passed	0.0	3.50
+60628	2/13/2023	PDP0808A	2023-1 All Sworn In-Service Crowd Mgmt.	Passed	0.0	2.00
+60628	2/13/2023	PDP1243A	2023-1 All Sworn In-Service Crowd Mgmt.	Passed	0.0	2.00
+60628	2/13/2023	PDP1261A	2023-1 All Sworn In-Service Legal Updates	Passed	0.0	2.00
+60628	2/13/2023	PDP2960A	2023-1 All Sworn In-Service MFF Leadership	Passed	0.0	1.00
+60628	2/13/2023	PDP1448A	2023-1 All Sworn In-Service MFF Other	Passed	0.0	5.00
+60628	2/13/2023	PDP0098A	2023-1 All Sworn In-Service Wellness	Passed	0.0	1.00
+60628	2/10/2023	PDP33827	2022-12 CAO Case Law Updates for 12/2022	Passed	0.0	0.25
+60628	2/8/2023	MISCMAIN	2022 LE Annual Maintenance	Completed	0.0	0.00
+60628	1/20/2023	PDP16862	DIR 0635.10 PPB Response to Public Order Events	Passed	0.0	0.25
+60628	1/7/2023	PDP33753	2022-3 TT Oregon Ballot Measure 114	Passed	0.0	0.50
+60628	1/7/2023	PDP33178	Oregon Ballot Measure 114	Passed	0.0	0.25
+60628	12/22/2022	PDP36927	2022-5 CAO Legal Updates for 05/2022	Passed	0.0	0.25
+60628	12/15/2022	PDP30452	2022-3 Range Qualification Shotgun	Passed	0.0	0.25
+60628	12/15/2022	PDP42069	2022-3 Range Qualification Shotgun Function Check	Passed	0.0	0.25
+60628	12/2/2022	PDP44436	2022 Post Shooting Response	Passed	0.0	0.50
+60628	12/2/2022	PDP26920	OIS Supervisor Checklist	Passed	0.0	0.25
+60628	11/25/2022	PDP40447	2022 MCDA Probable Cause Refresher Training	Passed	0.0	0.25
+60628	11/17/2022	PDP37226	2022-11 EO Clarification Regarding DIR 1010  1015	Passed	0.0	0.25
+60628	11/3/2022	PDP33717	2022 Crowd Management	Passed	0.0	0.50
+60628	10/26/2022	PDP27396	2022-4 CAO Legal Updates for 04/2022	Passed	0.0	0.25
+60628	10/21/2022	PDP28840	2022-3 CAO Legal Updates for 03/2022	Passed	0.0	0.25
+60628	10/21/2022	PDP10530	DIR 850.22, 850.21, 850.25, 850.20 with KC	Passed	0.0	1.25
+60628	10/12/2022	PDP25823	2022-3 Range Qualification CEW	Passed	0.0	0.50
+60628	10/12/2022	PDP14293	2022-3 Range Qualification Secondary FA (50 Rd)	Passed	0.0	0.50
+60628	10/4/2022	PDP11045	2022-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	9/27/2022	PDP01374	2022-2 In-Service ABLE/Active Bystandarship for LE	Passed	0.0	2.00
+60628	9/27/2022	PDP07952	2022-2 In-Service HRAR 2.02 Refresher	Passed	0.0	1.00
+60628	9/27/2022	PDP03645	2022-2 In-Service Legal Updates/Directive 1010.00	Passed	0.0	2.00
+60628	9/27/2022	PDP38421	2022-2 In-Service Patrol Procedures/Drills	Passed	0.0	2.00
+60628	9/27/2022	PDP37066	2022-2 In-Service Mental Health/CIT Updates	Passed	0.0	1.00
+60628	9/6/2022	PDP29706	2022-3 Range Qualification Secondary FA (25 Round)	Passed	0.0	0.50
+60628	8/31/2022	PDP32096	DIR 0910.00, Use of Force Reporting, Review,  Inv	Passed	0.0	0.25
+60628	8/31/2022	PDP37114	DIR 1010.00, Use of Force (effective 11/15/2022)	Passed	0.0	0.25
+60628	8/31/2022	PDP39675	DIR 1015.00, Less Lethal Weapons and Tools	Passed	0.0	0.25
+60628	8/23/2022	PDP43345	2022 Active Threat Training	Passed	0.0	20.00
+60628	8/15/2022	PDP26686	Amended DOJ Settlement Agreement	Passed	0.0	1.00
+60628	8/15/2022	PDP38585	AXON CEW Annual Update	Passed	0.0	1.00
+60628	8/2/2022	PDP05995	2022 OSHA Heat Illness Prevention with CityLearner	Passed	0.0	1.00
+60628	8/2/2022	PDP30324	2022-1 CAO Legal Updates for 01/2022	Passed	0.0	0.25
+60628	8/2/2022	PDP36163	2022-2- CAO Legal Updates 02/2022	Passed	0.0	0.25
+60628	8/2/2022	PDP14206	2022-1 Tips and Techniques Corrective Action Guide	Passed	0.0	0.75
+60628	8/2/2022	PDP05316	2022-7 Executive Order: Corrective Action Guide	Passed	0.0	0.25
+60628	7/28/2022	PDP13658	2022 DIR 650.00 Search, Seizures, and Inventories	Passed	0.0	0.25
+60628	7/28/2022	PDP25814	2022 Voice Record Pro App	Passed	0.0	0.25
+60628	7/5/2022	PDP11567	2022 DIR 835.20 Managing Public Spaces	Passed	0.0	0.25
+60628	7/4/2022	PDP33630	City of Portland Bloodborne Pathogens	Passed	0.0	1.00
+60628	6/21/2022	PDP16854	2022-2 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	6/21/2022	PDP25990	2022-2 Range Qualification Secondary Firearm 25rd	Passed	0.0	0.50
+60628	6/7/2022	PDP05147	2022 Language  Culture - Informal Interpreters	Passed	0.0	0.25
+60628	6/7/2022	PDP23522	2022 Queer Policy - Policy Scenarios	Passed	0.0	0.25
+60628	5/7/2022	PDP18820	Dir 0320.00, PPB Rprtng of Ptnl Exculpatory Info	Passed	0.0	0.25
+60628	5/5/2022	PDP21588	2022 PIT and Ramming	Passed	0.0	0.25
+60628	4/26/2022	PDP03030	Dir 0630.60, Vehicle Disposition and Impoundment	Passed	0.0	0.25
+60628	4/25/2022	PDP38945	2021-11 CAO Legal Updates for November 2021	Passed	0.0	0.25
+60628	4/25/2022	PDP42276	2021-12 CAO Legal Updates for December 2021	Passed	0.0	0.25
+60628	4/25/2022	PDP03522	2022 Queer Policy Pronouns	Passed	0.0	0.25
+60628	4/5/2022	PDP42419	2021-10 CAO Legal Updates for October 2021	Passed	0.0	0.25
+60628	3/31/2022	PDP2350A	2022 HB 2513 Airways	Passed	0.0	2.00
+60628	3/29/2022	PDP10575	2022 EAP-Crisis Planning	Passed	0.0	0.25
+60628	3/29/2022	PDP25308	2022 Vocabulary in LGBTQIA2S+/Queer Community	Passed	0.0	0.25
+60628	3/28/2022	E11PDP19	FTM Equivalency Review (Portland Police Bureau)	Completed	0.0	50.00
+60628	3/21/2022	PDP17743	2021-8 City Attorney's Legal Updates - Aug. 2021	Passed	0.0	0.25
+60628	3/21/2022	PDP23946	2021-9 City Attorney's Legal Update for Sept. 2021	Passed	0.0	0.25
+60628	3/21/2022	PDP04336	CIU NTR Alarm Resp. Reed Research Nuclear Reactor	Passed	0.0	0.25
+60628	2/21/2022	PDP34522	Interacting with Member LGBTQIA2S+ Chief's Message	Passed	0.0	0.25
+60628	2/7/2022	PDP34045	2022 Training 3M N Series Helmet	Passed	0.0	0.25
+60628	2/7/2022	PDP02637	2022-1 Chief's Office Bill 2928: Crowd Control	Passed	0.0	0.15
+60628	1/13/2022	PDP15880	2022-1 Range Qualification Shotgun	Passed	0.0	0.25
+60628	1/13/2022	PDP31806	2022-1 Range Qualification Shotgun Function Check	Passed	0.0	0.25
+60628	1/13/2022	PDP12489	2022-1 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	12/22/2021	PDP36885	2021 Training New Pistol Qualification	Passed	0.0	0.25
+60628	12/22/2021	PDP14510	Directive 630.15 Foot Pursuits Video Part 2	Passed	0.0	0.25
+60628	12/22/2021	PDP11483	Directive 630.15 Foot Pursuits Video Part 1	Passed	0.0	0.25
+60628	11/23/2021	PDP07854	2021 Language Access-Util Bilingual Bureau Members	Passed	0.0	0.25
+60628	11/22/2021	PDP38207	2021-3 City Attorney's Legal Updates for 3/2021	Passed	0.0	0.50
+60628	11/22/2021	PDP34501	2021-4 City Attorney's Legal Updates for 4/2021	Passed	0.0	0.25
+60628	11/22/2021	PDP26000	2021-5 City Attorney's Legal Updates for 5/2021	Passed	0.0	0.25
+60628	11/22/2021	PDP38317	2021-6 City Attorney's Legal Updates for 6/2021	Passed	0.0	0.25
+60628	11/22/2021	PDP16654	2021-7 City Attorney's Legal Updates for 7/2021	Passed	0.0	0.25
+60628	11/4/2021	PDP38017	2021-12 TipsTech Request Emer Ping Cell Device	Passed	0.0	0.25
+60628	10/25/2021	PDP18806	2020-12 CAO Legal Updates for 12/2020-Updated	Passed	0.0	0.25
+60628	10/25/2021	PDP44558	2020-12 CAO Legal Updates for 12.2020-Updated	Passed	0.0	0.25
+60628	10/25/2021	PDP18114	2021-2 City Attorney's Legal Updates for 2/2021	Passed	0.0	0.25
+60628	10/18/2021	PDP16282	2021-11 TipsTech Unlawful Street Takeovers.Events	Passed	0.0	0.25
+60628	10/12/2021	PDP24543	2020-11 City Attorney's Legal Updates for 11/2020	Passed	0.0	0.25
+60628	10/12/2021	PDP27760	2021-1 City Attorney's Legal Updates for 1/2021	Passed	0.0	0.50
+60628	10/11/2021	PDP04708	2021 External Training ABLE Training Ethics	Passed	0.0	4.00
+60628	10/11/2021	PDP02692	2021 External Training ABLE Training Use of Force	Passed	0.0	4.00
+60628	10/6/2021	PDP15092	2021-10 TipsTech CiteInLieuWarrants Notifications	Passed	0.0	0.25
+60628	10/4/2021	PDP17817	2021 Training Emergency Entry Recap Video	Passed	0.0	0.25
+60628	9/30/2021	PDP34409	2021 City of Portland Bloodborne Pathogens	Passed	0.0	1.00
+60628	9/13/2021	PDP01693	2021 Training All Sworn Crowd Control Training CAO	Passed	0.0	2.00
+60628	9/13/2021	PDP22338	2021 Training All Sworn Crowd Control Training Chi	Passed	0.0	0.42
+60628	9/13/2021	PDP25601	2021 Training All Sworn Crowd Control Training Int	Passed	0.0	0.08
+60628	9/13/2021	PDP20476	2021 Training All Sworn Crowd Control Training Mob	Passed	0.0	0.42
+60628	9/13/2021	PDP21907	2021 Training All Sworn Crowd Control Training For	Passed	0.0	1.83
+60628	9/13/2021	PDP42579	2021 Crowd Control Training Procedural Justice	Passed	0.0	0.75
+60628	9/13/2021	PDP42053	2021 Training All Sworn Crowd Control Training	Passed	0.0	6.00
+60628	8/30/2021	PDP12662	2021-9 Tips  Tech Dangers of High/Extreme Heat	Passed	0.0	0.25
+60628	8/30/2021	PDP04285	2021 OSHA Heat Illness Prevention Video	Passed	0.0	0.25
+60628	8/11/2021	PDP23514	2021 Training Response to Calls Involving Youth	Passed	0.0	0.75
+60628	8/9/2021	PDP16058	2021 Language Access - LanguageLine	Passed	0.0	0.25
+60628	8/9/2021	PDP05749	2021 Language Access - LEP Testimonial	Passed	0.0	0.25
+60628	8/9/2021	PDP22491	2021-8 Tips  Tech Ballot Measure 110 - Update	Passed	0.0	0.25
+60628	8/9/2021	PDP19421	Online In-Service Directive 870.25 Holding Rooms	Passed	0.0	0.25
+60628	7/8/2021	PDP04678	2021-7 Tips  Tech Bureau Issued Utility Knives	Passed	0.0	0.25
+60628	6/4/2021	PDP02154	2021 Language Access-Translation  Interpretation	Passed	0.0	0.25
+60628	6/4/2021	PDP13788	2021 Procedural Justice	Passed	0.0	0.75
+60628	5/17/2021	PDP03532	CPR/First Aid	Passed	0.0	1.75
+60628	5/15/2021	PDP13551	2021 Equity Training Series Racism Part 2	Passed	0.0	0.25
+60628	5/15/2021	PDP22460	2021 Language Access Introduction	Passed	0.0	0.25
+60628	5/14/2021	PDP17522	2021 Crime Victims' Rights	Passed	0.0	0.25
+60628	5/14/2021	PDP15799	2021 Legal Updates	Passed	0.0	0.75
+60628	5/11/2021	PDP21086	2021 Equity Training Series Racism Part 1	Passed	0.0	0.25
+60628	4/26/2021	PDP12819	2021 The Advanced SEND Protocol Video	Passed	0.0	0.25
+60628	4/19/2021	PDP04445	2021-6 Tips  Techniques Crowd Control Vehicles	Passed	0.0	0.25
+60628	4/19/2021	PDP12061	2021 Training Crowd Control Vehicles	Passed	0.0	0.25
+60628	4/15/2021	PDP18257	2020 CAO IPO/McNally Refresh Train (resend)	Passed	0.0	0.50
+60628	4/15/2021	PDP19698	2020 CAO Newspapers/SimonTRO (resend)	Passed	0.0	0.25
+60628	4/14/2021	PDP01018	2020 CAO Don't Shoot PDX/Hernandez (resend)	Passed	0.0	0.25
+60628	4/14/2021	PDP02175	2020 Hernandez TRO Don't Shoot Portland v Portland	Passed	0.0	0.50
+60628	4/14/2021	PDP27769	2020 City Attorney's ACLU/Bushong TRO (resend)	Passed	0.0	0.25
+60628	4/14/2021	PDP40867	2021 Hernandez Opinion/Order Don't Shoot PDX v PDX	Passed	0.0	0.25
+60628	3/27/2021	PDP24601	2021 Equity Training Series - Preparation	Passed	0.0	0.50
+60628	3/27/2021	PDP02745	2021 Interoception and Mindful Movement	Passed	0.0	0.75
+60628	3/27/2021	PDP22216	2021 Chicago Case Study	Passed	0.0	0.25
+60628	3/24/2021	BPT12720	RADAR/LIDAR - Practical	Passed	0.0	16.00
+60628	3/23/2021	PDP15770	2021 Traffic Radar/LIDAR Training	Passed	0.0	18.00
+60628	2/28/2021	PDP32331	2021 Mental Wellness	Passed	0.0	1.25
+60628	2/28/2021	PDP41550	2021-5 TipsTech LMS KnowledgeBank/Document Search	Passed	0.0	0.25
+60628	2/28/2021	PDP03228	Annual CIU NTR Alarm Response Training	Passed	0.0	0.25
+60628	2/5/2021	MFS00935	Defensive Tactics, Taser, Chaotic Events	Passed	0.0	8.00
+60628	1/29/2021	PDP00435	2021-1 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	1/29/2021	PDP15120	2021-1 Range Qualification Shotgun	Passed	0.0	0.25
+60628	1/29/2021	PDP13400	2021-1 Range Qualification Shotgun Function Check	Passed	0.0	0.25
+60628	1/19/2021	PDP11460	2021 Box-In Refresher	Passed	0.0	0.25
+60628	1/19/2021	PDP18136	2021 CEW Annual Update	Passed	0.0	1.00
+60628	1/19/2021	PDP05057	2021 Equity Training Series Introduction	Passed	0.0	0.25
+60628	1/19/2021	PDP05106	2021 Legal Bulletin Effects Measure 110 on Invstgn	Passed	0.0	0.50
+60628	1/19/2021	PDP17893	2021 Measure 110 Bullet Points	Passed	0.0	0.25
+60628	1/19/2021	PDP13891	2021 TECC Refresher	Passed	0.0	0.75
+60628	1/19/2021	PDP18966	2021-1 Tips Techniques HB 4205	Passed	0.0	0.25
+60628	1/19/2021	PDP10276	2021-2 Tips  Tech Domestic Violence Investigation	Passed	0.0	0.25
+60628	1/19/2021	PDP25688	2021-3 Tips  Tech Ballot Measure 110 Summary	Passed	0.0	0.25
+60628	1/7/2021	PDP23880	2020-7 City Attorney's Office Legal Updates 7.2020	Passed	0.0	0.75
+60628	1/7/2021	PDP34167	2020-8 City Attorney's Office Legal Updates 8/2020	Passed	0.0	0.25
+60628	1/7/2021	PDP30680	2020-9 City Attorney's Office Legal Updates 9/2020	Passed	0.0	0.25
+60628	1/5/2021	PDP29132	2020-10 City Attorney's Legal Updates 10/2020	Passed	0.0	0.25
+60628	12/24/2020	PDP04652	2020 City of Portland Bloodborne Pathogens	Passed	0.0	0.75
+60628	12/16/2020	PDP22647	2020 Advanced Academy Control Tactics	Passed	0.0	38.00
+60628	12/16/2020	PDP05893	2020 Advanced Academy Firearms	Passed	0.0	33.50
+60628	12/15/2020	PDP17104	2020 Advanced Academy Patrol Procedures (FA/UoF)	Passed	0.0	111.50
+60628	12/8/2020	PDP14833	2020 Advanced Academy Law	Passed	0.0	4.00
+60628	12/7/2020	PDP37866	2020 Roles/Resp PPB on Mental Health Related Calls	Passed	0.0	1.00
+60628	12/3/2020	PDP12780	2020 CHO Stops App Update	Passed	0.0	0.50
+60628	12/2/2020	PDP10688	2020 Advanced Academy Police Vehicle Ops (FA/UoF)	Passed	0.0	15.50
+60628	11/30/2020	PDP38556	2020 City Attorney's Off IPO/McNally Refresh Train	Passed	0.0	0.50
+60628	11/30/2020	PDP16277	2020 City Attorney's Off Index Newspapers/SimonTRO	Passed	0.0	0.25
+60628	11/30/2020	PDP21399	2020 Presumpt Declination DUIIs Invl Hosp BAC	Passed	0.0	0.25
+60628	11/30/2020	PDP05103	2020-9 Tips  Techniques Car Voucher Program	Passed	0.0	0.25
+60628	11/30/2020	PDP09077	2020-6 City Attorney's Office Legal Updates 6/2020	Passed	0.0	0.25
+60628	11/10/2020	PDP04229	2020 Advanced Academy Police Vehicle Ops (Other)	Passed	0.0	4.50
+60628	11/9/2020	PDP22811	2020 Advanced Academy Patrol Procedures (Other)	Passed	0.0	2.00
+60628	11/3/2020	PDP36872	2020 City Attorney's Off Don't Shoot PDX/Hernandez	Passed	0.0	0.25
+60628	11/3/2020	PDP33124	2020-8 TipsTech Extreme Risk Protection Orders	Passed	0.0	0.25
+60628	11/3/2020	PDP44040	2020 City Attorney's Office ACLU/Bushong TRO Tng	Passed	0.0	0.25
+60628	10/31/2020	PDP23847	2020-2 Range Qualification Primary Firearm	Passed	0.0	0.50
+60628	10/31/2020	PDP03569	2020-2 Range Qualification Shotgun	Passed	0.0	0.25
+60628	10/31/2020	PDP19472	2020-2 Range Qualification Shotgun Function Check	Passed	0.0	0.25
+60628	10/29/2020	PDP13843	2020 Advanced Academy Orientation and Expectations	Passed	0.0	1.00
+60628	10/27/2020	PDP29362	2020-3 City Attorney's Office Legal Updates 3/2020	Passed	0.0	0.50
+60628	10/27/2020	PDP11258	2020-5 City Attorney's Office Legal Updates 5/2020	Passed	0.0	0.50
+60628	10/27/2020	PDP18439	2020-5 Tips  Tech Drug Packaging/Crime Lab Sub	Passed	0.0	0.25
+60628	10/15/2020	PDP27781	2020-2 City Attorney's Office Legal Updates 2/2020	Passed	0.0	0.50
+60628	10/15/2020	PDP13911	2020-6 Tips  Techniques Public Safety Statement	Passed	0.0	0.25
+60628	10/15/2020	PDP00994	2020-7 TipsTech Phillips Laser Protective Eyewear	Passed	0.0	0.25
+60628	10/12/2020	PDP34598	Taser X2 Operator Course	Passed	0.0	12.00
+60628	10/5/2020	PDP34093	CPR/First Aid	Passed	0.0	3.00
+60628	10/1/2020	PDP03597	2020 FTEP Post Basic Use of Force Class	Passed	0.0	4.00
+60628	9/30/2020	PDP11337	2020 FTEP Orientation	Passed	0.0	6.50
+60628	9/29/2020	PDP19099	WMD/Terrorism Awareness for Emergency Responders	Passed	0.0	4.00
+60628	9/29/2020	PDP25410	2020 CIU NTR Alarm Response Training	Passed	0.0	0.25
+60628	9/29/2020	PDP28050	2020 Training Segmenting Video	Passed	0.0	0.25
+60628	9/29/2020	PDP27440	2020-4 City Attorney's Office Legal Updates 4/2020	Passed	0.0	0.50
+60628	9/29/2020	PDP08412	2020 FTEP Post-DPSST Firearms	Passed	0.0	13.00
+60628	9/29/2020	PDP20000	2020-2 Range Qual Secondary Firearm (25 Rd)	Passed	0.0	0.50
+60628	9/25/2020	M10-19A	DPSST Basic Police Course	Passed	0.0	640.00
+60628	6/24/2020	PDP11579	2020 Zoom Academy VanPort Equity	Passed	0.0	2.00
+60628	6/16/2020	PDP30646	2019 Training Public Safety Support Specialist Vid	Passed	0.0	0.25
+60628	6/16/2020	PDP33490	2019 City of Portland PBEM NET Roll Call Video	Passed	0.0	0.25
+60628	6/16/2020	PDP19636	2019 Critical Incident Board Video	Passed	0.0	0.25
+60628	6/16/2020	PDP05108	2019 Training PPB Wellness Program Introduction	Passed	0.0	0.25
+60628	6/16/2020	PDP12849	2020 Chief's Office Uniform Guide Video	Passed	0.0	0.25
+60628	6/16/2020	PDP11465	2020 YSD School Critical Incident Plans Video	Passed	0.0	0.25
+60628	6/16/2020	PDP40723	2020 Training Active Threat Review Video	Passed	0.0	0.25
+60628	6/16/2020	PDP09330	2020 SERT Patrol Armored Vehicle Use Video	Passed	0.0	0.25
+60628	6/16/2020	PDP19766	2020 Threat Assess/Referral Program (TARP) App	Passed	0.0	0.25
+60628	6/16/2020	PDP35084	2020-1 City Attorney's Office Legal Updates 1/2020	Passed	0.0	0.50
+60628	6/10/2020	PDP08328	2020 City Attorney's Gathright Decision Refresher	Passed	0.0	0.25
+60628	6/9/2020	PDP42743	2018-5 TipsTech 100% Collect/Submn Model	Passed	0.0	0.25
+60628	6/9/2020	PDP07089	2019-12 City Attorney's Legal Updates for 12/2019	Passed	0.0	0.50
+60628	6/9/2020	PDP26717	2019-4 Tips  Techniques Emailing Security Reports	Passed	0.0	0.25
+60628	6/9/2020	PDP33428	2020-1 CHO Force Inspector Updates for Q1	Passed	0.0	0.25
+60628	6/9/2020	PDP20260	2020-1 Tips  Techniques Implied Consent Procedure	Passed	0.0	0.50
+60628	6/9/2020	PDP18308	2020-3 TipsTech Using Online Report for Addl Prop	Passed	0.0	0.25
+60628	6/9/2020	PDP15453	2020-4 TT Rspndg Cases Inlve Undoc Runaway Minor	Passed	0.0	0.25
+60628	6/4/2020	PDP07769	2020 Zoom Academy Investigations	Passed	0.0	6.00
+60628	6/4/2020	PDP11506	2020 Zoom Academy Law	Passed	0.0	24.00
+60628	6/4/2020	PDP17604	2020 Zoom Academy Control Tactics	Passed	0.0	2.50
+60628	6/4/2020	PDP23118	2020 Zoom Academy Wellness	Passed	0.0	13.50
+60628	6/4/2020	PDP17480	2020 Zoom Academy Orientation and Expectations	Passed	0.0	7.00
+60628	6/4/2020	PDP39614	2020 Zoom Academy Patrol Procedures	Passed	0.0	4.00
+60628	6/4/2020	PDP42885	2020 Zoom Academy Leadership	Passed	0.0	3.00
+60628	6/4/2020	PDP04637	2020 Zoom Academy Ethics	Passed	0.0	5.75
+60628	6/4/2020	PDP08788	2020 Zoom Academy Firearms	Passed	0.0	16.50
+60628	6/4/2020	PDP05674	2020 Zoom Academy CEW	Passed	0.0	1.50
+60628	6/4/2020	PDP44130	2020 Zoom Academy CIT	Passed	0.0	14.50
+60628	6/4/2020	PDP23494	2020 Zoom Academy Police Vehicle Operations	Passed	0.0	4.50
+60628	6/4/2020	PDP18331	2020 Zoom Academy VanPort Equity	Passed	0.0	2.00
+60628	5/20/2020	PDP15894	2019-11 City Attorney's Legal Updates for 11/2019	Passed	0.0	0.25
+60628	5/20/2020	PDP02257	2019-5 Tips  Tech Enforce of Protection Orders	Passed	0.0	0.25
+60628	4/7/2020	PDP16593	2020 Training Sworn InService Wellness HeartHealth	Passed	0.0	1.00
+60628	4/7/2020	PDP36368	2020 Training Sworn InService Wellness Mindfulness	Passed	0.0	1.00
+60628	4/7/2020	PDP09408	2020 Training Sworn In-Service Wellness Nutrition	Passed	0.0	1.00
+60628	4/6/2020	PDP09904	2019 Chief's Office SPLC Racists Skinheads	Passed	0.0	0.25
+60628	4/6/2020	PDP42708	2019 Chief's Office SPLC Sovereign Citizen Mvmt	Passed	0.0	0.25
+60628	4/6/2020	PDP12934	2019 Chief's Office SPLC Antigovernment Extremists	Passed	0.0	0.25
+60628	4/6/2020	PDP19002	2019 Chief's Office SPLC Aryan Prison Gangs	Passed	0.0	0.25
+60628	4/6/2020	PDP02968	2019 Chief's Office SPLC The Rise of the Lone Wolf	Passed	0.0	0.25
+60628	4/6/2020	PDP27249	2019 Chief's Office SPLC Hate Crimes	Passed	0.0	0.25
+60628	4/6/2020	PDP22531	SLPC Law Enforcement Response to Hate Events	Passed	0.0	0.25
+60628	3/24/2020	PDP17847	2020-2 Tips  Tech New DUI Cite in Lieu Guidelines	Passed	0.0	0.25
+60628	2/25/2020	PDP19329	DOJ Settlement Agreement	Passed	0.0	1.00
+60628	2/10/2020	PDP35138	2020 FTEP Pre-DPSST Firearms	Passed	0.0	21.00
+60628	2/5/2020	PDP17581	2020 City of Portland FTEP Bloodborne Pathogens	Passed	0.0	2.00
+60628	2/4/2020	PDP03927	2020 FTEP Policy and Procedure	Passed	0.0	8.00
 60707	9/15/2021	F6F33733	Precision Patrol Rifle	Passed	0.0	3.00
 60707	6/6/2021	PDP13551	2021 Equity Training Series Racism Part 2	Passed	0.0	0.25
 60707	6/6/2021	PDP02154	2021 Language Access-Translation  Interpretation	Passed	0.0	0.25
@@ -704219,6 +704868,7 @@ dpsst_identifier	date	course	title	status	score	hours
 60735	11/25/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 60735	11/18/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 60735	11/9/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+60735	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 60735	10/22/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 60735	9/28/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 60735	9/22/2026	PDP2597D	2026 Field Training Officer (FTO) In-Service	Passed	0.0	9.00
@@ -712839,6 +713489,7 @@ dpsst_identifier	date	course	title	status	score	hours
 61148	11/11/2026	PDP2510E	2026-1 IS Public Order: Crowd Theory	Passed	0.0	2.00
 61148	11/11/2026	PDP1917E	2026-1 Taser Update	Passed	0.0	2.25
 61148	11/11/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
+61148	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 61148	10/15/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 61148	10/15/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 61148	10/15/2026	PDP3053E	2026-3 Range Qual Secondary Firearm (50 Rd)	Passed	0.0	0.50
@@ -715299,6 +715950,7 @@ dpsst_identifier	date	course	title	status	score	hours
 61886	5/25/2021	PDP03102	2021-5 TipsTech LMS KnowledgeBank.Document Search	Passed	0.0	0.25
 61887	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 61887	10/23/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+61887	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 61887	9/25/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 61887	9/25/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 61887	9/25/2026	PDP3053E	2026-3 Range Qual Secondary Firearm (50 Rd)	Passed	0.0	0.50
@@ -726579,6 +727231,7 @@ dpsst_identifier	date	course	title	status	score	hours
 63052	11/9/2026	PDP1628E	HR Rule 2.02, Prohibition Against Workplace	Passed	0.0	0.25
 63052	11/2/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance Met	Completed	0.0	0.00
 63052	10/30/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+63052	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 63052	10/22/2026	MISCMAIN	2026 LE Annual Maintenance Met	Completed	0.0	0.00
 63052	10/17/2026	PDP3747E	2026 RRT Grenadier Fall In-Service Training	Passed	0.0	14.00
 63052	10/9/2026	PDP4314D	2026 Rapid Response team (RRT) Monthly Training	Passed	0.0	9.00
@@ -730814,6 +731467,7 @@ dpsst_identifier	date	course	title	status	score	hours
 63325	11/18/2026	MISCMAIN	2026 LE Basic 3 Year Maintenance	Completed	0.0	0.00
 63325	11/10/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 63325	11/7/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+63325	10/28/2026	PDP1470E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 63325	10/6/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 63325	10/1/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 63325	10/1/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
@@ -731751,6 +732405,7 @@ dpsst_identifier	date	course	title	status	score	hours
 63343	1/11/2023	PDP02685	Pre Academy Firearms Training	Passed	0.0	7.00
 63343	10/17/2022	PDP21194	2021 Training New Pistol Qualification	Passed	0.0	0.25
 63343	10/4/2022	PDP21221	DOJ Settlement Agreement	Passed	0.0	1.00
+63344	12/17/2026	GLP1474E	Q4 - Low Light Range	Passed	0.0	3.00
 63344	9/13/2026	GLP4276D	Tactical Medic / TCCC	Passed	0.0	3.00
 63344	9/2/2026	GLP2600D	Red Dot Transition Course and Qualification	Passed	0.0	6.00
 63344	8/28/2026	GLP2868D	Airway Circulatory Anatomy and Physiology	Passed	0.0	2.00
@@ -735214,6 +735869,7 @@ dpsst_identifier	date	course	title	status	score	hours
 63677	12/19/2022	PDP43065	DOJ Settlement Agreement	Passed	0.0	1.00
 63678	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 63678	10/21/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+63678	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 63678	10/8/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
 63678	10/8/2026	PDP2692E	2026-1 IS Control Tactics	Passed	0.0	2.25
 63678	10/8/2026	PDP3751E	2026-1 IS Legal Updates	Passed	0.0	2.25
@@ -737667,7 +738323,17 @@ dpsst_identifier	date	course	title	status	score	hours
 63887	3/15/2023	PDP14165	2023 Microsoft Excel Online Recording	Passed	0.0	1.00
 63887	3/15/2023	PDP12472	2023 Police SharePoint Governance	Passed	0.0	0.25
 63952	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
+63952	12/7/2026	REG0578E	Ground Control	Passed	0.0	1.00
+63952	11/23/2026	REG0798E	Ground Control	Passed	0.0	1.00
+63952	11/16/2026	REG4350E	Ground Control	Passed	0.0	1.00
+63952	11/12/2026	REG3456E	Ground Control	Passed	0.0	1.00
+63952	11/9/2026	REG1048E	Ground Control	Passed	0.0	1.00
+63952	11/5/2026	REG3040E	Ground Control	Passed	0.0	1.00
+63952	11/2/2026	REG3171E	Ground Control	Passed	0.0	1.00
+63952	10/29/2026	REG2361E	Ground Control	Passed	0.0	1.00
 63952	10/27/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+63952	10/26/2026	REG3517E	Ground Control	Passed	0.0	1.00
+63952	10/22/2026	REG4351E	Ground Control	Passed	0.0	1.00
 63952	10/12/2026	REG3884D	Ground Control	Passed	0.0	1.00
 63952	10/12/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 63952	10/8/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
@@ -737683,6 +738349,7 @@ dpsst_identifier	date	course	title	status	score	hours
 63952	10/7/2026	PDP3516E	2026-3 Range Qualification CEW	Passed	0.0	0.50
 63952	10/5/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 63952	10/5/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
+63952	10/5/2026	REG4227E	Ground Control	Passed	0.0	1.00
 63952	8/13/2026	REG3313D	Striking	Passed	0.0	1.00
 63952	8/13/2026	PDP3746D	2025 AR In-Service Wrap Up	Passed	0.0	0.25
 63952	8/6/2026	REG3059D	Ground Control	Passed	0.0	1.00
@@ -738844,6 +739511,7 @@ dpsst_identifier	date	course	title	status	score	hours
 63998	3/27/2023	PDP29122	2023 Microsoft OneDrive Usage Policy	Passed	0.0	0.25
 63998	3/27/2023	PDP12472	2023 Police SharePoint Governance	Passed	0.0	0.25
 64044	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+64044	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 64044	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 64044	11/24/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 64044	11/19/2026	PDP1469E	First Aid CPR Certification	Passed	0.0	4.00
@@ -739057,6 +739725,7 @@ dpsst_identifier	date	course	title	status	score	hours
 64051	9/16/2017	PDP1912A	ICS-100 Intro to the Incident Cmmnd System	Passed	0.0	3.00
 64096	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
 64096	11/20/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+64096	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 64096	9/28/2026	PDP3117D	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 64096	9/25/2026	PDP4481E	2026-3 Range Qualification 40mm Less Lethal Qual	Passed	0.0	0.50
 64096	9/25/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
@@ -744683,6 +745352,7 @@ dpsst_identifier	date	course	title	status	score	hours
 64935	4/22/2022	PDP2019A	IS-700 National Incident Management System	Passed	0.0	4.00
 64935	4/4/2022	PDP1962A	ICS-100 Intro to the Incident Cmmnd System	Passed	0.0	2.00
 64936	12/22/2026	MISCMAIN	2026 LE Annual Maintenance	Completed	0.0	0.00
+64936	10/21/2026	PDP0639E	OSP Crime lab: Aggressive handling DNA collection	Passed	0.0	2.00
 64936	10/3/2026	PDP0355E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 64936	10/3/2026	PDP2901E	Cybersecurity Awareness for City Employees	Passed	0.0	0.50
 64936	10/1/2026	PDP2536E	2026-1 IS Able	Passed	0.0	2.25
@@ -758501,6 +759171,7 @@ dpsst_identifier	date	course	title	status	score	hours
 66776	10/1/2025	PDP1880B	TEEX WMD Terrorism Aware for Emer Resp	Passed	0.0	8.00
 66776	10/1/2025	PDP2205B	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 66780	9/25/2027	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+66780	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 66780	11/30/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 66780	10/29/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 66780	10/9/2026	PDP3701D	FTEP Policy and Procedures	Passed	0.0	8.00
@@ -758630,6 +759301,7 @@ dpsst_identifier	date	course	title	status	score	hours
 66780	10/13/2025	PDP3784B	CPR/First Aid	Passed	0.0	3.00
 66780	10/1/2025	PDP1880B	TEEX WMD Terrorism Aware for Emer Resp	Passed	0.0	8.00
 66780	10/1/2025	PDP2205B	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
+66786	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 66786	12/1/2026	E11PDP19	FTM Equivalency Review (Portland Police Bureau)	Completed	0.0	50.00
 66786	11/24/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 66786	10/21/2026	PDP3734E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
@@ -759550,6 +760222,7 @@ dpsst_identifier	date	course	title	status	score	hours
 66834	9/30/2025	PDP0589B	CPR/First Aid	Passed	0.0	3.00
 66834	4/3/2025	PDP3012D	ICS-200 Basic Incident Command Syst	Passed	0.0	4.00
 66925	6/4/2027	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+66925	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 66925	11/11/2026	PDP1068E	2026-3 Advanced Academy Control Tactics	Passed	0.0	54.50
 66925	11/11/2026	PDP2021E	2026-3 Advanced Academy Wellness	Passed	0.0	8.50
 66925	11/11/2026	PDP0696E	2026-3 Advanced Academy Firearms	Passed	0.0	31.25
@@ -759671,6 +760344,7 @@ dpsst_identifier	date	course	title	status	score	hours
 66925	12/9/2025	PDP0012C	2025 FTEP Policy  Procedure	Passed	0.0	9.00
 66925	12/9/2025	PDP1312C	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 66926	6/4/2027	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+66926	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 66926	11/15/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 66926	11/11/2026	PDP1068E	2026-3 Advanced Academy Control Tactics	Passed	0.0	54.50
 66926	11/11/2026	PDP2021E	2026-3 Advanced Academy Wellness	Passed	0.0	8.50
@@ -759792,6 +760466,7 @@ dpsst_identifier	date	course	title	status	score	hours
 66926	12/9/2025	PDP0012C	2025 FTEP Policy  Procedure	Passed	0.0	9.00
 66926	12/9/2025	PDP1312C	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 66927	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+66927	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 66927	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 66927	11/24/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 66927	11/23/2026	PDP2469E	2025 CAO Summaries of New Police Legislation	Passed	0.0	0.25
@@ -759807,6 +760482,7 @@ dpsst_identifier	date	course	title	status	score	hours
 66927	12/9/2025	PDP0012C	2025 FTEP Policy  Procedure	Passed	0.0	9.00
 66927	12/9/2025	PDP1312C	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 66957	6/4/2027	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+66957	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 66957	11/25/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 66957	11/23/2026	PDP1215E	2026-10 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 66957	11/11/2026	PDP1068E	2026-3 Advanced Academy Control Tactics	Passed	0.0	54.50
@@ -760012,6 +760688,7 @@ dpsst_identifier	date	course	title	status	score	hours
 66984	12/9/2025	PDP0012C	2025 FTEP Policy  Procedure	Passed	0.0	9.00
 66984	12/9/2025	PDP1312C	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 66985	6/4/2027	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+66985	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 66985	11/26/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 66985	11/11/2026	PDP1068E	2026-3 Advanced Academy Control Tactics	Passed	0.0	54.50
 66985	11/11/2026	PDP2021E	2026-3 Advanced Academy Wellness	Passed	0.0	8.50
@@ -760134,6 +760811,7 @@ dpsst_identifier	date	course	title	status	score	hours
 66985	12/9/2025	PDP0012C	2025 FTEP Policy  Procedure	Passed	0.0	9.00
 66985	12/9/2025	PDP1312C	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67024	6/4/2027	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67024	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67024	11/11/2026	PDP1068E	2026-3 Advanced Academy Control Tactics	Passed	0.0	54.50
 67024	11/11/2026	PDP2021E	2026-3 Advanced Academy Wellness	Passed	0.0	8.50
 67024	11/11/2026	PDP0696E	2026-3 Advanced Academy Firearms	Passed	0.0	31.25
@@ -760223,6 +760901,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67024	10/24/2024	PDP2084C	ICS-100 Intro to Incident Command Syst	Passed	0.0	2.00
 67024	10/2/2024	PDP3451C	IS-700 National Incident Management System	Passed	0.0	4.00
 67025	6/4/2027	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67025	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67025	11/25/2026	PDP3276E	2026-11 CAO Legal Update: Amplified Sound	Passed	0.0	0.25
 67025	11/13/2026	PDP4203E	2026-3 Range Qualification Primary Firearm	Passed	0.0	0.50
 67025	11/11/2026	PDP1068E	2026-3 Advanced Academy Control Tactics	Passed	0.0	54.50
@@ -762608,8 +763287,8 @@ dpsst_identifier	date	course	title	status	score	hours
 67467	10/26/2026	PDP0039E	2025 All Sworn IS -PVO Stop Stick Hyperlink	Passed	0.0	0.75
 67467	10/26/2026	PDP1545E	2025 PVO-101/Stop Stick Training for Post Academy	Passed	0.0	1.25
 67467	10/26/2026	PDP4018E	[PVO-101] Patrol Vehicle Operations Policy v2	Passed	0.0	0.50
+67467	10/23/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67467	9/10/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67467	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67467	7/3/2026	PDP2555D	2026 FTEP New Hire Firearms	Passed	0.0	25.00
 67467	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67467	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
@@ -762688,8 +763367,8 @@ dpsst_identifier	date	course	title	status	score	hours
 67485	10/26/2026	PDP0039E	2025 All Sworn IS -PVO Stop Stick Hyperlink	Passed	0.0	0.75
 67485	10/26/2026	PDP1545E	2025 PVO-101/Stop Stick Training for Post Academy	Passed	0.0	1.25
 67485	10/26/2026	PDP4018E	[PVO-101] Patrol Vehicle Operations Policy v2	Passed	0.0	0.50
+67485	10/23/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67485	9/10/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67485	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67485	7/3/2026	PDP2555D	2026 FTEP New Hire Firearms	Passed	0.0	25.00
 67485	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67485	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
@@ -762769,8 +763448,8 @@ dpsst_identifier	date	course	title	status	score	hours
 67535	10/26/2026	PDP0466E	2026-2 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 67535	10/26/2026	PDP2758E	DIR 0640.37, Communication w/ Persons Who Have	Passed	0.0	0.25
 67535	10/26/2026	PDP4018E	[PVO-101] Patrol Vehicle Operations Policy v2	Passed	0.0	0.50
+67535	10/23/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67535	9/10/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67535	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67535	7/3/2026	PDP2555D	2026 FTEP New Hire Firearms	Passed	0.0	25.00
 67535	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67535	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
@@ -762843,8 +763522,8 @@ dpsst_identifier	date	course	title	status	score	hours
 67536	10/28/2026	PDP0185E	FTEP PVO Stop Sticks Box In	Passed	0.0	4.00
 67536	10/27/2026	PDP0414E	FTEP Geography	Passed	0.0	4.00
 67536	10/27/2026	PDP2758E	DIR 0640.37, Communication w/ Persons Who Have	Passed	0.0	0.25
+67536	10/23/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67536	9/15/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67536	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67536	7/3/2026	PDP2555D	2026 FTEP New Hire Firearms	Passed	0.0	25.00
 67536	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67536	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
@@ -762906,8 +763585,8 @@ dpsst_identifier	date	course	title	status	score	hours
 67537	10/29/2026	PDP1240E	Introduction to Property and Evidence	Passed	0.0	2.00
 67537	10/28/2026	PDP0185E	FTEP PVO Stop Sticks Box In	Passed	0.0	4.00
 67537	10/27/2026	PDP0414E	FTEP Geography	Passed	0.0	4.00
+67537	10/23/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67537	9/10/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67537	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67537	7/3/2026	PDP2555D	2026 FTEP New Hire Firearms	Passed	0.0	25.00
 67537	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67537	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
@@ -762985,8 +763664,8 @@ dpsst_identifier	date	course	title	status	score	hours
 67551	10/26/2026	PDP2520E	DIR 0910.00 Update: De Minimis Force	Passed	0.0	0.25
 67551	10/26/2026	PDP0715E	School Emergency Actions	Passed	0.0	0.25
 67551	10/26/2026	PDP4018E	[PVO-101] Patrol Vehicle Operations Policy v2	Passed	0.0	0.50
+67551	10/23/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67551	9/10/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67551	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67551	7/3/2026	PDP2555D	2026 FTEP New Hire Firearms	Passed	0.0	25.00
 67551	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67551	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
@@ -763058,8 +763737,8 @@ dpsst_identifier	date	course	title	status	score	hours
 67556	10/26/2026	PDP0039E	2025 All Sworn IS -PVO Stop Stick Hyperlink	Passed	0.0	0.75
 67556	10/26/2026	PDP1545E	2025 PVO-101/Stop Stick Training for Post Academy	Passed	0.0	1.25
 67556	10/26/2026	PDP4018E	[PVO-101] Patrol Vehicle Operations Policy v2	Passed	0.0	0.50
+67556	10/23/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67556	9/10/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67556	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67556	7/3/2026	PDP2555D	2026 FTEP New Hire Firearms	Passed	0.0	25.00
 67556	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67556	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
@@ -763116,10 +763795,10 @@ dpsst_identifier	date	course	title	status	score	hours
 67557	10/29/2026	PDP1240E	Introduction to Property and Evidence	Passed	0.0	2.00
 67557	10/28/2026	PDP0185E	FTEP PVO Stop Sticks Box In	Passed	0.0	4.00
 67557	10/27/2026	PDP0414E	FTEP Geography	Passed	0.0	4.00
+67557	10/23/2026	M10-23A	DPSST Basic Police Course	Incomplete	0.0	0.00
 67557	9/10/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
 67557	8/3/2026	PDP1351D	Annual OSHA Heat Illness Prevention (CityLearner)	Passed	0.0	0.50
 67557	8/3/2026	PDP0825D	Cybersecurity Awareness for City Employees	Passed	0.0	0.50
-67557	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67557	7/3/2026	PDP2555D	2026 FTEP New Hire Firearms	Passed	0.0	25.00
 67557	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67557	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
@@ -763200,8 +763879,8 @@ dpsst_identifier	date	course	title	status	score	hours
 67565	10/26/2026	PDP3101E	Annual OSHA Heat Illness Prevention (CityLearner)	Passed	0.0	0.50
 67565	10/26/2026	PDP0715E	School Emergency Actions	Passed	0.0	0.25
 67565	10/26/2026	PDP4018E	[PVO-101] Patrol Vehicle Operations Policy v2	Passed	0.0	0.50
+67565	10/23/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67565	9/10/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67565	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67565	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67565	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
 67565	6/23/2026	PDP2176C	2026 FTEP Policy and Procedure	Passed	0.0	7.00
@@ -763277,8 +763956,8 @@ dpsst_identifier	date	course	title	status	score	hours
 67566	10/26/2026	PDP3101E	Annual OSHA Heat Illness Prevention (CityLearner)	Passed	0.0	0.50
 67566	10/26/2026	PDP0715E	School Emergency Actions	Passed	0.0	0.25
 67566	10/26/2026	PDP4018E	[PVO-101] Patrol Vehicle Operations Policy v2	Passed	0.0	0.50
+67566	10/23/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67566	9/10/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67566	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67566	7/3/2026	PDP2555D	2026 FTEP New Hire Firearms	Passed	0.0	25.00
 67566	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67566	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
@@ -763358,8 +764037,8 @@ dpsst_identifier	date	course	title	status	score	hours
 67589	10/26/2026	PDP0039E	2025 All Sworn IS -PVO Stop Stick Hyperlink	Passed	0.0	0.75
 67589	10/26/2026	PDP1545E	2025 PVO-101/Stop Stick Training for Post Academy	Passed	0.0	1.25
 67589	10/26/2026	PDP4018E	[PVO-101] Patrol Vehicle Operations Policy v2	Passed	0.0	0.50
+67589	10/23/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67589	9/10/2026	REG0582D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67589	7/6/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67589	7/3/2026	PDP2555D	2026 FTEP New Hire Firearms	Passed	0.0	25.00
 67589	6/25/2026	PDP1391D	2026 FTEP Intro to Police Vehicle Operations (PVO)	Passed	0.0	1.00
 67589	6/24/2026	PDP1223D	CPR/First Aid	Passed	0.0	4.00
@@ -763397,9 +764076,9 @@ dpsst_identifier	date	course	title	status	score	hours
 67590	11/23/2026	PDP3245E	DIR 0630.05 Vehicle Interventions  Pursuits	Passed	0.0	0.25
 67590	11/23/2026	PDP0982E	DIR 0910.00 Update: De Minimis Force	Passed	0.0	0.25
 67590	11/23/2026	PDP1208E	ORS 181A.440 Airways Part 1	Passed	0.0	0.25
+67590	11/20/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67590	10/23/2026	REG4543E	SFST-DID (Hours included in Basic)	Passed	0.0	0.00
 67590	10/8/2026	REG0355D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67590	8/3/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67590	7/30/2026	PDP3873D	FTEP New Hire Firearms	Passed	0.0	25.00
 67590	7/29/2026	PDP2980D	LEDS Certification	Passed	0.0	3.00
 67590	7/29/2026	PDP1148D	CPR/First Aid	Passed	0.0	4.00
@@ -763435,9 +764114,10 @@ dpsst_identifier	date	course	title	status	score	hours
 67590	4/1/2026	PDP4018D	2020-10 CAO Legal Updates for 10/2020	Passed	0.0	0.25
 67590	4/1/2026	PDP0374D	2020-10 CAO Legal Updates for 10/2020	Passed	0.0	0.25
 67591	12/18/2027	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67591	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
+67591	11/20/2026	M10-23A	DPSST Basic Police Course	Incomplete	0.0	0.00
 67591	11/5/2026	REG0649E	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
 67591	8/31/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
-67591	8/3/2026	M10-23A	DPSST Basic Police Course	Withdrew	0.0	640.00
 67591	7/30/2026	PDP3873D	FTEP New Hire Firearms	Passed	0.0	25.00
 67591	7/29/2026	PDP2980D	LEDS Certification	Passed	0.0	3.00
 67591	7/29/2026	PDP1148D	CPR/First Aid	Passed	0.0	4.00
@@ -763507,9 +764187,9 @@ dpsst_identifier	date	course	title	status	score	hours
 67592	11/23/2026	PDP0982E	DIR 0910.00 Update: De Minimis Force	Passed	0.0	0.25
 67592	11/23/2026	PDP0029E	[PVO-101] Patrol Vehicle Operations Policy	Passed	0.0	0.50
 67592	11/22/2026	PDP1777E	2026-2 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
+67592	11/20/2026	M10-23A	DPSST Basic Police Course	Incomplete	0.0	0.00
 67592	10/23/2026	REG4543E	SFST-DID (Hours included in Basic)	Passed	0.0	0.00
 67592	10/8/2026	REG0355D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67592	8/3/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67592	7/30/2026	PDP3873D	FTEP New Hire Firearms	Passed	0.0	25.00
 67592	7/29/2026	PDP2980D	LEDS Certification	Passed	0.0	3.00
 67592	7/29/2026	PDP1148D	CPR/First Aid	Passed	0.0	4.00
@@ -763532,9 +764212,9 @@ dpsst_identifier	date	course	title	status	score	hours
 67593	11/24/2026	PDP1479E	FTEP Hazmat/WMD Gas Mask	Passed	0.0	4.00
 67593	11/23/2026	PDP1777E	2026-2 CAO Analysis of PPB Related Laws, 2025	Passed	0.0	0.25
 67593	11/23/2026	PDP3288E	Annual OSHA Heat Illness Prevention	Passed	0.0	0.50
+67593	11/20/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67593	10/23/2026	REG4543E	SFST-DID (Hours included in Basic)	Passed	0.0	0.00
 67593	10/8/2026	REG0355D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67593	8/3/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67593	7/30/2026	PDP3873D	FTEP New Hire Firearms	Passed	0.0	25.00
 67593	7/29/2026	PDP2980D	LEDS Certification	Passed	0.0	3.00
 67593	7/29/2026	PDP1148D	CPR/First Aid	Passed	0.0	4.00
@@ -763557,9 +764237,9 @@ dpsst_identifier	date	course	title	status	score	hours
 67594	11/24/2026	PDP1479E	FTEP Hazmat/WMD Gas Mask	Passed	0.0	4.00
 67594	11/24/2026	PDP1437E	2026 Disability Series: Brain Injury	Passed	0.0	0.75
 67594	11/23/2026	PDP0814E	2026 Mobile Field Force Baton and Pepper Spray	Passed	0.0	0.50
+67594	11/20/2026	M10-23A	DPSST Basic Police Course	Passed	0.0	640.00
 67594	10/23/2026	REG4543E	SFST-DID (Hours included in Basic)	Passed	0.0	0.00
 67594	10/8/2026	REG0355D	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
-67594	8/3/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67594	7/30/2026	PDP3873D	FTEP New Hire Firearms	Passed	0.0	25.00
 67594	7/29/2026	PDP2980D	LEDS Certification	Passed	0.0	3.00
 67594	7/29/2026	PDP1148D	CPR/First Aid	Passed	0.0	4.00
@@ -763595,6 +764275,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67594	4/9/2026	PDP4379D	Annual HRAR 2.04 Gender Identity Nondiscrimination	Passed	0.0	0.50
 67594	4/1/2026	PDP2922D	Emergency Operations Plan (EOP)	Passed	0.0	0.25
 67680	2/13/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67680	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67680	11/5/2026	REG0649E	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
 67680	8/31/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67680	8/27/2026	PDP1717D	CPR First Aid Certification	Passed	0.0	4.00
@@ -763643,6 +764324,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67681	7/20/2026	PDP0825D	Cybersecurity Awareness for City Employees	Passed	0.0	0.50
 67681	7/10/2026	PDP0533D	2025 CAO Summaries of New Police Legislation	Passed	0.0	0.25
 67694	2/13/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67694	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67694	11/5/2026	REG0649E	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
 67694	8/31/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67694	8/27/2026	PDP1717D	CPR First Aid Certification	Passed	0.0	4.00
@@ -763668,6 +764350,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67702	8/24/2026	PDP3413D	FTEP Policy and Procedure	Passed	0.0	5.00
 67702	8/18/2026	PDP1789D	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67709	2/13/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67709	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67709	11/5/2026	REG0649E	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
 67709	8/31/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67709	8/27/2026	PDP1717D	CPR First Aid Certification	Passed	0.0	4.00
@@ -763677,6 +764360,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67709	8/24/2026	PDP3413D	FTEP Policy and Procedure	Passed	0.0	5.00
 67709	8/18/2026	PDP1789D	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67726	2/13/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67726	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67726	11/5/2026	REG0649E	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
 67726	8/31/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67726	8/27/2026	PDP1717D	CPR First Aid Certification	Passed	0.0	4.00
@@ -763695,6 +764379,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67727	8/24/2026	PDP3413D	FTEP Policy and Procedure	Passed	0.0	5.00
 67727	8/18/2026	PDP1789D	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67735	2/13/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67735	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67735	11/5/2026	REG0649E	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
 67735	8/31/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67735	8/27/2026	PDP1717D	CPR First Aid Certification	Passed	0.0	4.00
@@ -763706,11 +764391,13 @@ dpsst_identifier	date	course	title	status	score	hours
 67741	3/8/2027	M10-23A	DPSST Basic Police Course	Pending	0.0	0.00
 67741	10/1/2026	SMY4394E	Neurobiology of Trauma	Passed	0.0	2.00
 67762	2/13/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67762	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67762	11/5/2026	REG0649E	INTOX 8000 (Hours included in Basic)	Passed	0.0	0.00
 67762	8/31/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67762	8/25/2026	PDP2072D	Intro to Police Vehicle Operations	Passed	0.0	1.00
 67762	8/18/2026	PDP1789D	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67811	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67811	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67811	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67811	11/25/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 67811	11/19/2026	PDP1469E	First Aid CPR Certification	Passed	0.0	4.00
@@ -763720,6 +764407,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67811	10/14/2026	PDP3974E	2025 CAO Summaries of New Police Legislation	Passed	0.0	0.25
 67811	10/14/2026	PDP2156E	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67846	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67846	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67846	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67846	11/25/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 67846	11/19/2026	PDP1469E	First Aid CPR Certification	Passed	0.0	4.00
@@ -763729,6 +764417,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67846	10/28/2026	PDP2156E	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67846	10/27/2026	PDP1740E	FTEP Policy and Procedures	Passed	0.0	6.00
 67862	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67862	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67862	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67862	11/25/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 67862	11/23/2026	PDP0093E	DOJ Settlement Agreement	Passed	0.0	1.00
@@ -763739,6 +764428,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67862	10/12/2026	PDP3974E	2025 CAO Summaries of New Police Legislation	Passed	0.0	0.25
 67862	10/12/2026	PDP2156E	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67863	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67863	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67863	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67863	11/25/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 67863	11/19/2026	PDP1469E	First Aid CPR Certification	Passed	0.0	4.00
@@ -763748,6 +764438,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67863	10/13/2026	PDP2156E	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67863	10/12/2026	PDP3974E	2025 CAO Summaries of New Police Legislation	Passed	0.0	0.25
 67881	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67881	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67881	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67881	11/24/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 67881	11/19/2026	PDP1469E	First Aid CPR Certification	Passed	0.0	4.00
@@ -763757,6 +764448,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67881	10/28/2026	PDP2156E	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67881	10/27/2026	PDP1740E	FTEP Policy and Procedures	Passed	0.0	6.00
 67882	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67882	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67882	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67882	11/24/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 67882	11/19/2026	PDP1469E	First Aid CPR Certification	Passed	0.0	4.00
@@ -763766,6 +764458,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67882	10/27/2026	PDP1740E	FTEP Policy and Procedures	Passed	0.0	6.00
 67882	10/27/2026	PDP2156E	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67902	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67902	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67902	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67902	11/25/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 67902	11/19/2026	PDP1469E	First Aid CPR Certification	Passed	0.0	4.00
@@ -763775,6 +764468,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67902	10/14/2026	PDP3974E	2025 CAO Summaries of New Police Legislation	Passed	0.0	0.25
 67902	10/14/2026	PDP2156E	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67903	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67903	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67903	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67903	11/25/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 67903	11/19/2026	PDP1469E	First Aid CPR Certification	Passed	0.0	4.00
@@ -763794,6 +764488,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67904	10/28/2026	PDP2156E	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67904	10/27/2026	PDP1740E	FTEP Policy and Procedures	Passed	0.0	6.00
 67905	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67905	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67905	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67905	11/24/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 67905	11/19/2026	PDP1469E	First Aid CPR Certification	Passed	0.0	4.00
@@ -763803,6 +764498,7 @@ dpsst_identifier	date	course	title	status	score	hours
 67905	10/13/2026	PDP3974E	2025 CAO Summaries of New Police Legislation	Passed	0.0	0.25
 67905	10/13/2026	PDP2156E	Amended DOJ Settlement Agreement (04/2022)	Passed	0.0	1.00
 67906	4/8/2028	M11-19A	DPSST Police Officer Field Training Manual	Required	0.0	50.00
+67906	12/22/2026	PDP1295E	Radar Lidar Operator Course	Passed	0.0	12.00
 67906	11/30/2026	M10-23A	DPSST Basic Police Course	Registered	0.0	0.00
 67906	11/25/2026	PDP0688E	FTEP New Hire Firearms	Passed	0.0	25.00
 67906	11/19/2026	PDP1469E	First Aid CPR Certification	Passed	0.0	4.00

@@ -35,8 +35,14 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/11/2026 | GSP0732E | SWAT Sniper Range | Instructed | 0.0 | 10.00 |
+| 12/10/2026 | GSP0941E | SWAT Training |  | 0.0 | 10.00 |
+| 12/9/2026 | GSP3381E | SWAT Training | Passed | 0.0 | 10.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | GSP2182E | When a Structure Catches Fire Webinar | Passed | 0.0 | 1.00 |
+| 11/13/2026 | GSP0019E | SWAT Sniper Range | Instructed | 0.0 | 10.00 |
+| 11/12/2026 | GSP3770E | 0 | Passed | 0.0 | 10.00 |
+| 11/11/2026 | GSP0804E | Recoil Management and Transitions | Passed | 0.0 | 10.00 |
 | 10/27/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/16/2026 | GSP3053E | Sniper Training | Passed | 0.0 | 10.00 |
 | 10/15/2026 | GSP1379E | SWAT Training - Warrant Contingencies | Passed | 0.0 | 10.00 |

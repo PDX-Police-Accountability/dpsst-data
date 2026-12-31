@@ -41,9 +41,14 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/22/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 12/7/2026 | REG0578E | Ground Control | Passed | 0.0 | 1.00 |
 | 11/18/2026 | SDP0052E | Ethics and Ethical use of AI in law enforcement | Passed | 0.0 | 1.00 |
 | 11/18/2026 | SDP2458E | Adult and Pediatric First Aid/CPR/AED | Passed | 0.0 | 6.00 |
+| 11/16/2026 | REG4350E | Ground Control | Passed | 0.0 | 1.00 |
+| 11/9/2026 | REG1048E | Ground Control | Passed | 0.0 | 1.00 |
 | 11/4/2026 | SDP0581E | Handgun Range Day | Instructed | 0.0 | 4.00 |
+| 11/2/2026 | REG3171E | Ground Control | Passed | 0.0 | 1.00 |
+| 10/26/2026 | REG3517E | Ground Control | Passed | 0.0 | 1.00 |
 | 10/19/2026 | REG1562D | Ground Control | Passed | 0.0 | 1.00 |
 | 9/23/2026 | KCP0936D | Pistol Mounted Optics Instructor Course | Passed | 0.0 | 16.00 |
 | 9/14/2026 | REG4184D | Ground Control | Passed | 0.0 | 1.00 |

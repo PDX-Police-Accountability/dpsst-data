@@ -53,6 +53,7 @@
 | 12/2/2026 | PDP3109E | 2026-1 IS Public Order Crowd Theory | Passed | 0.0 | 2.00 |
 | 12/2/2026 | PDP3508E | 2026-1 IS Patrol Tactics: Intent, Means  Opp | Passed | 0.0 | 1.50 |
 | 12/2/2026 | PDP2374E | 2026-1 IS Taser Update | Passed | 0.0 | 2.25 |
+| 10/28/2026 | PDP1470E | OSP Crime lab: Aggressive handling DNA collection | Passed | 0.0 | 2.00 |
 | 10/22/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/22/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 10/22/2026 | PDP3053E | 2026-3 Range Qual Secondary Firearm (50 Rd) | Passed | 0.0 | 0.50 |

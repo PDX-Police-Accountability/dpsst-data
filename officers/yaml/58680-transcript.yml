@@ -108,6 +108,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.25'
+- date: 10/29/2026
+  course: PDP0081E
+  title: 2026-1 All Sworn IS Patrol Vehicle Operations
+  status: Passed
+  score: '0.0'
+  hours: '2.25'
 - date: 10/28/2026
   course: PDP2009E
   title: '2026-1 IS CIT: Extreme Risk Protection Orders'

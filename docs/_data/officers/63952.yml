@@ -30,12 +30,72 @@ training_records:
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 12/7/2026
+  course: REG0578E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/23/2026
+  course: REG0798E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/16/2026
+  course: REG4350E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/12/2026
+  course: REG3456E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/9/2026
+  course: REG1048E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/5/2026
+  course: REG3040E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/2/2026
+  course: REG3171E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 10/29/2026
+  course: REG2361E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 10/27/2026
   course: PDP3734E
   title: 2026-10 CAO Analysis of PPB Related Laws, 2025
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 10/26/2026
+  course: REG3517E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 10/22/2026
+  course: REG4351E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 10/12/2026
   course: REG3884D
   title: Ground Control
@@ -126,6 +186,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
+- date: 10/5/2026
+  course: REG4227E
+  title: Ground Control
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 8/13/2026
   course: REG3313D
   title: Striking

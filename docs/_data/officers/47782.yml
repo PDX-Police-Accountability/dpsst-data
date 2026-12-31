@@ -76,6 +76,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/18/2026
+  course: PDP4207E
+  title: NTOA Public Order Basic Command Certification
+  status: Passed
+  score: '0.0'
+  hours: '40.00'
 - date: 12/8/2026
   course: PDP2950E
   title: 2026 Crowd Management Incident Commander (CMIC)

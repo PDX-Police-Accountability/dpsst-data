@@ -36,10 +36,16 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/31/2026 | TGP0878E | Blood Borne Pathogens | Passed | 0.0 | 1.00 |
+| 12/31/2026 | TGP3396E | EOC: Continuity of Operations | Passed | 0.0 | 0.25 |
+| 12/21/2026 | TGP4370E | 2026 Mandatory Reporting Training | Passed | 0.0 | 0.75 |
+| 12/17/2026 | TGP3230E | Force on Force | Instructed | 0.0 | 22.00 |
 | 9/30/2026 | TGP1704D | ORORCA ORC Conference | Passed | 0.0 | 12.00 |
 | 8/21/2026 | TGP0746D | National LE  Corporate Crimes Convention | Passed | 0.0 | 28.00 |
 | 8/21/2026 | TGP3835D | Covert Surveillance Training | Passed | 0.0 | 18.00 |
 | 8/12/2026 | TGP4151E | Hidden Homicide: Staged Crime Scenes | Passed | 0.0 | 8.00 |
+| 8/1/2026 | TGP4609E | 2026 Wildfire Smoke Safety | Passed | 0.0 | 0.25 |
+| 6/30/2026 | TGP2409E | 2026 Force Response Legal Update | Passed | 0.0 | 1.50 |
 | 6/17/2026 | TGP0565E | Axon Investigate Metrologist Certification | Passed | 0.0 | 8.00 |
 | 5/31/2026 | TGP4328D | 2026 EOC/COOP Training | Passed | 0.0 | 0.25 |
 | 5/29/2026 | TGP2515D | Handgun | Passed | 0.0 | 4.00 |
@@ -47,6 +53,7 @@
 | 5/15/2026 | TGP1041C | Motor Training | Instructed | 0.0 | 40.00 |
 | 4/30/2026 | VND4605D | Oregon Child Abuse and Human Trafficking Summit | Passed | 0.0 | 6.00 |
 | 4/29/2026 | VND4605D | Oregon Child Abuse and Human Trafficking Summit | Passed | 0.0 | 6.00 |
+| 4/13/2026 | TGP3737E | 2026 Respectful Workplace | Passed | 0.0 | 0.75 |
 | 2/28/2026 | TGP1891C | Axon Assistant Introduction | Passed | 0.0 | 0.50 |
 | 2/26/2026 | TGP1124C | Axon Investigate Operator and Examiner Training | Passed | 0.0 | 16.00 |
 | 2/16/2026 | TGP3339C | First Aid and CPR | Passed | 0.0 | 0.50 |

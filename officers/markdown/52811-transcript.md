@@ -39,6 +39,12 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/11/2026 | GSP0732E | SWAT Sniper Range | Passed | 0.0 | 10.00 |
+| 12/10/2026 | GSP0941E | SWAT Training | Passed | 0.0 | 10.00 |
+| 12/9/2026 | GSP3381E | SWAT Training |  | 0.0 | 10.00 |
+| 11/13/2026 | GSP0019E | SWAT Sniper Range | Passed | 0.0 | 10.00 |
+| 11/12/2026 | GSP3770E | 0 |  | 0.0 | 10.00 |
+| 11/11/2026 | GSP0804E | Recoil Management and Transitions | Passed | 0.0 | 10.00 |
 | 11/10/2026 | PDS2177E | Quartermaster Training | Passed | 0.0 | 2.00 |
 | 11/6/2026 | PDS1642E | Patrol Tactics | Instructed | 0.0 | 8.00 |
 | 11/4/2026 | PDS1642E | Patrol Tactics | Instructed | 0.0 | 8.00 |
@@ -76,6 +82,7 @@
 | 7/17/2026 | PDS3172E | PIT Instructor Course | Passed | 0.0 | 24.00 |
 | 7/17/2026 | PDS2297E | Range IDC | Passed | 0.0 | 6.00 |
 | 7/6/2026 | PDS2737E | Range | Instructed | 0.0 | 3.00 |
+| 7/5/2026 | PDS3963E | Emergency Management | Passed | 0.0 | 0.50 |
 | 6/11/2026 | GSP0474D | Ballistic Shield Training | Passed | 0.0 | 5.00 |
 | 6/10/2026 | GSP0414D | Ballistic Shield Training | Passed | 0.0 | 10.00 |
 | 6/4/2026 | PDS1974D | Firearms | Instructed | 0.0 | 4.00 |

@@ -85,8 +85,8 @@
 | 10/29/2026 | PDP1240E | Introduction to Property and Evidence | Passed | 0.0 | 2.00 |
 | 10/28/2026 | PDP0185E | FTEP PVO Stop Sticks Box In | Passed | 0.0 | 4.00 |
 | 10/27/2026 | PDP0414E | FTEP Geography | Passed | 0.0 | 4.00 |
+| 10/23/2026 | M10-23A | DPSST Basic Police Course | Passed | 0.0 | 640.00 |
 | 9/10/2026 | REG0582D | INTOX 8000 (Hours included in Basic) | Passed | 0.0 | 0.00 |
-| 7/6/2026 | M10-23A | DPSST Basic Police Course | Registered | 0.0 | 0.00 |
 | 7/3/2026 | PDP2555D | 2026 FTEP New Hire Firearms | Passed | 0.0 | 25.00 |
 | 6/25/2026 | PDP1391D | 2026 FTEP Intro to Police Vehicle Operations (PVO) | Passed | 0.0 | 1.00 |
 | 6/24/2026 | PDP1223D | CPR/First Aid | Passed | 0.0 | 4.00 |

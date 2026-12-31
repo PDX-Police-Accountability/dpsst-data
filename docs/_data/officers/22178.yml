@@ -98,6 +98,12 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/17/2026
+  course: GLP1474E
+  title: Q4 - Low Light Range
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
@@ -140,6 +146,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '3.00'
+- date: 6/25/2026
+  course: GLP2621E
+  title: Q2 - Active Shooter
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 6/1/2026
   course: GLP1378D
   title: Implicit Bias
@@ -158,6 +170,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '3.00'
+- date: 3/24/2026
+  course: GLP3537E
+  title: Q1 2026 - Reactive Fire
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 3/10/2026
   course: GLP1097D
   title: Ethics

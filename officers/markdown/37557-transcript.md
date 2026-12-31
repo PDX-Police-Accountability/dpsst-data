@@ -43,6 +43,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/18/2026 | LOP3961E | Conflict Simulation Training | Passed | 0.0 | 1.50 |
 | 12/9/2026 | LOP2540E | School of Leadership | Passed | 0.0 | 4.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | LOP0513E | School of Leadership | Passed | 0.0 | 4.00 |

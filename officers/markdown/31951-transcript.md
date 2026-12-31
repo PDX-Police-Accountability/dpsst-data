@@ -37,6 +37,8 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 11/4/2026 | VND3214E | Case Study of Chris Lovrien Murders | Instructed | 0.0 | 4.00 |
+| 10/29/2026 | SAG0121E | 5th Annual OCCIA Conference | Passed | 0.0 | 4.00 |
+| 10/28/2026 | SAG0355E | 5th Annual OCCIA Conference | Passed | 0.0 | 8.00 |
 | 10/20/2026 | SAG2819E | Firearms - Night Range | Passed | 0.0 | 0.00 |
 | 9/17/2026 | RSS2573D | 2026 OHIA Major Crimes Conference | Passed | 0.0 | 12.00 |
 | 2/5/2026 | SAG0567E | Oregon TITAN Fusion Center ACISS | Passed | 0.0 | 2.00 |

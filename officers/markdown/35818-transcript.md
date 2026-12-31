@@ -36,6 +36,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/10/2026 | GLP1474E | Q4 - Low Light Range | Passed | 0.0 | 3.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/27/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 8/29/2026 | GLP2868D | Airway Circulatory Anatomy and Physiology | Passed | 0.0 | 2.00 |
@@ -43,9 +44,11 @@
 | 7/9/2026 | GLP2888D | Firearms Qualification - Glock 47 | Passed | 0.0 | 1.00 |
 | 6/29/2026 | GLP0414D | Basic Patrol Rifle Course and Qual | Passed | 0.0 | 5.00 |
 | 6/25/2026 | GLP2184D | Q2 Firearms Training | Passed | 0.0 | 3.00 |
+| 6/25/2026 | GLP2621E | Q2 - Active Shooter | Passed | 0.0 | 3.00 |
 | 6/1/2026 | GLP1378D | Implicit Bias | Passed | 0.0 | 1.00 |
 | 6/1/2026 | GLP2911D | Implicit Bias | Passed | 0.0 | 1.00 |
 | 4/9/2026 | GLP0297D | First Aid/ Adult and Child CPR | Passed | 0.0 | 3.00 |
+| 3/13/2026 | GLP3537E | Q1 2026 - Reactive Fire | Passed | 0.0 | 4.00 |
 | 3/10/2026 | GLP1097D | Ethics | Passed | 0.0 | 1.00 |
 | 3/9/2026 | LOP0761C | EVOC with Use of Force Scenarios | Passed | 0.0 | 9.00 |
 | 2/4/2026 | 36279C | Oregon Sanctuary Promise | Passed | 0.0 | 0.50 |

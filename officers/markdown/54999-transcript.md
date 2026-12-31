@@ -56,6 +56,7 @@
 | 10/2/2026 | PDS3431E | Implicit Bias | Passed | 0.0 | 2.00 |
 | 9/16/2026 | PDS3411E | ConSim | Passed | 0.0 | 6.00 |
 | 9/16/2026 | PDS1605E | Less Lethal | Passed | 0.0 | 2.00 |
+| 9/7/2026 | PDS3963E | Emergency Management | Passed | 0.0 | 0.50 |
 | 3/12/2026 | PDS3774D | Missing/Vulnerable Persons | Passed | 0.0 | 0.50 |
 | 3/12/2026 | PDS3384D | Airway and Circulatory Training | Passed | 0.0 | 2.00 |
 | 3/12/2026 | PDS1365D | PREA | Passed | 0.0 | 0.00 |

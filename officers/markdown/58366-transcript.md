@@ -41,6 +41,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/21/2026 | OSH4341E | OSP - Use of Force Decision Making and Tactics | Passed | 0.0 | 3.00 |
 | 12/16/2026 | OSH0994E | Central Region Leadership Summit | Passed | 0.0 | 4.00 |
 | 12/4/2026 | ALP4249E | FBI LEEDA Executive Leadership Institute | Passed | 0.0 | 28.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |

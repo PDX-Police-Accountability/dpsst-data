@@ -50,6 +50,24 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/11/2026
+  course: GSP0732E
+  title: SWAT Sniper Range
+  status: Instructed
+  score: '0.0'
+  hours: '10.00'
+- date: 12/10/2026
+  course: GSP0941E
+  title: SWAT Training
+  status: ''
+  score: '0.0'
+  hours: '10.00'
+- date: 12/9/2026
+  course: GSP3381E
+  title: SWAT Training
+  status: Passed
+  score: '0.0'
+  hours: '10.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
@@ -62,6 +80,24 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 11/13/2026
+  course: GSP0019E
+  title: SWAT Sniper Range
+  status: Instructed
+  score: '0.0'
+  hours: '10.00'
+- date: 11/12/2026
+  course: GSP3770E
+  title: '0'
+  status: Passed
+  score: '0.0'
+  hours: '10.00'
+- date: 11/11/2026
+  course: GSP0804E
+  title: Recoil Management and Transitions
+  status: Passed
+  score: '0.0'
+  hours: '10.00'
 - date: 10/27/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance Met

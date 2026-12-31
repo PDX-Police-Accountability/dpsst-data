@@ -44,6 +44,7 @@
 | 10/29/2026 | PDS1425E | OC Training | Passed | 0.0 | 1.00 |
 | 10/29/2026 | PDS4374E | Taser | Passed | 0.0 | 1.00 |
 | 10/28/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
+| 9/18/2026 | PDS2688E | Cultural Awareness and Diversity Overview | Passed | 0.0 | 1.00 |
 | 5/9/2026 | PDS4443D | Emergency Fire and Life Safety Drill | Passed | 0.0 | 0.50 |
 | 5/9/2026 | PDS2153E | Emergency Drill | Passed | 0.0 | 0.50 |
 | 4/10/2026 | PDS0931D | ConSim | Passed | 0.0 | 4.00 |

@@ -242,6 +242,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
+- date: 8/11/2026
+  course: PDS3963E
+  title: Emergency Management
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
 - date: 8/5/2026
   course: PDS2774E
   title: Springfield Saint Armorer Course

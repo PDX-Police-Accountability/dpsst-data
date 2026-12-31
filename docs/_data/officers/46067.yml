@@ -116,6 +116,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '9.00'
+- date: 10/28/2026
+  course: PDP1470E
+  title: 'OSP Crime lab: Aggressive handling DNA collection'
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 10/15/2026
   course: PDP0352D
   title: 2026 SERT Training - SCENARIO

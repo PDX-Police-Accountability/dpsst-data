@@ -330,6 +330,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 10/23/2026
+  course: M10-23A
+  title: DPSST Basic Police Course
+  status: Incomplete
+  score: '0.0'
+  hours: '0.00'
 - date: 9/10/2026
   course: REG0582D
   title: INTOX 8000 (Hours included in Basic)
@@ -348,12 +354,6 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.50'
-- date: 7/6/2026
-  course: M10-23A
-  title: DPSST Basic Police Course
-  status: Registered
-  score: '0.0'
-  hours: '0.00'
 - date: 7/3/2026
   course: PDP2555D
   title: 2026 FTEP New Hire Firearms

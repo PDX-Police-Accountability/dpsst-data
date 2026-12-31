@@ -44,6 +44,7 @@
 | 10/23/2026 | PDS2886E | Range | Passed | 0.0 | 2.00 |
 | 10/8/2026 | PDS3431E | Implicit Bias | Passed | 0.0 | 2.00 |
 | 8/12/2026 | PDS2822E | Firearms | Passed | 0.0 | 4.00 |
+| 7/15/2026 | PDS3963E | Emergency Management | Passed | 0.0 | 0.50 |
 | 6/21/2026 | PDS0644E | ICS-100 | Passed | 0.0 | 2.00 |
 | 6/21/2026 | PDS0394E | ICS-700 | Passed | 0.0 | 4.00 |
 | 6/18/2026 | PDS3384D | Airway and Circulatory Training | Passed | 0.0 | 2.00 |

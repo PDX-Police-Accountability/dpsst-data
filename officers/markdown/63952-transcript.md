@@ -32,7 +32,17 @@
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 12/22/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 12/7/2026 | REG0578E | Ground Control | Passed | 0.0 | 1.00 |
+| 11/23/2026 | REG0798E | Ground Control | Passed | 0.0 | 1.00 |
+| 11/16/2026 | REG4350E | Ground Control | Passed | 0.0 | 1.00 |
+| 11/12/2026 | REG3456E | Ground Control | Passed | 0.0 | 1.00 |
+| 11/9/2026 | REG1048E | Ground Control | Passed | 0.0 | 1.00 |
+| 11/5/2026 | REG3040E | Ground Control | Passed | 0.0 | 1.00 |
+| 11/2/2026 | REG3171E | Ground Control | Passed | 0.0 | 1.00 |
+| 10/29/2026 | REG2361E | Ground Control | Passed | 0.0 | 1.00 |
 | 10/27/2026 | PDP3734E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 10/26/2026 | REG3517E | Ground Control | Passed | 0.0 | 1.00 |
+| 10/22/2026 | REG4351E | Ground Control | Passed | 0.0 | 1.00 |
 | 10/12/2026 | REG3884D | Ground Control | Passed | 0.0 | 1.00 |
 | 10/12/2026 | PDP0355E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 10/8/2026 | PDP2536E | 2026-1 IS Able | Passed | 0.0 | 2.25 |
@@ -48,6 +58,7 @@
 | 10/7/2026 | PDP3516E | 2026-3 Range Qualification CEW | Passed | 0.0 | 0.50 |
 | 10/5/2026 | PDP4481E | 2026-3 Range Qualification 40mm Less Lethal Qual | Passed | 0.0 | 0.50 |
 | 10/5/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
+| 10/5/2026 | REG4227E | Ground Control | Passed | 0.0 | 1.00 |
 | 8/13/2026 | REG3313D | Striking | Passed | 0.0 | 1.00 |
 | 8/13/2026 | PDP3746D | 2025 AR In-Service Wrap Up | Passed | 0.0 | 0.25 |
 | 8/6/2026 | REG3059D | Ground Control | Passed | 0.0 | 1.00 |
