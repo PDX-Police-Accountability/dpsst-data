@@ -42,6 +42,8 @@
 | 11/9/2026 | BVP0512E | Motivational Ethics | Passed | 0.0 | 1.75 |
 | 11/8/2026 | BVP0130E | Evacuation / Fire Extinguisher | Passed | 0.0 | 0.50 |
 | 11/8/2026 | BVP2436E | Ernie and Joe: Crisis Cops | Passed | 0.0 | 3.00 |
+| 11/5/2026 | SAG2488E | Forensic Experiential Trauma Interview - Practical | Passed | 0.0 | 21.00 |
+| 11/2/2026 | SAG3031E | Forensic Experiential Trauma Interview - Intro | Passed | 0.0 | 16.00 |
 | 10/24/2026 | BVP3292E | Implicit Bias in Policing | Passed | 0.0 | 1.00 |
 | 10/23/2026 | BVP4402E | Collection and Preservation of Evidence | Passed | 0.0 | 0.25 |
 | 10/23/2026 | BVP2785E | PREA | Passed | 0.0 | 0.50 |
@@ -49,6 +51,7 @@
 | 9/29/2026 | BVP1301D | September 2026 CT IST 092926 PM | Passed | 0.0 | 3.00 |
 | 9/24/2026 | BVP3956D | Washington County Child Abuse MDT Training | Passed | 0.0 | 8.00 |
 | 9/11/2026 | BVP0907D | September 2026 Range 091126 PM | Passed | 0.0 | 3.00 |
+| 8/12/2026 | SAG1966E | Hidden Homicides: DV Staged Crime Scenes | Passed | 0.0 | 6.00 |
 | 7/24/2026 | BVP0548D | PIT EVOC IST 072426AM | Passed | 0.0 | 3.00 |
 | 7/24/2026 | BVP0753D | PIT EVOC IST 072426PM | Passed | 0.0 | 3.00 |
 | 6/29/2026 | BVP0706D | IST Taser10 Certification 062926 | Passed | 0.0 | 9.00 |

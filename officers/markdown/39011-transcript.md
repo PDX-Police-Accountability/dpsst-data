@@ -50,6 +50,8 @@
 | 11/11/2026 | PDP1917E | 2026-1 Taser Update | Passed | 0.0 | 2.25 |
 | 11/10/2026 | PDP1437E | 2026 Disability Series: Brain Injury | Passed | 0.0 | 0.75 |
 | 11/10/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
+| 11/5/2026 | SAG2488E | Forensic Experiential Trauma Interview - Practical | Passed | 0.0 | 21.00 |
+| 11/2/2026 | SAG3031E | Forensic Experiential Trauma Interview - Intro | Passed | 0.0 | 16.00 |
 | 10/19/2026 | PDP4203E | 2026-3 Range Qualification Primary Firearm | Passed | 0.0 | 0.50 |
 | 8/20/2026 | PDP2130D | 2026 Lead Exposure Screening | Passed | 0.0 | 1.00 |
 | 8/20/2026 | PDP1796D | 2026 Lead Screening Consent Form | Passed | 0.0 | 0.25 |

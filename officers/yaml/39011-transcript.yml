@@ -128,6 +128,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.25'
+- date: 11/5/2026
+  course: SAG2488E
+  title: Forensic Experiential Trauma Interview - Practical
+  status: Passed
+  score: '0.0'
+  hours: '21.00'
+- date: 11/2/2026
+  course: SAG3031E
+  title: Forensic Experiential Trauma Interview - Intro
+  status: Passed
+  score: '0.0'
+  hours: '16.00'
 - date: 10/19/2026
   course: PDP4203E
   title: 2026-3 Range Qualification Primary Firearm

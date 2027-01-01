@@ -86,12 +86,6 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
-- date: 4/22/2026
-  course: MLP3784D
-  title: Airway Circulatory Anatomy and Physiology
-  status: Passed
-  score: '0.0'
-  hours: '2.00'
 - date: 4/8/2026
   course: MLP1768E
   title: Firearms
@@ -1239,10 +1233,6 @@ training_records:
   score: '0.0'
   hours: '0.50'
 attribute_records:
-- topic: Certification Cards
-  value: First Aid and CPR
-  effective_date: 4/22/2026
-  expiration_date: 4/15/2028
 - topic: Maintenance Requirements
   value: LE Annual
   effective_date: 1/1/2026

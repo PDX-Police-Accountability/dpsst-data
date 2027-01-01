@@ -55,6 +55,24 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/11/2026
+  course: PSU2301E
+  title: Shaping an Ethical Workplace Culture
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 12/11/2026
+  course: PSU0969E
+  title: Performance Management
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 12/10/2026
+  course: PSU3347E
+  title: Foundations in Ethics for Law Enforcement
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/20/2026
   course: PSU3878E
   title: 2026 Q4 Firearms / BUIS Qualification

@@ -40,18 +40,26 @@
 | 10/29/2026 | SAG0121E | 5th Annual OCCIA Conference | Passed | 0.0 | 4.00 |
 | 10/28/2026 | SAG0355E | 5th Annual OCCIA Conference | Passed | 0.0 | 8.00 |
 | 10/20/2026 | SAG2819E | Firearms - Night Range | Passed | 0.0 | 0.00 |
+| 10/20/2026 | SAG1796E | Firearms Training - Night Range | Passed | 0.0 | 4.00 |
 | 9/17/2026 | RSS2573D | 2026 OHIA Major Crimes Conference | Passed | 0.0 | 12.00 |
+| 9/9/2026 | SAG1787E | Firearms training | Passed | 0.0 | 2.00 |
+| 7/16/2026 | SAG1643E | Firearms training | Passed | 0.0 | 1.00 |
+| 6/22/2026 | SAG3090E | Firearms training | Passed | 0.0 | 2.00 |
+| 5/6/2026 | SAG1374E | Firearms training | Passed | 0.0 | 1.00 |
+| 3/11/2026 | SAG0913E | Firearms training | Passed | 0.0 | 2.00 |
 | 2/5/2026 | SAG0567E | Oregon TITAN Fusion Center ACISS | Passed | 0.0 | 2.00 |
 | 2/5/2026 | SAG0363E | Active Listening | Passed | 0.0 | 2.00 |
 | 2/5/2026 | SAG1819E | Legal Updates | Passed | 0.0 | 2.00 |
 | 2/4/2026 | SAG1560E | Building Searches | Passed | 0.0 | 4.00 |
 | 2/4/2026 | SAG3513E | OIS and Use of Force | Passed | 0.0 | 2.00 |
 | 2/3/2026 | SAG2918C | First Aid  CPR | Passed | 0.0 | 4.00 |
+| 2/3/2026 | SAG4156E | Firearms training | Passed | 0.0 | 3.00 |
 | 2/2/2026 | SAG3697E | Airway training video and discussion | Passed | 0.0 | 2.00 |
 | 2/2/2026 | SAG1411E | DOJ - Government Ethics Laws | Passed | 0.0 | 0.00 |
 | 2/2/2026 | SAG4016E | Evidence Handling | Passed | 0.0 | 1.00 |
 | 2/2/2026 | SAG2670E | Report Writing | Passed | 0.0 | 1.00 |
 | 2/2/2026 | SAG2020E | WSIN training | Passed | 0.0 | 1.00 |
+| 1/14/2026 | SAG4624E | Firearms training | Passed | 0.0 | 2.00 |
 | 12/31/2025 | MAINTMUH | Maintenance Makeup Ethics | Passed | 0.0 | 1.00 |
 | 12/31/2025 | MAINTMUF | Maintenance Makeup Firearms/Use of Force | Passed | 0.0 | 6.00 |
 | 12/31/2025 | MISCMAIN | 2025 LE Annual Maintenance | Completed | 0.0 | 0.00 |

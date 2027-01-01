@@ -25,6 +25,8 @@
 ## Education
 | date | degree | school | major | hours |
 | ---- | ------ | ------ | ----- | ----- |
+| 6/15/2022 | No Degree | University Of Portland |  | 20.0 |
+| 6/12/2022 | Bachelor Arts | Portland State University | Criminal Justice | 193.5 |
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |

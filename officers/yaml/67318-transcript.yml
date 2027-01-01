@@ -609,4 +609,14 @@ attribute_records:
   value: First Aid and CPR
   effective_date: 4/21/2026
   expiration_date: 4/21/2028
-education_records: []
+education_records:
+- date: 6/15/2022
+  degree: No Degree
+  school: University Of Portland
+  major: ''
+  hours: '20.0'
+- date: 6/12/2022
+  degree: Bachelor Arts
+  school: Portland State University
+  major: Criminal Justice
+  hours: '193.5'

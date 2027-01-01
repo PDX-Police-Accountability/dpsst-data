@@ -40,6 +40,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/22/2026 | PDA1559E | Expert Advice for Testifying in Use of Force Cases | Passed | 0.0 | 2.00 |
+| 12/16/2026 | PDA2817E | Range Qualification Training | Passed | 0.0 | 1.00 |
 | 11/25/2026 | PDA2515E | Getting Force Investigations Right | Passed | 0.0 | 2.00 |
 | 11/18/2026 | PDA2372E | Defensive Tactics  Use of OC Spray refresher | Passed | 0.0 | 2.00 |
 | 10/28/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |

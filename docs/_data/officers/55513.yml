@@ -55,6 +55,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: HBS4529E
+  title: Active Threat
+  status: Instructed
+  score: '0.0'
+  hours: '9.00'
+- date: 12/21/2026
+  course: HBS1726E
+  title: Active Threat
+  status: Instructed
+  score: '0.0'
+  hours: '9.00'
 - date: 12/18/2026
   course: BVP4319E
   title: 2026 November Night Range - Rifle

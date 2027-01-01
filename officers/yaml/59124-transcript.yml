@@ -84,6 +84,18 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '3.00'
+- date: 11/5/2026
+  course: SAG2488E
+  title: Forensic Experiential Trauma Interview - Practical
+  status: Passed
+  score: '0.0'
+  hours: '21.00'
+- date: 11/2/2026
+  course: SAG3031E
+  title: Forensic Experiential Trauma Interview - Intro
+  status: Passed
+  score: '0.0'
+  hours: '16.00'
 - date: 10/24/2026
   course: BVP3292E
   title: Implicit Bias in Policing
@@ -126,6 +138,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '3.00'
+- date: 8/12/2026
+  course: SAG1966E
+  title: 'Hidden Homicides: DV Staged Crime Scenes'
+  status: Passed
+  score: '0.0'
+  hours: '6.00'
 - date: 7/24/2026
   course: BVP0548D
   title: PIT EVOC IST 072426AM

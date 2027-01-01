@@ -28,3 +28,4 @@
 | ---- | ------ | ----- | ------ | ----- | ----- |
 | 6/17/2028 | M11-19A | DPSST Police Officer Field Training Manual | Required | 0.0 | 50.00 |
 | 1/11/2027 | M10-23A | DPSST Basic Police Course | Registered | 0.0 | 0.00 |
+| 12/28/2026 | PDP1210E | FTEP Policy and Procedures | Passed | 0.0 | 5.00 |

@@ -86,12 +86,6 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '2.00'
-- date: 10/26/2026
-  course: MISCMAIN
-  title: 2026 LE Annual Maintenance Met
-  status: Completed
-  score: '0.0'
-  hours: '0.00'
 - date: 10/1/2026
   course: BVP4069E
   title: Police Mountain Bike Class

@@ -27,7 +27,6 @@
 ## Attributes
 | topic | value | effective_date | expiration_date |
 | ----- | ----- | -------------- | --------------- |
-| Certification Cards | First Aid and CPR | 4/22/2026 | 4/15/2028 |
 | Maintenance Requirements | LE Annual | 1/1/2026 | 12/31/2026 |
 | Maintenance Requirements | LE Basic 3 Year | 1/1/2024 | 12/31/2026 |
 | Code of Ethics | Law Enforcement Signed | 7/1/2022 |  |
@@ -44,7 +43,6 @@
 | 11/18/2026 | MLP0713E | Night Shoot/Rifle  Pistol Qual | Passed | 0.0 | 2.00 |
 | 10/21/2026 | MLP1490E | Firearms / Pistol Qualification | Passed | 0.0 | 1.00 |
 | 4/22/2026 | MLP3962C | Airway Circulatory Anatomy and Physiology | Passed | 0.0 | 2.00 |
-| 4/22/2026 | MLP3784D | Airway Circulatory Anatomy and Physiology | Passed | 0.0 | 2.00 |
 | 4/8/2026 | MLP1768E | Firearms | Passed | 0.0 | 3.00 |
 | 4/1/2026 | MLP4349C | Why Emergency Preparedness Matters | Passed | 0.0 | 0.50 |
 | 3/31/2026 | MLP4035C | Overview of Oregon Ethics Law | Passed | 0.0 | 0.50 |

@@ -80,12 +80,48 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '0.00'
+- date: 10/20/2026
+  course: SAG1796E
+  title: Firearms Training - Night Range
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 9/17/2026
   course: RSS2573D
   title: 2026 OHIA Major Crimes Conference
   status: Passed
   score: '0.0'
   hours: '12.00'
+- date: 9/9/2026
+  course: SAG1787E
+  title: Firearms training
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 7/16/2026
+  course: SAG1643E
+  title: Firearms training
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 6/22/2026
+  course: SAG3090E
+  title: Firearms training
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 5/6/2026
+  course: SAG1374E
+  title: Firearms training
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 3/11/2026
+  course: SAG0913E
+  title: Firearms training
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 2/5/2026
   course: SAG0567E
   title: Oregon TITAN Fusion Center ACISS
@@ -122,6 +158,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 2/3/2026
+  course: SAG4156E
+  title: Firearms training
+  status: Passed
+  score: '0.0'
+  hours: '3.00'
 - date: 2/2/2026
   course: SAG3697E
   title: Airway training video and discussion
@@ -152,6 +194,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '1.00'
+- date: 1/14/2026
+  course: SAG4624E
+  title: Firearms training
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
 - date: 12/31/2025
   course: MAINTMUH
   title: Maintenance Makeup Ethics

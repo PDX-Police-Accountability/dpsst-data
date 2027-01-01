@@ -111,6 +111,12 @@ training_records:
   status: Instructed
   score: '0.0'
   hours: '7.00'
+- date: 11/4/2026
+  course: HBP3998E
+  title: ODT - PIT Re-cert, Backing, and Pursuit Review
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 10/28/2026
   course: HBP3804E
   title: In-Service 2026-4, Taser 10 Recert

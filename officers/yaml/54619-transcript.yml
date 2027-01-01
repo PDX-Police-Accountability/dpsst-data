@@ -55,12 +55,36 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/2/2026
+  course: HBP4149E
+  title: ODT - PIT Re-cert, Backing, and Pursuit Review
+  status: Instructed
+  score: '0.0'
+  hours: '10.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance
   status: Completed
   score: '0.0'
   hours: '0.00'
+- date: 11/11/2026
+  course: HBP1961E
+  title: ODT - PIT Re-cert, Backing, and Pursuit Review
+  status: Instructed
+  score: '0.0'
+  hours: '10.00'
+- date: 11/4/2026
+  course: HBP3998E
+  title: ODT - PIT Re-cert, Backing, and Pursuit Review
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 11/4/2026
+  course: HBP3998E
+  title: ODT - PIT Re-cert, Backing, and Pursuit Review
+  status: Instructed
+  score: '0.0'
+  hours: '10.00'
 - date: 10/28/2026
   course: HBP3534E
   title: In-Service 2026-4, ERIM Refresher

@@ -40,7 +40,11 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/2/2026 | HBP4149E | ODT - PIT Re-cert, Backing, and Pursuit Review | Instructed | 0.0 | 10.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
+| 11/11/2026 | HBP1961E | ODT - PIT Re-cert, Backing, and Pursuit Review | Instructed | 0.0 | 10.00 |
+| 11/4/2026 | HBP3998E | ODT - PIT Re-cert, Backing, and Pursuit Review | Passed | 0.0 | 1.00 |
+| 11/4/2026 | HBP3998E | ODT - PIT Re-cert, Backing, and Pursuit Review | Instructed | 0.0 | 10.00 |
 | 10/28/2026 | HBP3534E | In-Service 2026-4, ERIM Refresher | Passed | 0.0 | 0.75 |
 | 10/28/2026 | HBP2803E | In-Service 2026-4, FPC and SAFE Familiarization | Passed | 0.0 | 0.50 |
 | 10/28/2026 | HBP2311E | In-Service 2026-4, Range | Passed | 0.0 | 3.00 |

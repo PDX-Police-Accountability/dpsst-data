@@ -83,6 +83,18 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/22/2026
+  course: PDA1559E
+  title: Expert Advice for Testifying in Use of Force Cases
+  status: Passed
+  score: '0.0'
+  hours: '2.00'
+- date: 12/16/2026
+  course: PDA2817E
+  title: Range Qualification Training
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/25/2026
   course: PDA2515E
   title: Getting Force Investigations Right

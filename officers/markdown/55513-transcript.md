@@ -40,6 +40,8 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/22/2026 | HBS4529E | Active Threat | Instructed | 0.0 | 9.00 |
+| 12/21/2026 | HBS1726E | Active Threat | Instructed | 0.0 | 9.00 |
 | 12/18/2026 | BVP4319E | 2026 November Night Range - Rifle | Passed | 0.0 | 3.00 |
 | 11/26/2026 | BVP4285E | Child Abuse | Passed | 0.0 | 0.50 |
 | 11/26/2026 | BVP3651E | Mental Health Ernie  Joe - Crisis Cops | Passed | 0.0 | 3.00 |

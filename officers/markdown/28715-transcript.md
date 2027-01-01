@@ -46,6 +46,7 @@
 | 11/17/2026 | HBP0789E | In-Service 2026-4, Taser 10 Recert | Instructed | 0.0 | 2.75 |
 | 11/17/2026 | HBP3356E | Firearms Remediation Range | Instructed | 0.0 | 4.00 |
 | 11/17/2026 | HBP2722E | Range | Instructed | 0.0 | 7.00 |
+| 11/4/2026 | HBP3998E | ODT - PIT Re-cert, Backing, and Pursuit Review | Passed | 0.0 | 1.00 |
 | 10/28/2026 | HBP3804E | In-Service 2026-4, Taser 10 Recert | Instructed | 0.0 | 2.75 |
 | 10/27/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 10/21/2026 | HBP0262E | In-Service 2026-4, Taser 10 Recert | Instructed | 0.0 | 5.50 |
