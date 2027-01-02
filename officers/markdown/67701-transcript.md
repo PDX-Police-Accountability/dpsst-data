@@ -28,6 +28,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/20/2026 | REG2332E | SFST-DID (Hours included in Basic) | Passed | 0.0 | 0.00 |
 | 8/31/2026 | M10-23A | DPSST Basic Police Course | Withdrew | 0.0 | 640.00 |
 | 8/27/2026 | PDP1717D | CPR First Aid Certification | Passed | 0.0 | 4.00 |
 | 8/26/2026 | PDP2003D | LEDS Certification | Passed | 0.0 | 2.50 |

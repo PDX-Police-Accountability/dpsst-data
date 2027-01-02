@@ -38,6 +38,10 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 12/28/2026 | TRN2959E | The GUARD1 System v2023 | Passed | 0.0 | 0.50 |
+| 12/28/2026 | TRN3551E | Searches Institution Rule 41 v2019 | Passed | 0.0 | 0.50 |
+| 12/28/2026 | TRN4308E | Unclothed Searches-All and Transgender v2018 | Passed | 0.0 | 1.00 |
+| 12/28/2026 | TRN3247E | UA Specimen Collection and Packaging-Redwood v2019 | Passed | 0.0 | 1.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 10/26/2026 | MISCMAIN | 2026 LE Annual Maintenance Met | Completed | 0.0 | 0.00 |
 | 5/27/2026 | TRN3050D | CNT_SWAT - Joint Operations Drills | Passed | 0.0 | 8.00 |

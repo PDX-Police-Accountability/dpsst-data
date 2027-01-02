@@ -67,6 +67,30 @@ certification_records:
   expiration_date: ''
   probation_date: ''
 training_records:
+- date: 12/28/2026
+  course: TRN2959E
+  title: The GUARD1 System v2023
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 12/28/2026
+  course: TRN3551E
+  title: Searches Institution Rule 41 v2019
+  status: Passed
+  score: '0.0'
+  hours: '0.50'
+- date: 12/28/2026
+  course: TRN4308E
+  title: Unclothed Searches-All and Transgender v2018
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
+- date: 12/28/2026
+  course: TRN3247E
+  title: UA Specimen Collection and Packaging-Redwood v2019
+  status: Passed
+  score: '0.0'
+  hours: '1.00'
 - date: 11/18/2026
   course: MISCMAIN
   title: 2026 LE Annual Maintenance

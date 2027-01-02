@@ -156,6 +156,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '3.50'
+- date: 12/9/2026
+  course: OSA2507E
+  title: Beyond the Hype
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 12/8/2026
   course: OSA0140E
   title: Guide Dogs of the Desert

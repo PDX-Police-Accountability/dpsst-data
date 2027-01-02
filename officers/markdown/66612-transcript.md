@@ -28,6 +28,7 @@
 ## Training
 | date | course | title | status | score | hours |
 | ---- | ------ | ----- | ------ | ----- | ----- |
+| 11/25/2026 | PDP0981E | Radar Lidar Operator Course | Passed | 0.0 | 8.00 |
 | 11/19/2026 | PDP1077E | 2026 Standard Field Sobriety Test (SFST) Refresher | Passed | 0.0 | 6.00 |
 | 11/3/2026 | PDP1215E | 2026-10 CAO Analysis of PPB Related Laws, 2025 | Passed | 0.0 | 0.25 |
 | 10/13/2026 | E11PDP19 | FTM Equivalency Review (Portland Police Bureau) | Completed | 0.0 | 50.00 |

@@ -136,6 +136,12 @@ training_records:
   status: Passed
   score: '0.0'
   hours: '4.00'
+- date: 11/18/2026
+  course: GPN3623E
+  title: First Aid/CPR
+  status: Passed
+  score: '0.0'
+  hours: '4.00'
 - date: 11/9/2026
   course: GPN2790E
   title: LSCMI Refresher

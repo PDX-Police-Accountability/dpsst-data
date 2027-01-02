@@ -50,6 +50,7 @@
 | 11/25/2026 | MISCMAIN | 2026 LE Basic 3 Year Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | MISCMAIN | 2026 LE Annual Maintenance | Completed | 0.0 | 0.00 |
 | 11/18/2026 | ENT1372E | Active Assailant - Region 5 - Monk  Krantz | Passed | 0.0 | 4.00 |
+| 11/18/2026 | GPN3623E | First Aid/CPR | Passed | 0.0 | 4.00 |
 | 11/9/2026 | GPN2790E | LSCMI Refresher | Passed | 0.0 | 3.00 |
 | 11/4/2026 | GPN1161E | Firearms/Use of Force | Passed | 0.0 | 4.00 |
 | 11/4/2026 | GPN0411E | Firearms/Use of Force | Instructed | 0.0 | 4.00 |
